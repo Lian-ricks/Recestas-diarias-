@@ -1,11 +1,12 @@
 // MOTOR (no lo edita Claude): escena según el tiempo, los subtítulos y la mezcla.
+// La primera escena (gancho) y la última (cierre) son siempre DR. Salud hablando a cámara (kit/estudio.tsx).
 // La voz manda: música ≈ −24 dB y efectos ≥ 12 dB por debajo. El volumen final (−14 LUFS) lo ajusta el servidor.
 import React, { useEffect, useState } from "react";
 import { AbsoluteFill, Audio, Sequence, continueRender, delayRender, staticFile, useCurrentFrame } from "remotion";
 import { T } from "./ep";
 import { ESC, FPS, LINEAS, TOTAL, habla } from "./kit/tiempo";
 import { Subtitulos } from "./capas";
-import { Presentador } from "./kit/doctor";
+import { EscenaDoctor } from "./kit/estudio";
 import * as EP from "./actual";
 
 export type Sfx =
@@ -39,9 +40,10 @@ export const Video: React.FC = () => {
   const conDibujo = ESC.filter((x) => ep.ESCENAS[x.id] && x.s <= t);
   const Escena = ep.ESCENAS[e.id] ?? (conDibujo.length ? ep.ESCENAS[conDibujo[conDibujo.length - 1].id] : undefined);
   return (
-    <AbsoluteFill style={{ background: "#ECEDF0", overflow: "hidden" }}>
-      {Escena ? <Escena t={t} /> : <div style={{ position: "absolute", top: 900, width: "100%", textAlign: "center", fontSize: 50 }}>Falta la escena {e.id}</div>}
-      <Presentador t={t} ini={[ESC[0].s, ESC[0].e]} fin={[ESC[ESC.length - 1].s, ESC[ESC.length - 1].e]} total={TOTAL / FPS} />
+    <AbsoluteFill style={{ background: "#9E6E45", overflow: "hidden" }}>
+      {e.id === ESC[0].id ? <EscenaDoctor t={t} s={0} e={e.e} modo="gancho" />
+        : e.id === ESC[ESC.length - 1].id && ESC.length > 1 ? <EscenaDoctor t={t} s={e.s} e={TOTAL / FPS} modo="cierre" />
+        : Escena ? <Escena t={t} /> : <div style={{ position: "absolute", top: 900, width: "100%", textAlign: "center", fontSize: 50 }}>Falta la escena {e.id}</div>}
       <Subtitulos t={t} />
       {completo && <Audio src={staticFile(completo)} />}
       <Audio src={staticFile("sfx/musica.wav")} loop volume={(q) => NIVEL.musica * (habla(q / FPS) ? 0.85 : 1.3) * Math.min(1, (TOTAL - q) / 20)} />

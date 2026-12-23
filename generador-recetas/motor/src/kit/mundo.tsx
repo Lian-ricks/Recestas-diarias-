@@ -31,24 +31,39 @@ export const scr = (c: Cam, x: number, y: number): [number, number] => [540 + (x
 /** mezcla de dos cámaras (u de 0 a 1) */
 export const mv = (a: Cam, b: Cam, u: number): Cam => ({ cx: lerp(a.cx, b.cx, u), cy: lerp(a.cy, b.cy, u), z: lerp(a.z, b.z, u), r: lerp(a.r ?? 0, b.r ?? 0, u) });
 
-/** encimera de mármol: vetas suaves fijas y la sombra de una ventana */
-const VETAS = (() => {
-  const R = rnd(11), out: string[] = [];
-  for (let i = 0; i < 14; i++) {
-    let x = -400 + R() * 1900, y = -600 + R() * 3200;
-    let d = `M${x.toFixed(0)} ${y.toFixed(0)}`;
-    for (let j = 0; j < 7; j++) { const nx = x + 120 + R() * 260, ny = y + (R() - 0.35) * 260; d += ` Q${(x + nx) / 2 + (R() - 0.5) * 120} ${(y + ny) / 2 + (R() - 0.5) * 160} ${nx.toFixed(0)} ${ny.toFixed(0)}`; x = nx; y = ny; }
-    out.push(d);
+/** encimera de madera vista desde arriba: tablones verticales con vetas fijas y la sombra de una ventana */
+const TABLONES = (() => {
+  const R = rnd(11), out: { x: number; w: number; tono: number; vetas: string[]; nudos: [number, number, number][] }[] = [];
+  let x = -1500;
+  while (x < 2600) {
+    const w = 150 + R() * 70, vetas: string[] = [], nudos: [number, number, number][] = [];
+    for (let j = 0; j < 6; j++) {
+      let vx = x + 12 + R() * (w - 24), y = -1500;
+      let d = `M${vx.toFixed(0)} ${y}`;
+      while (y < 3500) { const ny = y + 300 + R() * 300; const nx = Math.min(x + w - 6, Math.max(x + 6, vx + (R() - 0.5) * 26)); d += ` Q${((vx + nx) / 2 + (R() - 0.5) * 18).toFixed(0)} ${((y + ny) / 2).toFixed(0)} ${nx.toFixed(0)} ${ny.toFixed(0)}`; vx = nx; y = ny; }
+      vetas.push(d);
+    }
+    if (R() < 0.6) nudos.push([x + 30 + R() * (w - 60), -800 + R() * 3600, 10 + R() * 14]);
+    out.push({ x, w, tono: R(), vetas, nudos });
+    x += w;
   }
   return out;
 })();
 export const Marmol: React.FC<{ sombraVentana?: boolean }> = ({ sombraVentana = true }) => (
   <g>
     <rect x={-1500} y={-1500} width={4080} height={4920} fill={C.marmol} />
-    {VETAS.map((d, i) => <path key={i} d={d} fill="none" stroke={i % 3 ? C.venaSuave : C.vena} strokeWidth={i % 3 ? 3 : 5} strokeLinecap="round" opacity={0.9} />)}
+    {TABLONES.map((t, i) => (
+      <g key={i}>
+        <rect x={t.x} y={-1500} width={t.w} height={4920} fill={t.tono < 0.33 ? "#946541" : t.tono < 0.66 ? C.marmol : "#A8784D"} />
+        {t.vetas.map((d, j) => <path key={j} d={d} fill="none" stroke={j % 2 ? C.venaSuave : C.vena} strokeWidth={j % 2 ? 3 : 2} strokeLinecap="round" opacity={0.55} />)}
+        {t.nudos.map(([nx, ny, r], j) => <ellipse key={j} cx={nx} cy={ny} rx={r * 0.7} ry={r * 1.6} fill="none" stroke={C.vena} strokeWidth={3} opacity={0.6} />)}
+        <line x1={t.x} y1={-1500} x2={t.x} y2={3420} stroke="#6A4528" strokeWidth={4} opacity={0.7} />
+        <line x1={t.x + 4} y1={-1500} x2={t.x + 4} y2={3420} stroke="#C89A6A" strokeWidth={2} opacity={0.35} />
+      </g>
+    ))}
     {sombraVentana && (
-      <g opacity={0.07} transform="rotate(-28 540 960)">
-        {[0, 1, 2, 3].map((i) => <rect key={i} x={-600 + i * 520} y={-900} width={360} height={3800} fill="#3a3f55" filter="url(#sb)" />)}
+      <g opacity={0.1} transform="rotate(-28 540 960)">
+        {[0, 1, 2, 3].map((i) => <rect key={i} x={-600 + i * 520} y={-900} width={360} height={3800} fill="#FFF3D6" filter="url(#sb)" />)}
       </g>
     )}
   </g>

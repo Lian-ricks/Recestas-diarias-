@@ -1,13 +1,13 @@
 // Paleta, fuentes y utilidades de animación (deterministas) del estilo «cocina cenital».
 export const C = {
-  marmol: "#ECEDF0", vena: "#D3D5DB", venaSuave: "#E1E3E8",
+  marmol: "#9E6E45", vena: "#7F5432", venaSuave: "#B07E52", // encimera de madera de nogal (el nombre «marmol» se mantiene por compatibilidad)
   piel: "#F2C9A8", pielSombra: "#E3AE8A", pielLuz: "#F8DCC4",
   una: "#C8EE3A", unaOscura: "#A2C92A", unaLuz: "#E6FF8A",
   manga: "#E9DFCD", mangaPunto: "#DCCFB8", mangaPuno: "#D8CAB0",
   acero: "#C9CED5", aceroOscuro: "#8F969F", aceroLuz: "#EEF1F4", aceroBorde: "#A9B0B8",
   fogon: "#1B1B1E", fogonLuz: "#2A2A2F", anillo: "#38383E", brasa: "#E5482E",
   sarten: "#2A2A2E", sartenLuz: "#3A3A40",
-  madera: "#C08A55", maderaOscura: "#9A6A3C", maderaLuz: "#D6A672",
+  madera: "#E2BA82", maderaOscura: "#BE8E55", maderaLuz: "#F0D2A4",
   hoja: "#3F8F3B", hojaLuz: "#5FB54F", hojaOscura: "#2E6E2C", maceta: "#B9573C", macetaOscura: "#94432E",
   plato: "#FFFFFF", platoSombra: "#E4E6EA",
   limon: "#F6D43B", limonOscuro: "#E2B520", limonLuz: "#FFF0A0",

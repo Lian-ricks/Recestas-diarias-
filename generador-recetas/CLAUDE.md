@@ -1,14 +1,14 @@
 # Panel «Remedios naturales»: reglas para Claude
 
-Este proyecto hace vídeos verticales (1080×1920, 30 fps, de 20 a 60 s) de **recetas de remedios naturales caseros** (jugos, aguas frescas, infusiones, tés, caldos, batidos), vistas desde arriba. Es solo contenido de recetas: **sin marcas, academias, ventas ni llamadas a la acción**.
-1. **Gancho**: el remedio terminado, su nombre y un dato que engancha (nutricional o de tradición).
+Este proyecto hace vídeos verticales (1080×1920, 30 fps, de 20 a 60 s) de **recetas de remedios naturales caseros** (jugos, aguas frescas, infusiones, tés, caldos, batidos), con DR. Salud hablando a cámara y la preparación vista desde arriba. Es solo contenido de recetas: **sin marcas, academias, ventas ni llamadas a la acción**.
+1. **Gancho**: DR. Salud habla a cámara en su cocina (plano frontal con profundidad) con el remedio en la encimera; al final la cámara entra al vaso.
 2. **Ingredientes**: «Solo necesitas esto», con etiquetas verdes.
-3. **Pasos**: 3 a 6 pasos muy cortos, vistos desde arriba, con las manos de plastilina del DR. Salud que preparan sobre mármol.
-4. **Cierre**: el remedio terminado otra vez y una pregunta para que comenten («¿Lo tomarías?»).
+3. **Pasos**: 3 a 6 pasos muy cortos, vistos desde arriba, con las manos de plastilina del DR. Salud que preparan sobre una encimera de madera.
+4. **Cierre**: DR. Salud otra vez a cámara con el remedio terminado y una pregunta para que comenten («¿Lo tomarías?»).
 
 **Honestidad en salud (en los guiones que escribes tú):** solo beneficios con respaldo general y prudente («hidrata», «aporta vitamina C», «tiene potasio»); los usos populares se cuentan como tradición («en México se toma para…»). Nunca digas que cura, previene enfermedades, desintoxica, «limpia» órganos, quema grasa o sustituye al médico, ni en el guion ni en textos dibujados. Nada de ganchos tramposos («solo ven mis vídeos quienes dan me gusta»).
 
-**DR. Salud (personaje fijo):** el presentador de plastilina de todos los vídeos. Lo pone el motor (`kit/doctor.tsx`, capa `Presentador`): sale grande abajo a la izquierda en el gancho y el cierre, y pequeño en esa esquina durante los pasos, moviendo la boca con la voz. **No lo dibujes** en las escenas y deja libre esa esquina (x < 520, y > 1450 en pantalla). Las `Mano` del kit ya son sus manos de plastilina con la manga de la bata.
+**DR. Salud (personaje fijo):** el presentador de plastilina de todos los vídeos. La **primera escena (gancho) y la última (cierre) las pone el motor** (`kit/estudio.tsx`): DR. Salud hablando a cámara en su cocina, moviendo la boca con la voz. **No escribas esas dos escenas**; escribe solo las del medio (ingredientes y pasos), vistas desde arriba. En ellas solo se ven sus manos: las `Mano` del kit ya son sus manos de plastilina con la manga de la bata.
 
 **Guion del audio:** si la persona da un guion o un audio de referencia, la voz dice ese texto **tal cual**, palabra por palabra; solo se reparte en escenas.
 
@@ -47,13 +47,12 @@ Esto aplica solo en una conversación normal con la persona, nunca cuando te lla
 - Escribe **un solo archivo**: `motor/src/episodios/<id>/escenas.tsx`. No toques:
   - `motor/src/kit/`, `Video.tsx`, `final.tsx`, `capas.tsx`;
   - `ep.ts`, `actual.ts` ni los JSON.
-- Escribe **todas** las escenas del guion: el gancho, los ingredientes, los pasos y el cierre.
-- **Lo que ya pone el motor; no lo dibujes:** los subtítulos cinéticos de arriba a la izquierda (con las *palabras clave* en cursiva) y la música.
+- Escribe las escenas del medio del guion (ingredientes y pasos). La primera y la última las pone el motor con DR. Salud a cámara; no las escribas.
+- **Lo que ya pone el motor; no lo dibujes:** el gancho y el cierre con DR. Salud, los subtítulos cinéticos centrados (con las *palabras clave* en cursiva) y la música.
 - **Nunca** dibujes logos, nombres de marca, de canal o de academia, flechas de «toca aquí» ni nada de venta.
-- **Cierre** (última escena, línea `cierre`): el plato terminado grande y bonito, con `Destello`, vapor si es caliente, una mano que lo acerca o prueba con tenedor/palillos, y un zoom lento hacia el plato.
 - **Cocina del plato**: ambienta con objetos de su cocina dibujados por código (palillos, wok con `Sarten`, cuenco de soja, esterilla de bambú, tortillas…). Si algo no está en el kit, dibújalo tú en el mismo `escenas.tsx` como SVG simple con la paleta `C` (formas planas, sombra suave con `Sombra`), con el mismo estilo cenital.
 - Tus escenas deben ser **funciones puras del tiempo `t`**: lo que dibujas en `t` depende solo de `t`, sin estados ni azar no fijado (usa `rnd(semilla)`).
-- El **fotograma 0 es el gancho visual**: el plato terminado grande y apetitoso, con una mano. Tiene que impactar desde el primer cuadro.
+- El **primer fotograma de tu primera escena** viene justo después de que la cámara entra al vaso del doctor: empieza con un plano cercano y lleno (nunca vacío).
 - `t` está en **segundos absolutos** del vídeo. Nunca escribas segundos a mano. Usa:
   - `V("s03a").s` y `V("s03a").e`: inicio y fin de una línea de voz;
   - `esc("s03").s` y `esc("s03").e`: inicio y fin de una escena;
@@ -71,7 +70,7 @@ export const ESCENAS: Record<string, React.FC<{ t: number }>> = { s01: S01 /* �
 export const SONIDOS: { s: Sfx; t: number; v?: number }[] = [{ s: "chisporroteo", t: en("s03a", 0.2) }];
 ```
 
-- Cada escena devuelve `<Mundo cam={…}>…</Mundo>`: un SVG de 1080×1920 visto desde arriba, con el mármol ya puesto. Las coordenadas del mundo coinciden con la pantalla cuando la cámara es `{ cx: 540, cy: 960, z: 1 }`.
+- Cada escena devuelve `<Mundo cam={…}>…</Mundo>`: un SVG de 1080×1920 visto desde arriba, con la encimera de madera ya puesta. Las coordenadas del mundo coinciden con la pantalla cuando la cámara es `{ cx: 540, cy: 960, z: 1 }`.
 - **Una cocina fija y la cámara se mueve por ella** (como en la referencia). Define una vez `const Cocina = ({t}) => …` con el fogón, la olla, la sartén, la tabla y la planta en posiciones fijas. Su contenido sale de funciones puras de `t`, por ejemplo `EnSarten` y `EnOlla`: lo que ya se echó se queda dentro. Cada escena:
   1. dibuja `<Cocina t={t} />`;
   2. encima, las manos y el utensilio de esa acción;
@@ -131,5 +130,4 @@ Pon solo los de tu receta: plato, pop (cada ingrediente o etiqueta), hervor, chi
 - **Acumulación**: lo que se echó se queda en la sartén hasta el final. Al remover, todo gira junto (`giro`).
 - **Cámara viva**: cambia de plano en cada escena, con un golpe de zoom en los cortes y una deriva lenta. Vapor sobre la olla mientras hierve.
 - **Último paso**: «… y listo» con `Destello` y un ding.
-- **Primer fotograma**: el plato ya terminado, grande, con su ambientación. Nunca un fotograma vacío.
 - **Escena de ingredientes**: en su primer fotograma ya se ven los 2 primeros ingredientes (empieza los `pop` 0,3 s antes de `esc("s02").s`); los demás van saliendo detrás.
