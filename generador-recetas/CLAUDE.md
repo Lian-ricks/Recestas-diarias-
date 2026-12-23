@@ -137,7 +137,7 @@ Pon solo los de tu receta: plato, pop (cada ingrediente o etiqueta), hervor, chi
 Cuando te pidan «el lote diario» (lo lanza una tarea programada cada noche), haz esto. Sin preguntas: es automático.
 
 1. **Preparar**: en `generador-recetas/`, si falta `node_modules`, `voz/modelo` o el modelo de Whisper, instala como en «instalar». Arranca el panel en segundo plano (el motor usa solo el Chromium de `/opt/pw-browsers`): `node servidor.mjs &` y espera a «listo».
-2. **Fecha**: la de República Dominicana, `TZ=America/Santo_Domingo date +%F` (AAAA-MM-DD).
+2. **Fecha**: la de República Dominicana, `TZ=America/Santo_Domingo date +%F` (AAAA-MM-DD). Si `registro-lotes.json` ya tiene un lote con esa fecha, no hagas otro (son 3 vídeos al día, no más): termina diciendo que el de hoy ya estaba hecho.
 3. **Drive**: hay dos carpetas «Remedios Caseros», una dentro de la otra:
    - **Salida** (la de fuera, id `1vz0bRAM1gwkF4XJFIJifyE02-2qpDR0d`): aquí van las subcarpetas con fecha y `registro-lotes.json`.
    - **Material** (la de dentro, id `1ffGlkf90awG1nCwjtJJwzT6i0HVUN_nY`): los reels de referencia, en pares `….720p.mp4` (imagen) y `….audio.mp4` (voz). No escribas nada aquí.
