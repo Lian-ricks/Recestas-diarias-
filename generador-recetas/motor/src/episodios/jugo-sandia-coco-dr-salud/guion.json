@@ -1,0 +1,125 @@
+{
+ "titulo": "Jugo de sandía con agua de coco",
+ "origen": "Bebida popular en Brasil y el Caribe",
+ "plato": "bebida",
+ "colorPlato": "#E8394F",
+ "dato": "Tus riñones necesitan esto.",
+ "ingredientes": [
+  {
+   "nombre": "sandía",
+   "tipo": "bol",
+   "color": "#E8394F"
+  },
+  {
+   "nombre": "agua de coco",
+   "tipo": "coco"
+  },
+  {
+   "nombre": "lima",
+   "tipo": "lima"
+  },
+  {
+   "nombre": "hielo",
+   "tipo": "bol",
+   "color": "#DDEFF7"
+  }
+ ],
+ "cocina": "Hidratación y frescura",
+ "variante": "Con agua de coco",
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "accion": "El vaso grande de jugo rojo con hielo y rodaja de lima, junto a media sandía y un coco abierto; una mano acerca el vaso.",
+   "lineas": [
+    {
+     "id": "s01a",
+     "tipo": "gancho",
+     "txt": "Mezcla *sandía* con agua de *coco*."
+    },
+    {
+     "id": "s01b",
+     "tipo": "dato",
+     "txt": "Tus *riñones* necesitan esto."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "INGREDIENTES",
+   "accion": "La sandía en trozos, el coco, la lima y el hielo aparecen uno tras otro sobre el mármol con su etiqueta verde.",
+   "lineas": [
+    {
+     "id": "s02a",
+     "tipo": "ingredientes",
+     "txt": "Si quieres prevenir los *cálculos* y desintoxicar los riñones y el *hígado*,"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "A LA LICUADORA",
+   "accion": "Las manos echan los trozos de sandía en la licuadora y luego inclinan el coco: cae un chorro de agua transparente sobre los trozos rojos.",
+   "lineas": [
+    {
+     "id": "s03a",
+     "tipo": "paso",
+     "txt": "coloca un poco de *sandía* y agua de *coco* en la licuadora"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "LICUAR",
+   "accion": "Primer plano de la licuadora desde arriba: los trozos giran en remolino hasta volverse un líquido rojo liso con espuma rosada.",
+   "lineas": [
+    {
+     "id": "s04a",
+     "tipo": "paso",
+     "txt": "y licúa durante un *minuto*."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "SERVIR",
+   "accion": "Una mano echa hielo en el vaso y la otra vierte el chorro rojo de la jarra de la licuadora encima, el vaso se llena.",
+   "lineas": [
+    {
+     "id": "s05a",
+     "tipo": "paso",
+     "txt": "Sólo están recibiendo nuestros videos las personas que dan *me gusta*, comentan y comparten."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "LIMA",
+   "accion": "Las dos manos exprimen media lima sobre el vaso, caen gotas y se pone una rodaja en el borde con un destello.",
+   "lineas": [
+    {
+     "id": "s06a",
+     "tipo": "paso",
+     "txt": "Este delicioso jugo *hidrata* mucho el cuerpo."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "CIERRE",
+   "accion": "El vaso de jugo rojo con hielo y rodaja de lima, grande y brillante, una mano lo levanta; zoom lento.",
+   "lineas": [
+    {
+     "id": "s07a",
+     "tipo": "cierre",
+     "txt": "Ayuda a prevenir los *cálculos*, combate la piel seca,"
+    },
+    {
+     "id": "s07b",
+     "tipo": "cierre",
+     "txt": "mejora la piel dejándola *luminosa* e hidratada, y además favorece la *digestión*."
+    }
+   ]
+  }
+ ]
+}
