@@ -14,7 +14,8 @@ REGLAS:
 - Líneas de máximo unas 14 palabras: parte las frases largas en varias líneas por comas o puntos (cada línea es un subtítulo).
 - 1 o 2 palabras clave por línea entre *asteriscos* (salen en cursiva).
 - "ingredientes": 3-7 {"nombre","tipo"} con tipos del kit: limon, lima, naranja, ajo, dienteAjo, miel, jengibre, pepino, pina, mango, coco, fresa, platano, zanahoria, tomate, cebolla, albahaca, cilantro, leche, yogur, matcha, azucar, sal, pimienta, guindilla, aguacate, huevo, harina, arroz, aceite, mantequilla, queso, pan, pollo, champinon, pimiento, chocolate, frijoles, maiz, tortilla; si no está, "bol" o "frasco" con "color" hex.
-- "plato": bebida (vaso), sopa (taza caliente o infusión), bowl u otro de: pasta, ensalada, tarta, tortitas, tostada, huevos, arroz, galletas, generico. "colorPlato": hex del resultado.
+- "caliente":true,"plato": bebida (vaso), sopa (taza caliente o infusión), bowl u otro de: pasta, ensalada, tarta, tortitas, tostada, huevos, arroz, galletas, generico. "colorPlato": hex del resultado.
+- "caliente": true si se sirve caliente (sale con vapor), false si es frío.
 - "redes": para publicar: "titulo" (máx. 70 caracteres, con gancho), "descripcion" (2-3 frases naturales, sin prometer curas) y "hashtags" (8-12, en español, empezando por #).
 
 Responde SOLO con JSON válido, sin texto antes ni después:

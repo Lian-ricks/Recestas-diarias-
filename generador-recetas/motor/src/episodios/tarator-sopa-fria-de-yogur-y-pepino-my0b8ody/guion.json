@@ -1,0 +1,167 @@
+{
+ "titulo": "Tarator: sopa fría de yogur y pepino",
+ "remate": "En Bulgaria el tarator se sirve con hielo: es yogur, que aporta proteína, y pepino, que es casi todo agua. Es una sopa hecha para refrescar en pleno verano, sin encender el fuego.",
+ "redes": {
+  "titulo": "¿Hielo en la sopa? En Bulgaria es lo normal en verano",
+  "descripcion": "El tarator es la sopa fría del verano búlgaro: yogur, pepino rallado, ajo, eneldo y nueces. No necesitas fogón y está lista en minutos. Si tienes alergia a los frutos secos, quita las nueces.",
+  "hashtags": "#tarator #sopafria #recetasnaturales #pepino #yogur #recetasdeverano #comidasana #bulgaria #recetasfaciles #sinfuego #cocinadelmundo"
+ },
+ "origen": "Bulgaria",
+ "plato": "sopa",
+ "colorPlato": "#EEF1E4",
+ "dato": "El yogur aporta proteína y calcio, y el pepino es casi todo agua.",
+ "ingredientes": [
+  {
+   "nombre": "yogur natural",
+   "tipo": "yogur"
+  },
+  {
+   "nombre": "pepino",
+   "tipo": "pepino"
+  },
+  {
+   "nombre": "ajo",
+   "tipo": "dienteAjo"
+  },
+  {
+   "nombre": "eneldo",
+   "tipo": "bol",
+   "color": "#6E9A3C"
+  },
+  {
+   "nombre": "nueces",
+   "tipo": "bol",
+   "color": "#A9773F"
+  },
+  {
+   "nombre": "agua fría",
+   "tipo": "bol",
+   "color": "#CFE6F2"
+  }
+ ],
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "accion": "DR. Salud a cámara con un cuenco de sopa blanca con hielo en la encimera.",
+   "lineas": [
+    {
+     "id": "s01a",
+     "tipo": "gancho",
+     "txt": "Echa *hielo* a una *sopa*."
+    },
+    {
+     "id": "s01b",
+     "tipo": "dato",
+     "txt": "En *Bulgaria*, si está caliente, la hiciste mal."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "INGREDIENTES",
+   "accion": "Desde arriba van saliendo yogur, pepino, ajo, eneldo, nueces y agua fría con sus etiquetas verdes.",
+   "lineas": [
+    {
+     "id": "s02a",
+     "tipo": "ingredientes",
+     "txt": "Y no necesita ni un *fogón*."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "PASO 1",
+   "accion": "Las manos rallan el pepino sobre un bol y las tiras verdes caen dentro.",
+   "lineas": [
+    {
+     "id": "s03a",
+     "tipo": "paso",
+     "txt": "Ralla el *pepino* en un bol."
+    },
+    {
+     "id": "s03b",
+     "tipo": "paso",
+     "txt": "Con *piel*, que da color."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "PASO 2",
+   "accion": "La mano echa trocitos de ajo y una lluvia de eneldo verde sobre el pepino rallado.",
+   "lineas": [
+    {
+     "id": "s04a",
+     "tipo": "paso",
+     "txt": "Añade *ajo* picado y mucho *eneldo*."
+    },
+    {
+     "id": "s04b",
+     "tipo": "paso",
+     "txt": "Ojo: el ajo *crudo* pica fuerte."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "PASO 3",
+   "accion": "Una cuchara vuelca el yogur blanco en el bol y cae un chorro de agua fría.",
+   "lineas": [
+    {
+     "id": "s05a",
+     "tipo": "paso",
+     "txt": "Echa el *yogur* y agua bien *fría*."
+    },
+    {
+     "id": "s05b",
+     "tipo": "paso",
+     "txt": "Sí, agua al yogur: aquí no es *pecado*."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "PASO 4",
+   "accion": "La cuchara remueve en círculos y el pepino verde se pierde en un remolino blanco.",
+   "lineas": [
+    {
+     "id": "s06a",
+     "tipo": "paso",
+     "txt": "Remueve hasta que quede *cremoso*."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "PASO 5",
+   "accion": "La mano espolvorea nueces picadas encima de la sopa y aparece un destello.",
+   "lineas": [
+    {
+     "id": "s07a",
+     "tipo": "paso",
+     "txt": "Corona con *nueces* y *listo*."
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "titulo": "CIERRE",
+   "accion": "DR. Salud a cámara con el cuenco de tarator helado, con nueces y eneldo por encima.",
+   "lineas": [
+    {
+     "id": "s08a",
+     "tipo": "cierre",
+     "txt": "Yogur con proteína y pepino casi todo *agua*: la sopa que *refresca*."
+    },
+    {
+     "id": "s08b",
+     "tipo": "cierre",
+     "txt": "Sin nueces si hay alergia. ¿La *tomarías* helada?"
+    }
+   ]
+  }
+ ],
+ "cocina": "Comidas naturales",
+ "variante": ""
+}

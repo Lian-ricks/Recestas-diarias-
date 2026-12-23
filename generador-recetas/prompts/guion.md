@@ -21,7 +21,7 @@ REGLAS:
 - 1 o 2 palabras clave por línea entre *asteriscos* (salen en letra cursiva elegante).
 - Nada de marcas, nombres de canal, «sígueme» ni llamadas a comprar.
 - Si una palabra se lee distinto de como se escribe (nombres extranjeros, números, siglas), añade "tts" con la línea tal como se pronuncia en español («Tteokbokki» → «Tok-bo-qui»).
-- "ingredientes": 4-7 {"nombre","tipo"} (tipos del kit, como en la idea). "plato" y "colorPlato" (hex del plato terminado). "origen": país. "dato": el dato curioso.
+- "ingredientes": 4-7 {"nombre","tipo"} (tipos del kit, como en la idea). "plato" y "colorPlato" (hex del plato terminado). "caliente": true si se sirve caliente (sale con vapor), false si es frío. "origen": país. "dato": el dato curioso.
 
 MOTOR DE RETENCIÓN (manda sobre la redacción; no cambia el formato JSON):
 1. Apertura por fricción (0–2 s): prohibido empezar con saludos, presentaciones, «¿Sabías que…?» o datos cerrados de enciclopedia. Abre con una acción o escena extraña, contradictoria o en plena tensión que deje una pregunta sin resolver.
@@ -36,6 +36,6 @@ AUTOCHEQUEO en silencio antes de responder (si falla algo, reescribe):
 La HONESTIDAD manda también aquí: la tensión sale de la contradicción, la tradición o el dato curioso, nunca de prometer curas.
 
 Responde SOLO con JSON válido, sin texto antes ni después:
-{"titulo":"…","remate":"la respuesta final, escrita primero","redes":{"titulo":"máx. 70 caracteres, con gancho","descripcion":"2-3 frases naturales","hashtags":"8-12 hashtags en español"},"origen":"…","plato":"arroz","colorPlato":"#DDAA3E","dato":"…","ingredientes":[{"nombre":"…","tipo":"…"}],
+{"titulo":"…","remate":"la respuesta final, escrita primero","redes":{"titulo":"máx. 70 caracteres, con gancho","descripcion":"2-3 frases naturales","hashtags":"8-12 hashtags en español"},"origen":"…","caliente":true,"plato":"arroz","colorPlato":"#DDAA3E","dato":"…","ingredientes":[{"nombre":"…","tipo":"…"}],
  "escenas":[{"id":"s01","titulo":"GANCHO","accion":"…","lineas":[{"id":"s01a","tipo":"gancho","txt":"…"},{"id":"s01b","tipo":"dato","txt":"…"}]}]}
 Los id de escena son s01, s02… y los de línea s01a, s01b…

@@ -1,0 +1,113 @@
+{
+ "titulo": "Agua de limón, ajo y canela",
+ "origen": "Remedio casero popular, atribuido a la tradición china",
+ "plato": "sopa",
+ "colorPlato": "#B9773A",
+ "dato": "El limón aporta vitamina C y la canela da aroma y sabor; es una infusión tradicional que no sustituye al médico.",
+ "ingredientes": [
+  {
+   "nombre": "1 litro de agua",
+   "tipo": "bol",
+   "color": "#BFE3F2"
+  },
+  {
+   "nombre": "1 limón",
+   "tipo": "limon"
+  },
+  {
+   "nombre": "3 dientes de ajo",
+   "tipo": "dienteAjo"
+  },
+  {
+   "nombre": "1 cda de canela en polvo",
+   "tipo": "frasco",
+   "color": "#A0522D"
+  }
+ ],
+ "redes": {
+  "titulo": "Agua de limón, ajo y canela: el remedio casero que todos comparten",
+  "descripcion": "Una infusión caliente de limón, ajo y canela que se toma por tradición en muchas casas. Es fácil de preparar y aporta vitamina C del limón. Disfrútala como parte de una dieta equilibrada y consulta a tu médico si tienes alguna condición de salud.",
+  "hashtags": "#remedioscaseros #infusion #limon #ajo #canela #recetasfaciles #bebidacaliente #tradicion #cocinacasera #recetasnaturales"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "accion": "DR. Salud habla a cámara en su cocina con una taza humeante de la infusión en la encimera; al final la cámara entra en la taza.",
+   "lineas": [
+    {
+     "id": "s01a",
+     "tipo": "gancho",
+     "txt": "¿Sabías por qué los chinos no tienen el *hígado graso*,"
+    },
+    {
+     "id": "s01b",
+     "tipo": "gancho",
+     "txt": "sucio o lleno de *toxinas*?"
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "INGREDIENTES",
+   "accion": "Vista cenital: aparecen con pop en dos columnas el agua en un bol azul claro, el limón, los dientes de ajo y el frasco de canela, cada uno con su etiqueta verde.",
+   "lineas": [
+    {
+     "id": "s02a",
+     "tipo": "ingredientes",
+     "txt": "Ellos ponen a hervir *un litro de agua*"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "LIMÓN Y AJO",
+   "accion": "Olla con agua sobre el fogón encendido, con vapor. La mano derecha deja caer rodajas de limón y luego la izquierda echa tres dientes de ajo, que se quedan flotando dentro.",
+   "lineas": [
+    {
+     "id": "s03a",
+     "tipo": "paso",
+     "txt": "con un *limón*, tres *dientes de ajo*"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "CANELA",
+   "accion": "Primer plano de la olla: la mano sostiene una cuchara con canela en polvo y la espolvorea; una lluvia marrón cae y tiñe el agua de ámbar mientras otra mano remueve.",
+   "lineas": [
+    {
+     "id": "s04a",
+     "tipo": "paso",
+     "txt": "y una cucharada de *canela en polvo*."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "SERVIR",
+   "accion": "Plano medio: la mano toma el cucharón y vierte la infusión ámbar en una taza blanca con un chorro; sale vapor de la taza, destello y ding de listo.",
+   "lineas": [
+    {
+     "id": "s05a",
+     "tipo": "paso",
+     "txt": "Toma una *taza* de esto"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "CIERRE",
+   "accion": "DR. Salud a cámara con la taza humeante terminada en la mano.",
+   "lineas": [
+    {
+     "id": "s06a",
+     "tipo": "cierre",
+     "txt": "y purifica el *hígado* y mejora el *azúcar alto*."
+    }
+   ]
+  }
+ ],
+ "cocina": "",
+ "variante": ""
+}

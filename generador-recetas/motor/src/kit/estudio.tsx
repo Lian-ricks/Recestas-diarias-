@@ -15,7 +15,7 @@ const RemedioFrente: React.FC<{ x: number; y: number; s?: number; t: number }> =
   if (tipo === "sopa") {
     return (
       <g transform={`translate(${x} ${y}) scale(${s})`}>
-        {[0, 1, 2].map((i) => {
+        {(GUION as { caliente?: boolean }).caliente !== false && [0, 1, 2].map((i) => {
           const u = ((t * 0.5 + i / 3) % 1);
           return <path key={i} d={`M${-40 + i * 40} ${-200 - u * 160} q20 -30 0 -60 q-20 -30 0 -60`} fill="none" stroke="#FFFFFF" strokeWidth={14} strokeLinecap="round" opacity={0.45 * Math.sin(u * Math.PI)} />;
         })}
