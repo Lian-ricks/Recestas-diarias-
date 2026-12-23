@@ -36,7 +36,7 @@ call npm install --no-fund --no-audit || (echo  [X] npm install fallo. & pause &
 
 echo  [2/4] Instalando Whisper, el volumen y la voz gratis (Python)...
 python -m pip install --quiet --upgrade pip
-python -m pip install --quiet faster-whisper soundfile numpy scipy pyloudnorm kokoro-onnx==0.6.1 || (echo  [X] No se pudieron instalar los paquetes de Python. & pause & exit /b 1)
+python -m pip install --quiet faster-whisper soundfile numpy scipy pyloudnorm kokoro-onnx==0.6.1 "av<15" || (echo  [X] No se pudieron instalar los paquetes de Python. & pause & exit /b 1)
 
 echo  [3/4] Preparando la musica y los efectos...
 if not exist "motor\public\sfx\musica.wav" python herramientas\sfx_cocina.py

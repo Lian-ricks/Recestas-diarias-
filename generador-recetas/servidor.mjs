@@ -123,9 +123,9 @@ async function claudeJSON(texto, reparado = false) {
 
 }
 const RAREZA = {
-  curiosa: "curiosas: platos reales poco conocidos fuera de su país, que sorprenden pero dan ganas de probarlos",
-  rara: "raras: combinaciones o técnicas que la gente no se cree que existan (el comentario típico es «¿en serio eso se come?»), pero que son platos REALES y tradicionales o virales de verdad",
-  rarisima: "rarísimas: lo más extraño que exista de verdad en esa cocina y que se pueda hacer en casa (ingredientes inesperados, mezclas dulce-salado imposibles, rarezas callejeras), siempre platos reales, nunca inventados ni peligrosos",
+  curiosa: "clásicos: remedios caseros muy conocidos (de la abuela) pero con un toque o dato que sorprende",
+  rara: "curiosos: remedios tradicionales de otros países o combinaciones poco vistas que hacen decir «¿eso se toma?», siempre reales",
+  rarisima: "sorprendentes: los remedios tradicionales más inesperados que existan de verdad y que sean seguros de preparar en casa, nunca inventados ni peligrosos",
 };
 
 // ---------- trabajos (voz y video) ----------
@@ -470,4 +470,4 @@ const servidor = http.createServer(async (req, res) => {
   }
 });
 
-servidor.listen(PUERTO, "127.0.0.1", () => console.log(`\n  Panel «Recetas con IA» listo en  http://localhost:${PUERTO}\n`));
+servidor.listen(PUERTO, "127.0.0.1", () => console.log(`\n  Panel «Remedios naturales» listo en  http://localhost:${PUERTO}\n`));

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Recetas del mundo · Panel</title>
+  <title>Remedios naturales · Panel</title>
   <link rel="icon" href="img/stk-plato-ramen.png" />
   <link rel="stylesheet" href="estilos.css" />
 </head>
@@ -24,9 +24,9 @@
   <main>
     <section class="heroe">
       <div class="heroe-txt">
-        <p class="sobre" id="heroeSobre">Nicho de cocina · <b>recetas raras del mundo</b></p>
+        <p class="sobre" id="heroeSobre">Nicho de bienestar · <b>remedios naturales caseros</b></p>
         <h1 id="heroeTitulo">¿En serio <em>eso se come</em>?</h1>
-        <p class="bajada" id="heroeBajada">Eliges la cocina y la variante. Claude busca recetas raras que existen de verdad, las cocina en vídeo y tú solo pones la voz.</p>
+        <p class="bajada" id="heroeBajada">Eliges la categoría y la variante. Claude busca remedios caseros reales, los prepara en vídeo y tú solo pones la voz.</p>
       </div>
       <div class="mascota" id="mascota">
         <div class="bocadillo" id="mascotaDice">¡A cocinar!</div>
@@ -35,7 +35,7 @@
     </section>
 
     <ol class="pasos" id="pasos">
-      <li data-p="1" class="activo"><span>1</span>Cocina</li><li data-p="2"><span>2</span>Recetas</li><li data-p="3"><span>3</span>Guion y voz</li><li data-p="4"><span>4</span>Vídeo</li>
+      <li data-p="1" class="activo"><span>1</span>Categoría</li><li data-p="2"><span>2</span>Remedios</li><li data-p="3"><span>3</span>Guion y voz</li><li data-p="4"><span>4</span>Vídeo</li>
     </ol>
     <div class="proyecto-barra oculto" id="proyBarra">
       <span>Receta: <b id="proyTitulo"></b></span>
@@ -49,7 +49,7 @@
 
     <!-- 1 · COCINA -->
     <section class="paso" id="p1">
-      <div class="cab-paso"><h2>¿De qué <em>cocina</em>?</h2><span class="nota">Elige una cocina y luego su variante.</span></div>
+      <div class="cab-paso"><h2>¿Para <em>qué</em>?</h2><span class="nota">Elige una categoría y luego su variante.</span></div>
       <div class="cocinas" id="cocinas"></div>
       <div class="variantes oculto" id="variantesCaja">
         <span class="etq" id="variantesTit">Variante</span>
@@ -58,9 +58,9 @@
 
       <div class="cab-paso mt"><h2>¿Qué tan <em>rara</em>?</h2><span class="nota">Siempre son platos reales: nada inventado.</span></div>
       <div class="rarezas" id="rarezas">
-        <button type="button" class="rareza" data-r="curiosa"><span class="chiles" aria-hidden="true"><i></i></span><b>Curiosa</b><small>poco conocida, da ganas de probarla</small></button>
-        <button type="button" class="rareza elegida" data-r="rara"><span class="chiles" aria-hidden="true"><i></i><i></i></span><b>Rara</b><small>«¿en serio eso se come?»</small></button>
-        <button type="button" class="rareza" data-r="rarisima"><span class="chiles" aria-hidden="true"><i></i><i></i><i></i></span><b>Rarísima</b><small>lo más extraño que existe</small></button>
+        <button type="button" class="rareza" data-r="curiosa"><span class="chiles" aria-hidden="true"><i></i></span><b>Clásico</b><small>de la abuela, con un toque</small></button>
+        <button type="button" class="rareza elegida" data-r="rara"><span class="chiles" aria-hidden="true"><i></i><i></i></span><b>Curioso</b><small>«¿en serio eso se toma?»</small></button>
+        <button type="button" class="rareza" data-r="rarisima"><span class="chiles" aria-hidden="true"><i></i><i></i><i></i></span><b>Sorprendente</b><small>lo más inesperado (y seguro)</small></button>
       </div>
 
       <div class="otra">
@@ -94,7 +94,7 @@
       <p class="nota">Cada una trae de dónde es, el dato curioso del gancho, sus ingredientes, los pasos y el momento «wow».</p>
       <div class="ideas" id="ideas"></div>
       <div class="fila">
-        <button class="atras" data-ir="1">← Otra cocina</button>
+        <button class="atras" data-ir="1">← Otra categoría</button>
         <button class="sec" id="otrasIdeas">Otras 6 recetas ↻</button>
       </div>
     </section>

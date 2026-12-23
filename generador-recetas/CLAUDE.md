@@ -1,15 +1,19 @@
-# Panel «Recetas del mundo»: reglas para Claude
+# Panel «Remedios naturales»: reglas para Claude
 
-Este proyecto hace vídeos verticales (1080×1920, 30 fps, de 20 a 60 s) de **recetas raras de cocinas del mundo**, vistas desde arriba. Es solo contenido de cocina: **sin marcas, academias, ventas ni llamadas a la acción**.
-1. **Gancho**: el plato terminado, su nombre y un dato curioso («En Japón esto se come…»).
+Este proyecto hace vídeos verticales (1080×1920, 30 fps, de 20 a 60 s) de **recetas de remedios naturales caseros** (jugos, aguas frescas, infusiones, tés, caldos, batidos), vistas desde arriba. Es solo contenido de recetas: **sin marcas, academias, ventas ni llamadas a la acción**.
+1. **Gancho**: el remedio terminado, su nombre y un dato que engancha (nutricional o de tradición).
 2. **Ingredientes**: «Solo necesitas esto», con etiquetas verdes.
-3. **Pasos**: 4 a 6 pasos muy cortos, vistos desde arriba, con manos de uñas verde lima que cocinan sobre mármol.
-4. **Cierre**: el plato terminado otra vez y una pregunta para que comenten («¿La probarías?»).
+3. **Pasos**: 3 a 6 pasos muy cortos, vistos desde arriba, con manos de uñas verde lima que preparan sobre mármol.
+4. **Cierre**: el remedio terminado otra vez y una pregunta para que comenten («¿Lo tomarías?»).
+
+**Honestidad en salud (siempre):** solo beneficios con respaldo general y prudente («hidrata», «aporta vitamina C», «tiene potasio»); los usos populares se cuentan como tradición («en México se toma para…»). Nunca digas que cura, previene enfermedades, desintoxica, «limpia» órganos, quema grasa o sustituye al médico, ni en el guion ni en textos dibujados. Nada de ganchos tramposos («solo ven mis vídeos quienes dan me gusta»).
+
+**Remedios en el kit:** el «plato» suele ser `bebida` (usa `Vaso` con `color`, `hielo` y `rodaja`) o `sopa` (taza o cuenco caliente con `Vapor`). Lo que no está en el kit (licuadora, tetera, taza, colador, rodaja de sandía…) dibújalo tú en `escenas.tsx` como SVG simple con la paleta `C`, visto desde arriba.
 
 Todo se dibuja con código: no hay fotos, ni IA de imagen o vídeo, ni emojis.
 
 El panel (`servidor.mjs`) te llama con `claude -p` en cuatro momentos:
-- para dar 6 recetas;
+- para dar 6 remedios;
 - para escribir el guion;
 - para poner las emociones de ElevenLabs;
 - para escribir el código de las escenas de la receta.
@@ -22,14 +26,14 @@ Esto aplica solo en una conversación normal con la persona, nunca cuando te lla
 - **instalar**:
   1. Revisa que haya Node.js 20 o más nuevo y Python 3.10 o más nuevo. Si falta alguno, instálalo con winget.
   2. Ejecuta `npm install --no-fund --no-audit`.
-  3. Instala los paquetes de Python: `python -m pip install faster-whisper soundfile numpy scipy pyloudnorm kokoro-onnx==0.6.1`.
+  3. Instala los paquetes de Python: `python -m pip install faster-whisper soundfile numpy scipy pyloudnorm kokoro-onnx==0.6.1 "av<15"`.
   4. Si faltan los efectos, genéralos con `python herramientas/sfx_cocina.py`.
 - **abrir**:
   1. Arranca `node servidor.mjs` en segundo plano.
   2. Cuando diga «listo en http://localhost:4555», abre esa dirección.
   3. Explica el uso en 3 líneas:
-     - en «Cocina», elige la cocina, la variante, lo rara que la quieres y la duración;
-     - elige una de las 6 recetas;
+     - en «Categoría», elige la categoría, la variante, el tono (clásico, curioso o sorprendente) y la duración;
+     - elige uno de los 6 remedios;
      - revisa el guion, sube la voz de ElevenLabs (o usa Kokoro) y pulsa «Crear el vídeo». El MP4 se copia solo a Descargas.
 
 ## Cuando escribes las escenas de una receta

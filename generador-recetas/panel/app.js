@@ -177,24 +177,17 @@ async function conectar() {
 
 // ---------- 1 · cocina, variante y rareza ----------
 const COCINAS = [
-  { k: "Japonesa", s: "stk-plato-sushi", g: "和食", v: ["Ramen y fideos", "Arroz y onigiri", "Callejera (takoyaki, okonomiyaki)", "Desayuno japonés", "Dulces japoneses", "De konbini (tienda 24 h)"] },
-  { k: "Coreana", s: "stk-kimchi", g: "한식", v: ["Callejera", "Con kimchi", "Ramyeon y fideos", "Dulces coreanos", "Virales coreanas"] },
-  { k: "China", s: "stk-plato-gyozas", g: "中餐", v: ["Dumplings y bao", "Al wok", "Callejera", "De Sichuan (picante)", "Dulces chinos"] },
-  { k: "Sudeste asiático", s: "stk-mango", g: "อาหาร", v: ["Tailandesa", "Vietnamita", "Filipina", "Indonesia", "Malaya"] },
-  { k: "India", s: "stk-plato-curry", g: "खाना", v: ["Currys", "Panes (naan, paratha)", "Callejera (chaat)", "Dulces indios", "Del sur de India"] },
-  { k: "Mexicana", s: "stk-plato-tacos", g: "antojo", v: ["Antojitos", "Tacos raros", "Salsas", "Dulces mexicanos", "Bebidas"] },
-  { k: "Latinoamericana", s: "stk-maiz", g: "sabor", v: ["Peruana", "Colombiana", "Venezolana", "Argentina", "Caribeña", "Brasileña"] },
-  { k: "Italiana", s: "stk-plato", g: "mangia", v: ["Pastas raras", "De la nonna", "Del sur de Italia", "Dulces italianos"] },
-  { k: "Europea", s: "stk-queso", g: "bon appétit", v: ["Francesa", "Española", "Griega", "Nórdica", "Europa del Este", "Británica"] },
-  { k: "Medio Oriente", s: "stk-plato-brochetas", g: "سفرة", v: ["Libanesa", "Turca", "Persa", "Marroquí", "Israelí"] },
-  { k: "Africana", s: "stk-coco", g: "chakula", v: ["Etíope", "Nigeriana", "Senegalesa", "Sudafricana", "Del norte de África"] },
-  { k: "Callejera del mundo", s: "stk-guindilla", g: "street", v: ["Asia", "Latinoamérica", "Europa", "Mercados nocturnos"] },
-  { k: "Postres del mundo", s: "stk-plato-tarta", g: "dulce", v: ["Sin horno", "Con fruta", "Helados raros", "Dulce y salado"] },
-  { k: "Virales de internet", s: "stk-tortilla", g: "viral", v: ["Combinaciones raras", "Trucos de cocina", "Con 3 ingredientes"] },
-  { k: "Sorpréndeme", s: "stk-planta", g: "?", v: [] },
+  { k: "Hidratación y frescura", s: "stk-mango", g: "fresco", v: ["Aguas frescas", "Jugos de fruta", "Con agua de coco", "Con pepino y menta"] },
+  { k: "Garganta y resfriado", s: "stk-jengibre", g: "calor", v: ["Tés calientes", "Con miel y limón", "Caldos reconfortantes", "Jarabes caseros"] },
+  { k: "Digestión", s: "stk-pina", g: "ligero", v: ["Después de comer", "Infusiones de hierbas", "Con jengibre", "Con yogur o fermentados"] },
+  { k: "Energía y mañanas", s: "stk-matcha", g: "despierta", v: ["Batidos", "Con avena", "Con matcha o cacao", "Jugos verdes"] },
+  { k: "Sueño y relajación", s: "stk-planta", g: "calma", v: ["Infusiones de noche", "Leches calientes", "Con manzanilla o lavanda"] },
+  { k: "Piel y cabello", s: "stk-aguacate", g: "brillo", v: ["Bebidas con vitamina C", "Mascarillas caseras de cocina", "Con aguacate o miel"] },
+  { k: "Remedios de la abuela", s: "stk-limon", g: "abuela", v: ["Mexicanos", "Andinos", "Caribeños", "Españoles", "De Asia", "De la India (ayurveda)"] },
+  { k: "Sorpréndeme", s: "stk-coco", g: "?", v: [] },
 ];
 function pintarCocinas() {
-  $("#cocinas").innerHTML = COCINAS.map((c, i) => `<button type="button" class="cat ${estado.cocina === c.k ? "elegida" : ""}" data-k="${esc(c.k)}" style="animation-delay:${i * 35}ms"><span class="glifo">${esc(c.g)}</span><img src="img/${c.s}.png" alt=""><b>${esc(c.k)}</b><small>${c.v.length ? `${c.v.length} variantes` : "cualquier cocina"}</small></button>`).join("");
+  $("#cocinas").innerHTML = COCINAS.map((c, i) => `<button type="button" class="cat ${estado.cocina === c.k ? "elegida" : ""}" data-k="${esc(c.k)}" style="animation-delay:${i * 35}ms"><span class="glifo">${esc(c.g)}</span><img src="img/${c.s}.png" alt=""><b>${esc(c.k)}</b><small>${c.v.length ? `${c.v.length} variantes` : "cualquier categoría"}</small></button>`).join("");
   const c = COCINAS.find((x) => x.k === estado.cocina);
   $("#variantesCaja").classList.toggle("oculto", !c || !c.v.length);
   if (c && c.v.length) {
@@ -217,7 +210,7 @@ $("#variantes").addEventListener("click", (e) => {
 $("#rarezas").addEventListener("click", (e) => {
   const b = e.target.closest(".rareza"); if (!b) return;
   estado.rareza = b.dataset.r; $$(".rareza").forEach((x) => x.classList.toggle("elegida", x === b)); blip("pop");
-  mascota("stk-guindilla", { curiosa: "suave…", rara: "¿eso se come?", rarisima: "¡no puede ser!" }[estado.rareza]);
+  mascota("stk-guindilla", { curiosa: "¡como la abuela!", rara: "¿eso se toma?", rarisima: "¡no puede ser!" }[estado.rareza]);
 });
 const DMIN = 20, DMAX = 60, RD = 96, CIRC = 2 * Math.PI * RD;
 $("#dialArco").style.strokeDasharray = CIRC;
@@ -255,7 +248,7 @@ async function pedirIdeas() {
   const plato = $("#plato").value.trim();
   if (!estado.cocina && !plato) return aviso("Elige una cocina o escribe un plato.");
   const cocina = !estado.cocina || estado.cocina === "Sorpréndeme" ? "de cualquier parte del mundo (elige tú, varía de país en cada idea)" : estado.cocina;
-  cargando(`Claude busca recetas ${estado.rareza === "curiosa" ? "curiosas" : estado.rareza === "rarisima" ? "rarísimas" : "raras"}…`, "stk-plato-ramen");
+  cargando(`Claude busca remedios ${estado.rareza === "curiosa" ? "clásicos" : estado.rareza === "rarisima" ? "sorprendentes" : "curiosos"}…`, "stk-plato-ramen");
   try {
     const { ideas } = await api("/api/ideas", { method: "POST", body: JSON.stringify({ cocina, variante: estado.variante || "cualquiera", rareza: estado.rareza, plato: plato ? `Plato pedido: ${plato} (todas las ideas son ese plato o versiones reales de él).` : "", duracion: estado.duracion, extra: $("#extra").value }) });
     estado.ideas = ideas; pintarIdeas(); ir(2);
