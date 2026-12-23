@@ -7,3 +7,4 @@ export * from "./cocina";
 export * from "./ingredientes";
 export * from "./platos";
 export * from "./efectos";
+export * from "./doctor";

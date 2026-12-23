@@ -5,6 +5,7 @@ import { AbsoluteFill, Audio, Sequence, continueRender, delayRender, staticFile,
 import { T } from "./ep";
 import { ESC, FPS, LINEAS, TOTAL, habla } from "./kit/tiempo";
 import { Subtitulos } from "./capas";
+import { Presentador } from "./kit/doctor";
 import * as EP from "./actual";
 
 export type Sfx =
@@ -40,6 +41,7 @@ export const Video: React.FC = () => {
   return (
     <AbsoluteFill style={{ background: "#ECEDF0", overflow: "hidden" }}>
       {Escena ? <Escena t={t} /> : <div style={{ position: "absolute", top: 900, width: "100%", textAlign: "center", fontSize: 50 }}>Falta la escena {e.id}</div>}
+      <Presentador t={t} ini={[ESC[0].s, ESC[0].e]} fin={[ESC[ESC.length - 1].s, ESC[ESC.length - 1].e]} total={TOTAL / FPS} />
       <Subtitulos t={t} />
       {completo && <Audio src={staticFile(completo)} />}
       <Audio src={staticFile("sfx/musica.wav")} loop volume={(q) => NIVEL.musica * (habla(q / FPS) ? 0.85 : 1.3) * Math.min(1, (TOTAL - q) / 20)} />

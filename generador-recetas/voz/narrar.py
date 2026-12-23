@@ -3,7 +3,7 @@
 Uso:  python voz/narrar.py <guion.json> <carpeta_salida> [modelo_dir]
 Escribe <carpeta_salida>/<escena>.wav y <carpeta_salida>/voz.json:
   {"escenas": {"s01": {"archivo": "s01.wav", "dur": 4.2, "lineas": {"s01a": [0.0, 1.9]}}}}
-Voces: narrador = em_santa; personaje masculino = em_alex con el tono bajado; femenino = ef_dora.
+Voces: narrador (DR. Salud) = 70 % em_alex + 30 % am_puck, más juvenil; personaje masculino = em_alex con el tono bajado; femenino = ef_dora.
 """
 
 import json
@@ -38,7 +38,8 @@ def main():
     modelo = Path(sys.argv[3]) if len(sys.argv) > 3 else Path(__file__).resolve().parent / "modelo"
     kokoro = Kokoro(str(modelo / "kokoro-v1.0.int8.onnx"), str(modelo / "voices-v1.0.bin"))
     sexo = {p["id"]: p.get("sexo", "m") for p in guion.get("personajes", [])}
-    voces = {"nar": ("em_santa", 1.2, 1.0)}
+    dr_salud = kokoro.get_voice_style("em_alex") * 0.7 + kokoro.get_voice_style("am_puck") * 0.3
+    voces = {"nar": (dr_salud, 1.12, 1.0)}
     out = {"escenas": {}}
     for esc in guion["escenas"]:
         partes, lineas, t = [], {}, 0.0

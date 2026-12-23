@@ -3,10 +3,14 @@
 Este proyecto hace vídeos verticales (1080×1920, 30 fps, de 20 a 60 s) de **recetas de remedios naturales caseros** (jugos, aguas frescas, infusiones, tés, caldos, batidos), vistas desde arriba. Es solo contenido de recetas: **sin marcas, academias, ventas ni llamadas a la acción**.
 1. **Gancho**: el remedio terminado, su nombre y un dato que engancha (nutricional o de tradición).
 2. **Ingredientes**: «Solo necesitas esto», con etiquetas verdes.
-3. **Pasos**: 3 a 6 pasos muy cortos, vistos desde arriba, con manos de uñas verde lima que preparan sobre mármol.
+3. **Pasos**: 3 a 6 pasos muy cortos, vistos desde arriba, con las manos de plastilina del DR. Salud que preparan sobre mármol.
 4. **Cierre**: el remedio terminado otra vez y una pregunta para que comenten («¿Lo tomarías?»).
 
-**Honestidad en salud (siempre):** solo beneficios con respaldo general y prudente («hidrata», «aporta vitamina C», «tiene potasio»); los usos populares se cuentan como tradición («en México se toma para…»). Nunca digas que cura, previene enfermedades, desintoxica, «limpia» órganos, quema grasa o sustituye al médico, ni en el guion ni en textos dibujados. Nada de ganchos tramposos («solo ven mis vídeos quienes dan me gusta»).
+**Honestidad en salud (en los guiones que escribes tú):** solo beneficios con respaldo general y prudente («hidrata», «aporta vitamina C», «tiene potasio»); los usos populares se cuentan como tradición («en México se toma para…»). Nunca digas que cura, previene enfermedades, desintoxica, «limpia» órganos, quema grasa o sustituye al médico, ni en el guion ni en textos dibujados. Nada de ganchos tramposos («solo ven mis vídeos quienes dan me gusta»).
+
+**DR. Salud (personaje fijo):** el presentador de plastilina de todos los vídeos. Lo pone el motor (`kit/doctor.tsx`, capa `Presentador`): sale grande abajo a la izquierda en el gancho y el cierre, y pequeño en esa esquina durante los pasos, moviendo la boca con la voz. **No lo dibujes** en las escenas y deja libre esa esquina (x < 520, y > 1450 en pantalla). Las `Mano` del kit ya son sus manos de plastilina con la manga de la bata.
+
+**Guion del audio:** si la persona da un guion o un audio de referencia, la voz dice ese texto **tal cual**, palabra por palabra; solo se reparte en escenas.
 
 **Remedios en el kit:** el «plato» suele ser `bebida` (usa `Vaso` con `color`, `hielo` y `rodaja`) o `sopa` (taza o cuenco caliente con `Vapor`). Lo que no está en el kit (licuadora, tetera, taza, colador, rodaja de sandía…) dibújalo tú en `escenas.tsx` como SVG simple con la paleta `C`, visto desde arriba.
 
@@ -84,10 +88,10 @@ export const SONIDOS: { s: Sfx; t: number; v?: number }[] = [{ s: "chisporroteo"
 
 ### El kit (`motor/src/kit`)
 
-- **`mano.tsx`: `Mano`**, vista desde arriba, con uñas largas lima y manga de punto.
+- **`mano.tsx`: `Mano`**, vista desde arriba: mano de plastilina del DR. Salud, dedos gorditos sin uñas y manga de bata blanca con puño lima.
   - `x` e `y` son el centro de la palma. Con `rot=0` los dedos apuntan arriba.
   - Props: `s` (tamaño), `lado` ("der" o "izq"), `cierra` (0 abierta, 1 agarra), `indice` (cierre solo del índice; para señalar, `cierra={0.9} indice={0}`), `pulgar`, `abre` y `manga`.
-  - Lo que sostiene se dibuja DESPUÉS de la mano, cerca de las uñas (unos 180 px por delante del centro de la palma, en la dirección de `rot`).
+  - Lo que sostiene se dibuja DESPUÉS de la mano, cerca de las yemas (unos 180 px por delante del centro de la palma, en la dirección de `rot`).
   - `puntaIndice(m)` da dónde queda la punta del índice.
 - **`cocina.tsx`**:
   - `Fogon`: `fuegos` son los anillos `[x, y, r]` relativos al centro; `on` va de 0 a 1 por fuego.

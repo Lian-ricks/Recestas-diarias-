@@ -2,6 +2,7 @@
 // los utensilios y las manos; encima (fuera del Mundo) van las etiquetas en coordenadas de pantalla.
 import React from "react";
 import { C, io, k, lerp, outC, rnd } from "./util";
+import { PlastilinaFiltro } from "./doctor";
 
 export type Cam = { cx: number; cy: number; z: number; r?: number };
 /** plano general: todo el lienzo 1080×1920 */
@@ -56,6 +57,8 @@ export const Marmol: React.FC<{ sombraVentana?: boolean }> = ({ sombraVentana = 
 export const Mundo: React.FC<{ cam: Cam; fondo?: string; marmol?: boolean; children?: React.ReactNode }> = ({ cam, fondo = C.marmol, marmol = true, children }) => (
   <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0, background: fondo }}>
     <defs>
+      <PlastilinaFiltro id="plastilina" />
+      <PlastilinaFiltro id="plastilinaSuave" fuerza={0.6} />
       <filter id="sb" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14" /></filter>
       <filter id="sbs" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" /></filter>
       <filter id="brillo" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="22" /></filter>
@@ -68,7 +71,7 @@ export const Mundo: React.FC<{ cam: Cam; fondo?: string; marmol?: boolean; child
     </defs>
     <g transform={`translate(540 960) rotate(${cam.r ?? 0}) scale(${cam.z}) translate(${-cam.cx} ${-cam.cy})`}>
       {marmol && <Marmol />}
-      {children}
+      <g filter="url(#plastilinaSuave)">{children}</g>
     </g>
   </svg>
 );
