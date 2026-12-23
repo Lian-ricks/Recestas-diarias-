@@ -136,7 +136,7 @@ Pon solo los de tu receta: plato, pop (cada ingrediente o etiqueta), hervor, chi
 
 Cuando te pidan «el lote diario» (lo lanza una tarea programada cada noche), haz esto. Sin preguntas: es automático.
 
-1. **Preparar**: en `generador-recetas/`, si falta `node_modules`, `voz/modelo` o el modelo de Whisper, instala como en «instalar». Arranca el panel en segundo plano con `REMOTION_BROWSER` (ya está en el entorno; si no, usa `/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell`): `node servidor.mjs &` y espera a «listo».
+1. **Preparar**: en `generador-recetas/`, si falta `node_modules`, `voz/modelo` o el modelo de Whisper, instala como en «instalar». Arranca el panel en segundo plano (el motor usa solo el Chromium de `/opt/pw-browsers`): `node servidor.mjs &` y espera a «listo».
 2. **Fecha**: la de República Dominicana, `TZ=America/Santo_Domingo date +%F` (AAAA-MM-DD).
 3. **Drive**: hay dos carpetas «Remedios Caseros», una dentro de la otra:
    - **Salida** (la de fuera, id `1vz0bRAM1gwkF4XJFIJifyE02-2qpDR0d`): aquí van las subcarpetas con fecha y `registro-lotes.json`.

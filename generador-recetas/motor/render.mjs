@@ -1,3 +1,4 @@
+import fs from "node:fs";
 // Empaqueta el motor y renderiza fotos o el MP4 del episodio actual (src/ep.ts + src/actual.ts).
 import { bundle } from "@remotion/bundler";
 import { renderMedia, renderStill, selectComposition } from "@remotion/renderer";
@@ -6,7 +7,10 @@ import { fileURLToPath } from "node:url";
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
 // Navegador para renderizar: si REMOTION_BROWSER apunta a un Chrome ya instalado, se usa ese y Remotion no descarga el suyo.
-export const NAV = process.env.REMOTION_BROWSER ? { browserExecutable: process.env.REMOTION_BROWSER } : {};
+// navegador: REMOTION_BROWSER o, en la nube, el Chromium ya instalado (remotion.media no es accesible)
+const NUBE = "/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell";
+const NAVEGADOR = process.env.REMOTION_BROWSER || (fs.existsSync(NUBE) ? NUBE : null);
+export const NAV = NAVEGADOR ? { browserExecutable: NAVEGADOR } : {};
 
 export const empaquetar = () =>
   bundle({ entryPoint: path.join(AQUI, "src", "index.ts"), publicDir: path.join(AQUI, "public") });
