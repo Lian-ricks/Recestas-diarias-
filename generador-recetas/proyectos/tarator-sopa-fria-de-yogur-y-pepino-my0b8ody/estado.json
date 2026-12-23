@@ -1,0 +1,71 @@
+{
+ "titulo": "Tarator: sopa fría de yogur y pepino",
+ "plato": "sopa",
+ "cocina": "Comidas naturales",
+ "duracion": 35,
+ "idea": {
+  "titulo": "Tarator: sopa fría de yogur y pepino",
+  "origen": "Bulgaria",
+  "cocina": "Sopa fría de verano",
+  "rareza": 4,
+  "gancho": "Una sopa que se toma helada y es casi un yogur bebible: en Bulgaria es la sopa del verano",
+  "dato": "El yogur aporta proteína y calcio, y el pepino es casi todo agua.",
+  "plato": "sopa",
+  "color": "#EEF1E4",
+  "utensilios": [
+   "bol",
+   "rallador",
+   "cuchara",
+   "cuenco"
+  ],
+  "ingredientes": [
+   {
+    "nombre": "yogur natural",
+    "tipo": "yogur"
+   },
+   {
+    "nombre": "pepino",
+    "tipo": "pepino"
+   },
+   {
+    "nombre": "ajo",
+    "tipo": "dienteAjo"
+   },
+   {
+    "nombre": "eneldo",
+    "tipo": "bol",
+    "color": "#6E9A3C"
+   },
+   {
+    "nombre": "nueces",
+    "tipo": "bol",
+    "color": "#A9773F"
+   },
+   {
+    "nombre": "agua fría",
+    "tipo": "bol",
+    "color": "#CFE6F2"
+   }
+  ],
+  "pasos": [
+   "Ralla el pepino en un bol.",
+   "Añade el ajo picado y el eneldo.",
+   "Echa el yogur y un chorro de agua fría.",
+   "Remueve hasta que quede cremoso.",
+   "Corona con nueces y listo."
+  ],
+  "magia": "El pepino verde rallado se pierde en un remolino blanco al remover",
+  "nota": "Lleva nueces: ojo con las alergias a frutos secos (se pueden quitar)."
+ },
+ "textoFijo": null,
+ "redes": {
+  "titulo": "¿Hielo en la sopa? En Bulgaria es lo normal en verano",
+  "descripcion": "El tarator es la sopa fría del verano búlgaro: yogur, pepino rallado, ajo, eneldo y nueces. No necesitas fogón y está lista en minutos. Si tienes alergia a los frutos secos, quita las nueces.",
+  "hashtags": "#tarator #sopafria #recetasnaturales #pepino #yogur #recetasdeverano #comidasana #bulgaria #recetasfaciles #sinfuego #cocinadelmundo"
+ },
+ "creadoGuion": "2026-12-23T15:51:30.167Z",
+ "voz": "kokoro",
+ "duracionReal": 27.5,
+ "video": "video.mp4",
+ "creado": "2026-12-23T16:29:41.646Z"
+}

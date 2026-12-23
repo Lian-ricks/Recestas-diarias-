@@ -1,0 +1,59 @@
+{
+ "titulo": "Mango con chile, limón y sal",
+ "plato": "bowl",
+ "cocina": "Postres naturales",
+ "duracion": 35,
+ "idea": {
+  "titulo": "Mango con chile, limón y sal",
+  "origen": "México (mango enchilado de puesto callejero)",
+  "cocina": "Postre de fruta fresca",
+  "rareza": 3,
+  "gancho": "Fruta dulce con chile y sal: el contraste que hace decir «¿eso se come?»",
+  "dato": "El mango aporta vitamina C y vitamina A.",
+  "plato": "bowl",
+  "color": "#F2A93B",
+  "utensilios": [
+   "tabla",
+   "cuchillo",
+   "bol"
+  ],
+  "ingredientes": [
+   {
+    "nombre": "mango",
+    "tipo": "mango"
+   },
+   {
+    "nombre": "limón",
+    "tipo": "limon"
+   },
+   {
+    "nombre": "chile en polvo",
+    "tipo": "guindilla"
+   },
+   {
+    "nombre": "sal",
+    "tipo": "sal"
+   }
+  ],
+  "pasos": [
+   "Corta el mango en cubos.",
+   "Ponlo en un bol.",
+   "Exprime el limón encima.",
+   "Espolvorea chile y una pizca de sal.",
+   "Mezcla y listo."
+  ],
+  "magia": "la lluvia de chile rojo sobre el mango amarillo",
+  "nota": "Si no toleras el picante, usa chile suave o menos cantidad."
+ },
+ "textoFijo": null,
+ "redes": {
+  "titulo": "¿Chile y sal sobre un mango dulce? Pruébalo antes de juzgar",
+  "descripcion": "En México lo venden en puestos callejeros y hay quien hace fila por él. Mango en cubos, limón, chile y una pizca de sal: cuatro cosas y un contraste que sorprende.",
+  "hashtags": "#mango #mangoconchile #recetasnaturales #postresano #frutafresca #comidamexicana #snacksaludable #recetasfaciles #antojitos #vitaminac"
+ },
+ "creadoGuion": "2026-12-23T15:51:33.001Z",
+ "voz": "kokoro",
+ "duracionReal": 29.2,
+ "video": "video.mp4",
+ "creado": "2026-12-23T16:56:18.219Z"
+}

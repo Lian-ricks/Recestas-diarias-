@@ -1,0 +1,161 @@
+{
+ "titulo": "Mango con chile, limón y sal",
+ "remate": "La sal y el limón hacen que el mango sepa más dulce: el contraste lo realza en vez de taparlo.",
+ "redes": {
+  "titulo": "¿Chile y sal sobre un mango dulce? Pruébalo antes de juzgar",
+  "descripcion": "En México lo venden en puestos callejeros y hay quien hace fila por él. Mango en cubos, limón, chile y una pizca de sal: cuatro cosas y un contraste que sorprende.",
+  "hashtags": "#mango #mangoconchile #recetasnaturales #postresano #frutafresca #comidamexicana #snacksaludable #recetasfaciles #antojitos #vitaminac"
+ },
+ "origen": "México",
+ "plato": "bowl",
+ "colorPlato": "#F2A93B",
+ "dato": "El mango aporta vitamina C y vitamina A.",
+ "ingredientes": [
+  {
+   "nombre": "mango",
+   "tipo": "mango"
+  },
+  {
+   "nombre": "limón",
+   "tipo": "limon"
+  },
+  {
+   "nombre": "chile en polvo",
+   "tipo": "guindilla"
+  },
+  {
+   "nombre": "sal",
+   "tipo": "sal"
+  }
+ ],
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "accion": "DR. Salud a cámara con un bol de mango enchilado en la encimera.",
+   "lineas": [
+    {
+     "id": "s01a",
+     "tipo": "gancho",
+     "txt": "Le echo *chile* y *sal* a un mango dulce."
+    },
+    {
+     "id": "s01b",
+     "tipo": "dato",
+     "txt": "Parece un error, pero en *México* hacen fila por esto."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "INGREDIENTES",
+   "accion": "Mango, limón, chile en polvo y sal aparecen en dos columnas con etiquetas verdes.",
+   "lineas": [
+    {
+     "id": "s02a",
+     "tipo": "ingredientes",
+     "txt": "Solo cuatro cosas, y una *pica*."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "CORTAR",
+   "accion": "En la tabla, la mano izquierda sujeta el mango y la derecha lo corta en cubos con el cuchillo.",
+   "lineas": [
+    {
+     "id": "s03a",
+     "tipo": "paso",
+     "txt": "Corta el *mango* en cubos pequeños."
+    },
+    {
+     "id": "s03b",
+     "tipo": "paso",
+     "txt": "Pequeños, para que el chile llegue a *todo*."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "AL BOL",
+   "accion": "La mano empuja los cubos de la tabla al bol, que se llena de amarillo.",
+   "lineas": [
+    {
+     "id": "s04a",
+     "tipo": "paso",
+     "txt": "Ponlo en un *bol*."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "LIMÓN",
+   "accion": "Primer plano del bol: la mano exprime medio limón y caen gotas sobre los cubos, que brillan.",
+   "lineas": [
+    {
+     "id": "s05a",
+     "tipo": "paso",
+     "txt": "Exprime el *limón* encima."
+    },
+    {
+     "id": "s05b",
+     "tipo": "paso",
+     "txt": "Ojo: el limón es el *pegamento* del chile."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "CHILE Y SAL",
+   "accion": "Llueve chile rojo sobre el mango amarillo y luego una pizca de sal blanca.",
+   "lineas": [
+    {
+     "id": "s06a",
+     "tipo": "paso",
+     "txt": "Espolvorea *chile* y una pizca de *sal*."
+    },
+    {
+     "id": "s06b",
+     "tipo": "paso",
+     "txt": "Ahora parece que va a picar *demasiado*."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "MEZCLAR",
+   "accion": "La cuchara mezcla en el bol, todo gira y el mango queda cubierto de rojo, con un destello.",
+   "lineas": [
+    {
+     "id": "s07a",
+     "tipo": "paso",
+     "txt": "Mezcla bien… y *listo*."
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "titulo": "CIERRE",
+   "accion": "DR. Salud a cámara con el bol terminado.",
+   "lineas": [
+    {
+     "id": "s08a",
+     "tipo": "cierre",
+     "txt": "Pruébalo: la sal hace que el mango sepa *más dulce*."
+    },
+    {
+     "id": "s08b",
+     "tipo": "cierre",
+     "txt": "Si no toleras el picante, usa chile *suave*."
+    },
+    {
+     "id": "s08c",
+     "tipo": "cierre",
+     "txt": "¿Lo *probarías*?"
+    }
+   ]
+  }
+ ],
+ "cocina": "Postres naturales",
+ "variante": ""
+}
