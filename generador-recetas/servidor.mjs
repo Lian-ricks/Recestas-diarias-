@@ -398,6 +398,7 @@ const servidor = http.createServer(async (req, res) => {
       const { idea, duracion, cocina, variante } = await json(req);
       const d = limitaDur(duracion);
       const guion = await claudeJSON(prompt("guion", { idea: JSON.stringify(idea, null, 1), duracion: d, palabras: Math.round(d * 2.6) }));
+      if (guion.descartar) return enviar(res, 422, { error: `Claude propone descartar este remedio: ${guion.descartar}${guion.propuesta ? ` · Propuesta: ${guion.propuesta}` : ""}`, descartar: guion.descartar, propuesta: guion.propuesta || "" });
       if (!Array.isArray(guion.escenas) || !guion.escenas.length) throw new Error("El guion llegó incompleto, prueba otra vez");
       completarGuion(guion, { cocina: String(cocina || idea?.cocina || "").slice(0, 40), variante: String(variante || "").slice(0, 50) });
       const id = nuevoId(guion.titulo);

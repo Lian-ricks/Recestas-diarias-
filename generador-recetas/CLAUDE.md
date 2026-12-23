@@ -12,6 +12,8 @@ Este proyecto hace vídeos verticales (1080×1920, 30 fps, de 20 a 60 s) de **re
 
 **Guion del audio:** si la persona da un guion o un audio de referencia, la voz dice ese texto **tal cual**, palabra por palabra; solo se reparte en escenas.
 
+**Motor de retención:** los guiones que escribes tú siguen el MOTOR DE RETENCIÓN de `prompts/guion.md`: apertura por fricción, escritura inversa (primero el remate), apuestas tempranas, 3 o 4 giros cada 10–15 s, cierre con payoff y autochequeo de gancho, cronómetro y densidad. Si el tema no da para giros reales, propón descartarlo en vez de estirarlo.
+
 **Remedios en el kit:** el «plato» suele ser `bebida` (usa `Vaso` con `color`, `hielo` y `rodaja`) o `sopa` (taza o cuenco caliente con `Vapor`). Lo que no está en el kit (licuadora, tetera, taza, colador, rodaja de sandía…) dibújalo tú en `escenas.tsx` como SVG simple con la paleta `C`, visto desde arriba.
 
 Todo se dibuja con código: no hay fotos, ni IA de imagen o vídeo, ni emojis.
