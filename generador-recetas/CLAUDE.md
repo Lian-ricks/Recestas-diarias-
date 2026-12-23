@@ -80,7 +80,7 @@ export const SONIDOS: { s: Sfx; t: number; v?: number }[] = [{ s: "chisporroteo"
   - `vaiven(t, porSeg)` va de −1 a 1, para rallar o batir;
   - `remolino(t, radio, vueltas)` da `[dx, dy]` para remover.
   - Las manos entran desde abajo: la derecha por abajo a la derecha (`rot` de −20 a −50) y la izquierda (`lado="izq"`) por abajo a la izquierda (`rot` de 20 a 50). Nunca se quedan quietas: respiran (`Math.sin(t*2)*6`).
-- **Composición**: deja libre la franja de los subtítulos (arriba, de 120 a 340 en pantalla). El sujeto va en el centro o un poco abajo.
+- **Composición**: los subtítulos van centrados a media altura (de 1180 a 1400 en pantalla). El sujeto principal (licuadora, vaso, olla) va en la mitad de arriba, entre 450 y 1150, para que el texto quede justo debajo.
 
 ### El kit (`motor/src/kit`)
 

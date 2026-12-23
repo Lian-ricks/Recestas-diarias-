@@ -1,4 +1,4 @@
-// MOTOR (no lo edita Claude): subtítulos cinéticos arriba a la izquierda, como en la referencia.
+// MOTOR (no lo edita Claude): subtítulos cinéticos centrados, a media altura (zona segura de TikTok, Reels y Shorts).
 // Cada palabra aparece cuando se dice; lo que va entre *asteriscos* sale en serif cursiva (la palabra que importa).
 import React from "react";
 import { C, FONT_SANS, FONT_SERIF, k } from "./kit/util";
@@ -39,11 +39,12 @@ export const Subtitulos: React.FC<{ t: number }> = ({ t }) => {
   const c = TROZOS.find((x) => t >= x.s - 0.05 && t < x.e);
   if (!c) return null;
   return (
-    <div style={{ position: "absolute", left: 70, top: 150, width: 900, fontFamily: FONT_SANS, fontWeight: 500, fontSize: 62, lineHeight: 1.12, color: C.tinta, letterSpacing: -0.5 }}>
+    <div style={{ position: "absolute", left: 90, top: 1180, width: 900, textAlign: "center", fontFamily: FONT_SANS, fontWeight: 700, fontSize: 64, lineHeight: 1.15, color: "#FFFFFF", letterSpacing: -0.5,
+      textShadow: `0 0 3px ${C.tinta}, 0 3px 0 ${C.tinta}, 0 0 18px rgba(0,0,0,.45)`, WebkitTextStroke: `2px ${C.tinta}`, paintOrder: "stroke fill" }}>
       {c.pal.map((p, i) => {
         const u = k(t, p.s - 0.06, p.s + 0.12);
         return (
-          <span key={i} style={{ display: "inline-block", marginRight: 16, opacity: 0.12 + 0.88 * u, transform: `translateY(${(1 - u) * 10}px)`, visibility: t < p.s - 0.25 ? "hidden" : "visible",
+          <span key={i} style={{ display: "inline-block", margin: "0 8px", opacity: 0.12 + 0.88 * u, transform: `translateY(${(1 - u) * 10}px)`, visibility: t < p.s - 0.25 ? "hidden" : "visible",
             ...(p.serif ? { fontFamily: FONT_SERIF, fontWeight: 400, fontSize: 74, letterSpacing: 0 } : {}) }}>{p.txt}</span>
         );
       })}
