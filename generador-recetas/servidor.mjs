@@ -390,20 +390,23 @@ const servidor = http.createServer(async (req, res) => {
       const out = await claudeJSON(prompt("ideas", {
         cocina: String(cocina || "de cualquier parte del mundo").slice(0, 40), variante: String(variante || "cualquiera").slice(0, 50),
         rareza: RAREZA[rareza] || RAREZA.rara, plato: String(plato || "").slice(0, 120), duracion: limitaDur(duracion),
-        extra: String(extra || "").slice(0, 300), hechas: hechas.join(" · ") || "ninguna todavía",
+        extra: String(extra || "").slice(0, 3000), hechas: hechas.join(" · ") || "ninguna todavía",
       }));
       return enviar(res, 200, { ideas: (out.ideas || []).slice(0, 6) });
     }
     if (req.method === "POST" && ruta === "/api/guion") {
-      const { idea, duracion, cocina, variante } = await json(req);
+      const { idea, duracion, cocina, variante, textoFijo } = await json(req);
       const d = limitaDur(duracion);
-      const guion = await claudeJSON(prompt("guion", { idea: JSON.stringify(idea, null, 1), duracion: d, palabras: Math.round(d * 2.6) }));
+      // con textoFijo (la narración de un vídeo de referencia) la voz dice ese texto tal cual; Claude solo lo reparte en escenas
+      const guion = textoFijo
+        ? await claudeJSON(prompt("guion_audio", { texto: String(textoFijo).slice(0, 4000) }))
+        : await claudeJSON(prompt("guion", { idea: JSON.stringify(idea, null, 1), duracion: d, palabras: Math.round(d * 2.6) }));
       if (guion.descartar) return enviar(res, 422, { error: `Claude propone descartar este remedio: ${guion.descartar}${guion.propuesta ? ` · Propuesta: ${guion.propuesta}` : ""}`, descartar: guion.descartar, propuesta: guion.propuesta || "" });
       if (!Array.isArray(guion.escenas) || !guion.escenas.length) throw new Error("El guion llegó incompleto, prueba otra vez");
       completarGuion(guion, { cocina: String(cocina || idea?.cocina || "").slice(0, 40), variante: String(variante || "").slice(0, 50) });
       const id = nuevoId(guion.titulo);
       escribir(path.join(PROY, id, "guion.json"), guion);
-      escribir(path.join(PROY, id, "estado.json"), { titulo: guion.titulo, plato: guion.plato, cocina: guion.cocina, duracion: d, idea, creadoGuion: new Date().toISOString() });
+      escribir(path.join(PROY, id, "estado.json"), { titulo: guion.titulo, plato: guion.plato, cocina: guion.cocina, duracion: d, idea: idea ?? null, textoFijo: textoFijo ?? null, redes: guion.redes ?? null, creadoGuion: new Date().toISOString() });
       return enviar(res, 200, { id, guion });
     }
     if ((m = ruta.match(/^\/api\/proyecto\/([a-z0-9-]+)(\/.*)?$/)) && idValido(m[1])) {

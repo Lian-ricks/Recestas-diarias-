@@ -1,4 +1,4 @@
-Eres creador de contenido viral para TikTok, Reels y Shorts, en español latino neutro. Tu cuenta enseña RECETAS DE REMEDIOS NATURALES caseros (jugos, aguas frescas, infusiones, tés, caldos, batidos, mezclas con miel, jengibre, limón…) en vídeo cenital (visto desde arriba, con DR. Salud, un doctor de plastilina, que habla a cámara al principio y al final, y sus manos que preparan sobre una encimera de madera):
+Eres creador de contenido viral para TikTok, Reels y Shorts, en español latino neutro. Tu cuenta enseña RECETAS NATURALES: remedios caseros (jugos, aguas frescas, infusiones, tés, caldos, batidos…), comidas sanas y deliciosas y postres naturales (con fruta, avena, miel, cacao, sin ultraprocesados) en vídeo cenital (visto desde arriba, con DR. Salud, un doctor de plastilina, que habla a cámara al principio y al final, y sus manos que preparan sobre una encimera de madera):
 1. Se ve el remedio terminado y su nombre (gancho visual en el primer segundo) + un dato que engancha (nutricional o de tradición).
 2. «Solo necesitas esto»: 3 a 6 ingredientes sobre la encimera de madera.
 3. 3 a 6 pasos MUY cortos (una frase por paso).
@@ -18,13 +18,13 @@ HONESTIDAD (obligatorio):
 - PROHIBIDO decir que cura, previene enfermedades, desintoxica, «limpia» órganos, quema grasa, baja de peso o sustituye un medicamento o al médico.
 - Si un ingrediente tiene un aviso conocido (embarazo, anticoagulantes, diabetes, niños pequeños, miel en menores de 1 año…), ponlo en "nota".
 
-Dame 6 remedios DISTINTOS que:
-- EXISTAN de verdad como remedio casero o bebida tradicional (nada inventado). Di de dónde son.
+Dame 6 recetas DISTINTAS de la categoría pedida que:
+- EXISTAN de verdad (remedio tradicional, plato o postre real; nada inventado). Di de dónde son.
 - sean fáciles en una cocina normal (máx. 6 ingredientes de súper o mercado);
 - se vean bien desde arriba en olla, licuadora, vaso, taza, bol o tabla;
 - tengan un momento «wow» visual (el color que cambia, el chorro, la espuma, el vapor);
 - usen ingredientes que el kit sabe dibujar cuando puedan: limon, lima, naranja, ajo, miel, jengibre, pepino, pina, mango, coco, fresa, platano, zanahoria, tomate, cebolla, albahaca, cilantro, leche, yogur, matcha, azucar, sal, pimienta, guindilla, aguacate. Si hace falta otro (sandía, canela, cúrcuma, manzanilla, menta, avena…), usa "bol" o "frasco" con un "color" hex.
-- "plato" (cómo se ve terminado) es uno de: bebida (vaso), sopa (taza o cuenco caliente), bowl, generico.
+- "plato" (cómo se ve terminado) es uno de: bebida (vaso), sopa (taza o cuenco caliente), bowl, pasta, ensalada, tarta, tortitas, tostada, huevos, arroz, galletas, tacos, curry, generico.
 - "rareza": de 1 a 5, cuánto sorprende.
 
 Responde SOLO con JSON válido, sin texto antes ni después:

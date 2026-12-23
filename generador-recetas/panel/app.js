@@ -184,6 +184,8 @@ const COCINAS = [
   { k: "Sueño y relajación", s: "stk-planta", g: "calma", v: ["Infusiones de noche", "Leches calientes", "Con manzanilla o lavanda"] },
   { k: "Piel y cabello", s: "stk-aguacate", g: "brillo", v: ["Bebidas con vitamina C", "Mascarillas caseras de cocina", "Con aguacate o miel"] },
   { k: "Remedios de la abuela", s: "stk-limon", g: "abuela", v: ["Mexicanos", "Andinos", "Caribeños", "Españoles", "De Asia", "De la India (ayurveda)"] },
+  { k: "Comidas naturales", s: "stk-plato-ensalada", g: "sano", v: ["Desayunos", "Almuerzos rápidos", "Cenas ligeras", "Con legumbres", "Bowls y ensaladas", "Sopas y cremas"] },
+  { k: "Postres naturales", s: "stk-fresa", g: "dulce", v: ["Sin azúcar añadida", "Con fruta", "Sin horno", "Con avena", "Con cacao", "Helados naturales"] },
   { k: "Sorpréndeme", s: "stk-coco", g: "?", v: [] },
 ];
 function pintarCocinas() {

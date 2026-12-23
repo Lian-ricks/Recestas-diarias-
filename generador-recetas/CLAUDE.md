@@ -131,3 +131,19 @@ Pon solo los de tu receta: plato, pop (cada ingrediente o etiqueta), hervor, chi
 - **Cámara viva**: cambia de plano en cada escena, con un golpe de zoom en los cortes y una deriva lenta. Vapor sobre la olla mientras hierve.
 - **Último paso**: «… y listo» con `Destello` y un ding.
 - **Escena de ingredientes**: en su primer fotograma ya se ven los 2 primeros ingredientes (empieza los `pop` 0,3 s antes de `esc("s02").s`); los demás van saliendo detrás.
+
+## LOTE DIARIO (3 vídeos al día en Google Drive)
+
+Cuando te pidan «el lote diario» (lo lanza una tarea programada cada noche), haz esto. Sin preguntas: es automático.
+
+1. **Preparar**: en `generador-recetas/`, si falta `node_modules`, `voz/modelo` o el modelo de Whisper, instala como en «instalar». Arranca el panel en segundo plano con `REMOTION_BROWSER` (ya está en el entorno; si no, usa `/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell`): `node servidor.mjs &` y espera a «listo».
+2. **Fecha**: la de República Dominicana, `TZ=America/Santo_Domingo date +%F` (AAAA-MM-DD).
+3. **Drive**: la carpeta de trabajo es «Remedios Caseros» (id `1ffGlkf90awG1nCwjtJJwzT6i0HVUN_nY`, dentro de otra «Remedios Caseros»). Dentro están los reels de referencia: pares `….720p.mp4` (imagen) y `….audio.mp4` (voz). Lee `registro-lotes.json` de esa carpeta (descárgalo): tiene `audiosUsados` (ids de Drive) y `titulos` (recetas ya hechas).
+4. **Vídeo 1 · remedio**: busca con `parentId = '<carpeta>' and title contains 'audio'` un audio que no esté en `audiosUsados`, descárgalo (el conector lo guarda en un archivo) y ejecuta `node herramientas/video.mjs audio <archivo>`. La voz dice su texto tal cual.
+5. **Vídeo 2 · comida**: `EVITAR="<titulos separados por | >" node herramientas/video.mjs idea "Comidas naturales" "<variante>"`, rotando la variante (Desayunos, Almuerzos rápidos, Cenas ligeras, Con legumbres, Bowls y ensaladas, Sopas y cremas).
+6. **Vídeo 3 · postre**: igual con `"Postres naturales"` (Sin azúcar añadida, Con fruta, Sin horno, Con avena, Con cacao, Helados naturales).
+   Cada comando imprime en su última línea un JSON con `id`, `titulo`, `video` (ruta del MP4 de 1080×1920) y `redes` (`titulo`, `descripcion`, `hashtags`). Si uno falla, reinténtalo una vez; si vuelve a fallar, sigue con los demás y dilo en el resumen.
+7. **Subir**: crea (o reutiliza si ya existe) la subcarpeta con la fecha dentro de la carpeta de trabajo. Sube cada MP4 con `create_file` (`base64Content` = referencia `sha256:<hash>:<ruta>`, `contentMimeType: video/mp4`, `disableConversionToGoogleType: true`), con el nombre `1 - Remedio - <titulo>.mp4`, `2 - Comida - …`, `3 - Postre - …`.
+8. **Hoja para redes**: en la misma subcarpeta crea la hoja «Publicaciones <fecha>» con `create_file` (`textContent` en CSV, `contentMimeType: text/csv`; se convierte en Hoja de cálculo de Google). Columnas: `N.º, Tipo, Archivo, Título, Descripción, Hashtags`. Si `redes` falta, escríbelos tú: título de máx. 70 caracteres con gancho, descripción de 2-3 frases naturales y 8-12 hashtags en español.
+9. **Registro**: añade el id del audio usado y los 3 títulos a `registro-lotes.json` y actualízalo en Drive (`update_file`).
+10. **Resumen**: termina con los 3 títulos, el enlace de la subcarpeta y cualquier fallo.

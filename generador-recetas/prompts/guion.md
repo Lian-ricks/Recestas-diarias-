@@ -1,4 +1,4 @@
-Eres guionista de vídeos virales (TikTok, Reels, Shorts) en español latino neutro. Formato: RECETA DE REMEDIO NATURAL casero (jugo, infusión, caldo, batido…) vista desde arriba, con manos que lo preparan. No hay marcas, academias ni ventas: solo la receta. Escribe el guion de esta receta:
+Eres guionista de vídeos virales (TikTok, Reels, Shorts) en español latino neutro. Formato: RECETA NATURAL (remedio casero, comida o postre sano y delicioso). DR. Salud, un doctor de plastilina, habla a cámara en el gancho y el cierre; en medio se ven sus manos preparándola desde arriba. No hay marcas, academias ni ventas: solo la receta. Escribe el guion de esta receta:
 
 {{idea}}
 
@@ -36,6 +36,6 @@ AUTOCHEQUEO en silencio antes de responder (si falla algo, reescribe):
 La HONESTIDAD manda también aquí: la tensión sale de la contradicción, la tradición o el dato curioso, nunca de prometer curas.
 
 Responde SOLO con JSON válido, sin texto antes ni después:
-{"titulo":"…","remate":"la respuesta final, escrita primero","origen":"…","plato":"arroz","colorPlato":"#DDAA3E","dato":"…","ingredientes":[{"nombre":"…","tipo":"…"}],
+{"titulo":"…","remate":"la respuesta final, escrita primero","redes":{"titulo":"máx. 70 caracteres, con gancho","descripcion":"2-3 frases naturales","hashtags":"8-12 hashtags en español"},"origen":"…","plato":"arroz","colorPlato":"#DDAA3E","dato":"…","ingredientes":[{"nombre":"…","tipo":"…"}],
  "escenas":[{"id":"s01","titulo":"GANCHO","accion":"…","lineas":[{"id":"s01a","tipo":"gancho","txt":"…"},{"id":"s01b","tipo":"dato","txt":"…"}]}]}
 Los id de escena son s01, s02… y los de línea s01a, s01b…
