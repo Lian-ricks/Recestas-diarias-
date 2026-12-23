@@ -1,0 +1,151 @@
+{
+ "titulo": "Omusoba: fideos envueltos en tortilla",
+ "origen": "Japón",
+ "plato": "huevos",
+ "colorPlato": "#F2C14E",
+ "dato": "En los festivales de verano de Japón se vende en los mismos puestos que el yakisoba, envuelto en huevo.",
+ "ingredientes": [
+  {
+   "nombre": "fideos",
+   "tipo": "fideos"
+  },
+  {
+   "nombre": "repollo",
+   "tipo": "bol",
+   "color": "#A8D07A"
+  },
+  {
+   "nombre": "carne",
+   "tipo": "carne"
+  },
+  {
+   "nombre": "salsa de soja",
+   "tipo": "soja"
+  },
+  {
+   "nombre": "huevo",
+   "tipo": "huevo"
+  },
+  {
+   "nombre": "mayonesa",
+   "tipo": "frasco",
+   "color": "#F3E9C8"
+  }
+ ],
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "accion": "El paquete amarillo de tortilla con rayas de mayonesa en el plato, unos palillos y una mano que lo abre y deja ver los fideos.",
+   "lineas": [
+    {
+     "id": "s01a",
+     "tipo": "gancho",
+     "txt": "*Omusoba*: fideos *envueltos* en tortilla.",
+     "tts": "Omu-soba: fideos envueltos en tortilla."
+    },
+    {
+     "id": "s01b",
+     "tipo": "dato",
+     "txt": "En Japón lo venden en los *festivales* de verano."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "INGREDIENTES",
+   "accion": "Los ingredientes van apareciendo sobre el mármol en dos columnas, cada uno con su etiqueta verde.",
+   "lineas": [
+    {
+     "id": "s02a",
+     "tipo": "ingredientes",
+     "txt": "Solo necesitas *esto*."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "SALTEAR",
+   "accion": "En la sartén caliente cae la carne, luego el repollo y los fideos; las pinzas lo mezclan todo y después cae un chorrito de soja que lo oscurece.",
+   "lineas": [
+    {
+     "id": "s03a",
+     "tipo": "paso",
+     "txt": "Saltea *carne*, repollo y fideos."
+    },
+    {
+     "id": "s03b",
+     "tipo": "paso",
+     "txt": "Échales un chorrito de *soja* y apártalos."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "TORTILLA",
+   "accion": "El huevo batido cae en la sartén limpia y una mano la inclina para que se extienda en una tortilla fina y redonda.",
+   "lineas": [
+    {
+     "id": "s04a",
+     "tipo": "paso",
+     "txt": "Haz una tortilla *fina* de huevo."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "RELLENAR",
+   "accion": "Las pinzas toman un montón de fideos salteados y lo dejan en el centro de la tortilla.",
+   "lineas": [
+    {
+     "id": "s05a",
+     "tipo": "paso",
+     "txt": "Pon los *fideos* en el centro."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "CERRAR Y VOLTEAR",
+   "accion": "Los bordes de la tortilla se doblan sobre los fideos y la sartén se voltea sobre el plato, donde queda un paquete amarillo perfecto.",
+   "lineas": [
+    {
+     "id": "s06a",
+     "tipo": "paso",
+     "txt": "Cierra la tortilla como un *regalo*."
+    },
+    {
+     "id": "s06b",
+     "tipo": "paso",
+     "txt": "Voltéala *entera* sobre el plato."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "MAYONESA",
+   "accion": "El frasco de mayonesa dibuja rayas en zigzag sobre el paquete amarillo y salta un destello.",
+   "lineas": [
+    {
+     "id": "s07a",
+     "tipo": "paso",
+     "txt": "Dibuja rayas de *mayonesa*… y *listo*."
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "titulo": "CIERRE",
+   "accion": "El omusoba terminado en primer plano, con vapor; unos palillos lo abren y dejan ver los fideos humeantes, con zoom lento.",
+   "lineas": [
+    {
+     "id": "s08a",
+     "tipo": "cierre",
+     "txt": "¿Tú lo *probarías*?"
+    }
+   ]
+  }
+ ],
+ "cocina": "Japonesa",
+ "variante": "Callejera (takoyaki, okonomiyaki)"
+}

@@ -1,0 +1,52 @@
+// MOTOR (no lo edita Claude): subtítulos cinéticos arriba a la izquierda, como en la referencia.
+// Cada palabra aparece cuando se dice; lo que va entre *asteriscos* sale en serif cursiva (la palabra que importa).
+import React from "react";
+import { C, FONT_SANS, FONT_SERIF, k } from "./kit/util";
+import { LINEAS, palabras } from "./kit/tiempo";
+
+type Pal = { txt: string; serif: boolean; s: number };
+type Trozo = { s: number; e: number; pal: Pal[] };
+
+const trocear = (l: (typeof LINEAS)[number]): Trozo[] => {
+  let serif = false;
+  const crudas = l.txt.replace(/\s+/g, " ").trim().split(" ");
+  const pal = crudas.map((w) => {
+    const abre = w.startsWith("*"), cierra = w.replace(/[.,!?…:;»"]+$/, "").endsWith("*");
+    if (abre) serif = true;
+    const p = { txt: w.replace(/\*/g, ""), serif, s: 0 };
+    if (cierra) serif = false;
+    return p;
+  });
+  const medidas = palabras(l.id);
+  const dur = Math.max(0.3, l.e - l.s);
+  if (medidas.length === pal.length && !l.tts) pal.forEach((p, i) => (p.s = medidas[i][0]));
+  else {
+    const tot = pal.reduce((a, p) => a + p.txt.length + 2, 0);
+    let acc = 0;
+    pal.forEach((p) => { p.s = l.s + (dur * acc) / tot; acc += p.txt.length + 2; });
+  }
+  // líneas largas: en dos trozos (por la puntuación más cercana a la mitad)
+  if (pal.length <= 8) return [{ s: l.s, e: l.e, pal }];
+  let corte = Math.floor(pal.length / 2);
+  for (let d = 0; d < 3; d++) { if (/[,.;:…]$/.test(pal[corte - 1 + d]?.txt ?? "")) { corte += d; break; } if (/[,.;:…]$/.test(pal[corte - 1 - d]?.txt ?? "")) { corte -= d; break; } }
+  return [{ s: l.s, e: pal[corte].s, pal: pal.slice(0, corte) }, { s: pal[corte].s, e: l.e, pal: pal.slice(corte) }];
+};
+
+const TROZOS: Trozo[] = LINEAS.filter((l) => !l.nosub && l.txt?.trim()).flatMap(trocear);
+TROZOS.forEach((x, i) => { const sig = TROZOS[i + 1]; x.e = sig && sig.s - x.e < 0.9 ? sig.s : x.e + 0.5; });
+
+export const Subtitulos: React.FC<{ t: number }> = ({ t }) => {
+  const c = TROZOS.find((x) => t >= x.s - 0.05 && t < x.e);
+  if (!c) return null;
+  return (
+    <div style={{ position: "absolute", left: 70, top: 150, width: 900, fontFamily: FONT_SANS, fontWeight: 500, fontSize: 62, lineHeight: 1.12, color: C.tinta, letterSpacing: -0.5 }}>
+      {c.pal.map((p, i) => {
+        const u = k(t, p.s - 0.06, p.s + 0.12);
+        return (
+          <span key={i} style={{ display: "inline-block", marginRight: 16, opacity: 0.12 + 0.88 * u, transform: `translateY(${(1 - u) * 10}px)`, visibility: t < p.s - 0.25 ? "hidden" : "visible",
+            ...(p.serif ? { fontFamily: FONT_SERIF, fontWeight: 400, fontSize: 74, letterSpacing: 0 } : {}) }}>{p.txt}</span>
+        );
+      })}
+    </div>
+  );
+};

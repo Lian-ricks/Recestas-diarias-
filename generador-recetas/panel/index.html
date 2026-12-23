@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Recetas del mundo · Panel</title>
+  <link rel="icon" href="img/stk-plato-ramen.png" />
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body data-paso="1">
+  <!-- mármol de fondo con la sombra de una ventana -->
+  <div class="marmol" aria-hidden="true"><svg id="vetas" preserveAspectRatio="xMidYMid slice"></svg><div class="ventana"></div></div>
+  <!-- ingredientes que flotan, se arrastran y se dejan tocar -->
+  <div class="pegatinas" id="pegatinas" aria-hidden="true"></div>
+
+  <header class="barra">
+    <a class="marca" href="#" id="aInicio" title="Volver al inicio">
+      <img src="img/stk-plato-ramen.png" alt="" />
+      <span><b>Recetas <i>del mundo</i></b><small>recetas raras · vista cenital</small></span>
+    </a>
+    <div class="chips" id="chips"></div>
+  </header>
+
+  <main>
+    <section class="heroe">
+      <div class="heroe-txt">
+        <p class="sobre" id="heroeSobre">Nicho de cocina · <b>recetas raras del mundo</b></p>
+        <h1 id="heroeTitulo">¿En serio <em>eso se come</em>?</h1>
+        <p class="bajada" id="heroeBajada">Eliges la cocina y la variante. Claude busca recetas raras que existen de verdad, las cocina en vídeo y tú solo pones la voz.</p>
+      </div>
+      <div class="mascota" id="mascota">
+        <div class="bocadillo" id="mascotaDice">¡A cocinar!</div>
+        <img id="mascotaImg" src="img/stk-sarten.png" alt="" />
+      </div>
+    </section>
+
+    <ol class="pasos" id="pasos">
+      <li data-p="1" class="activo"><span>1</span>Cocina</li><li data-p="2"><span>2</span>Recetas</li><li data-p="3"><span>3</span>Guion y voz</li><li data-p="4"><span>4</span>Vídeo</li>
+    </ol>
+    <div class="proyecto-barra oculto" id="proyBarra">
+      <span>Receta: <b id="proyTitulo"></b></span>
+      <button type="button" class="minimizar" id="minimizar" title="Este vídeo sigue avanzando en «En el fuego»; mientras, empiezas otro">⤡ Minimizar y hacer otra</button>
+    </div>
+    <button type="button" class="en-proceso oculto" id="enProceso">
+      <img src="img/stk-olla.png" alt="" />
+      <span class="ep-txt"><b>Tu vídeo está en el fuego</b><small id="enProcesoEtapa">Preparando</small><span class="barrita"><i id="enProcesoBarra"></i></span></span>
+      <span class="ep-pct" id="enProcesoPct">0%</span>
+    </button>
+
+    <!-- 1 · COCINA -->
+    <section class="paso" id="p1">
+      <div class="cab-paso"><h2>¿De qué <em>cocina</em>?</h2><span class="nota">Elige una cocina y luego su variante.</span></div>
+      <div class="cocinas" id="cocinas"></div>
+      <div class="variantes oculto" id="variantesCaja">
+        <span class="etq" id="variantesTit">Variante</span>
+        <div class="chips-var" id="variantes"></div>
+      </div>
+
+      <div class="cab-paso mt"><h2>¿Qué tan <em>rara</em>?</h2><span class="nota">Siempre son platos reales: nada inventado.</span></div>
+      <div class="rarezas" id="rarezas">
+        <button type="button" class="rareza" data-r="curiosa"><span class="chiles" aria-hidden="true"><i></i></span><b>Curiosa</b><small>poco conocida, da ganas de probarla</small></button>
+        <button type="button" class="rareza elegida" data-r="rara"><span class="chiles" aria-hidden="true"><i></i><i></i></span><b>Rara</b><small>«¿en serio eso se come?»</small></button>
+        <button type="button" class="rareza" data-r="rarisima"><span class="chiles" aria-hidden="true"><i></i><i></i><i></i></span><b>Rarísima</b><small>lo más extraño que existe</small></button>
+      </div>
+
+      <div class="otra">
+        <label for="plato">¿Un plato concreto?</label>
+        <input id="plato" maxlength="120" placeholder="Ej.: tteokbokki con queso, onigiri de mayonesa, tacos de chapulines…" />
+      </div>
+      <div class="ajustes">
+        <div class="dial-caja">
+          <span class="etq">Duración</span>
+          <div class="dial" id="dial" tabindex="0" role="slider" aria-valuemin="20" aria-valuemax="60" aria-label="Duración en segundos">
+            <svg viewBox="0 0 240 240"><circle class="pista" cx="120" cy="120" r="96" /><circle class="lleno" id="dialArco" cx="120" cy="120" r="96" /><g id="marcas"></g><circle class="perilla" id="dialPerilla" r="15" cx="120" cy="24" /></svg>
+            <div class="dial-num"><b id="dialSeg">30</b><span id="dialMin">0:30 min</span></div>
+          </div>
+          <small>De 25 a 35 s suele retener mejor</small>
+        </div>
+        <div class="extra">
+          <label for="extra">Algo que quieras (opcional)</label>
+          <textarea id="extra" rows="4" maxlength="300" placeholder="Ej.: dulce y salado a la vez, sin horno, de comida callejera, que lleve picante…"></textarea>
+          <div class="reparto" id="reparto"></div>
+        </div>
+      </div>
+      <div class="fila">
+        <span></span>
+        <button class="cta" id="pedirIdeas">Busca 6 recetas raras <span>✦</span></button>
+      </div>
+    </section>
+
+    <!-- 2 · RECETAS -->
+    <section class="paso oculto" id="p2">
+      <h2>Elige <em>la receta</em></h2>
+      <p class="nota">Cada una trae de dónde es, el dato curioso del gancho, sus ingredientes, los pasos y el momento «wow».</p>
+      <div class="ideas" id="ideas"></div>
+      <div class="fila">
+        <button class="atras" data-ir="1">← Otra cocina</button>
+        <button class="sec" id="otrasIdeas">Otras 6 recetas ↻</button>
+      </div>
+    </section>
+
+    <!-- 3 · GUION + VOZ -->
+    <section class="paso oculto" id="p3">
+      <h2 id="tituloGuion">Tu guion</h2>
+      <div class="resumen" id="resumen"></div>
+      <p class="nota">Haz clic en una línea para corregirla. Lo que va entre <b>*asteriscos*</b> sale en <em class="serif">cursiva elegante</em>.</p>
+      <div class="guion" id="guion"></div>
+
+      <h2 class="mt">La <em>voz</em></h2>
+      <div class="decisiones">
+        <button class="decide" id="vozEleven">
+          <span class="letra">1</span>
+          <strong>ElevenLabs <em>recomendado</em></strong>
+          <span>Copias la narración ya con emociones, la generas en ElevenLabs (modelo v3) y subes un solo audio. Whisper mide cada palabra.</span>
+        </button>
+        <button class="decide" id="vozKokoro">
+          <span class="letra gris">2</span>
+          <strong>Voz gratis con Kokoro</strong>
+          <span>Se genera en tu PC, sin internet. Suena más robótica: sirve para probar.</span>
+        </button>
+      </div>
+      <div class="eleven oculto" id="eleven">
+        <div class="botones">
+          <button type="button" class="cta" id="copiarTodo">Copiar narración con emociones</button>
+          <label class="cta sec" id="subirCompleto"><span>Subir audio</span><input type="file" accept="audio/*" /></label>
+        </div>
+        <div class="soltar" id="soltar">…o arrastra aquí el mp3 de ElevenLabs</div>
+        <pre class="previa oculto" id="previaEtiquetas"></pre>
+      </div>
+      <div class="trabajo oculto" id="trabajoVoz"></div>
+      <div class="fila">
+        <button class="atras" data-ir="2">← Otra receta</button>
+        <button class="cta oculto" id="crearVideo">Crear el vídeo <span>▶</span></button>
+      </div>
+    </section>
+
+    <!-- 4 · VÍDEO -->
+    <section class="paso oculto" id="p4">
+      <h2>Tu vídeo, <em>al fuego</em></h2>
+      <div class="cocinando" id="cocinando">
+        <div class="olla-prog" id="ollaProg">
+          <div class="olla-vapor"><i></i><i></i><i></i></div>
+          <div class="olla-cuerpo"><div class="olla-agua" id="ollaAgua"></div><div class="olla-burbujas"><i></i><i></i><i></i><i></i><i></i></div></div>
+        </div>
+        <div class="coc-txt"><b id="anilloPct">0%</b><span id="anilloEtapa">Preparando</span></div>
+      </div>
+      <div class="consola" id="consola"></div>
+      <div class="render-pie" id="renderPie">
+        <span>Puedes minimizarlo: sigue en el fuego mientras haces otra receta.</span>
+        <button type="button" class="minimizar" id="minimizar2">⤡ Minimizar y hacer otra</button>
+      </div>
+      <div class="listo oculto" id="listo">
+        <video id="reproductor" controls playsinline></video>
+        <div class="acciones">
+          <img src="img/stk-plato-ramen.png" alt="" class="celebra" />
+          <p class="felicidades">¡Receta <em>servida</em>!</p>
+          <p class="nota" id="enDescargas"></p>
+          <button class="cta" id="abrirDescargas">Abrir mi carpeta Descargas</button>
+          <a class="sec" id="descargar" download>Descargar otra copia ↓</a>
+          <button class="sec" id="otraReceta">Hacer otra receta →</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="recientes" id="recientes"></section>
+  </main>
+
+  <aside class="dock" id="dock" aria-label="Vídeos en el fuego" hidden></aside>
+
+  <div class="modal oculto" id="modal" role="dialog" aria-modal="true">
+    <div class="modal-caja"><button class="cerrar" id="cerrarModal" aria-label="Cerrar">✕</button><video id="modalVideo" controls playsinline loop></video><p id="modalTxt"></p></div>
+  </div>
+  <div class="cargando oculto" id="cargando">
+    <div class="carga-caja"><img src="img/stk-olla.png" alt="" id="cargandoImg" /><div class="puntos"><i></i><i></i><i></i></div><p id="cargandoTxt">Claude está pensando…</p></div>
+  </div>
+  <div class="aviso oculto" id="aviso"></div>
+  <canvas class="confeti" id="confeti"></canvas>
+  <script src="app.js"></script>
+</body>
+</html>

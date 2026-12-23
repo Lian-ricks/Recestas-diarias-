@@ -1,0 +1,64 @@
+{
+ "titulo": "Omusoba: fideos envueltos en tortilla",
+ "plato": "huevos",
+ "cocina": "Japonesa",
+ "duracion": 30,
+ "idea": {
+  "titulo": "Omusoba: fideos envueltos en tortilla",
+  "origen": "Kansai (Japón), festivales callejeros",
+  "cocina": "Japonesa",
+  "rareza": 3,
+  "gancho": "Fideos fritos con salsa envueltos en una tortilla de huevo como si fuera un regalo",
+  "dato": "En los festivales de verano de Japón se vende en los mismos puestos que el yakisoba, envuelto en huevo.",
+  "plato": "huevos",
+  "color": "#F2C14E",
+  "utensilios": [
+   "sarten",
+   "pinzas",
+   "plato"
+  ],
+  "ingredientes": [
+   {
+    "nombre": "fideos",
+    "tipo": "fideos"
+   },
+   {
+    "nombre": "repollo",
+    "tipo": "bol",
+    "color": "#A8D07A"
+   },
+   {
+    "nombre": "carne",
+    "tipo": "carne"
+   },
+   {
+    "nombre": "salsa de soja",
+    "tipo": "soja"
+   },
+   {
+    "nombre": "huevo",
+    "tipo": "huevo"
+   },
+   {
+    "nombre": "mayonesa",
+    "tipo": "frasco",
+    "color": "#F3E9C8"
+   }
+  ],
+  "pasos": [
+   "Saltea carne, repollo y fideos.",
+   "Échales la salsa y apártalos.",
+   "Haz una tortilla fina de huevo.",
+   "Pon los fideos en el centro.",
+   "Cierra la tortilla y dale la vuelta en el plato.",
+   "Dibuja rayas de mayonesa… listo."
+  ],
+  "magia": "La tortilla cerrada se voltea entera y queda un paquete amarillo perfecto",
+  "nota": "Lo típico es salsa yakisoba; la imitas con soja, salsa inglesa y una pizca de azúcar."
+ },
+ "creadoGuion": "2026-12-04T13:39:59.695Z",
+ "voz": "kokoro",
+ "duracionReal": 21.4,
+ "video": "video.mp4",
+ "creado": "2026-12-06T15:10:06.861Z"
+}

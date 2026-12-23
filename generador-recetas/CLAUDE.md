@@ -1,0 +1,125 @@
+# Panel «Recetas del mundo»: reglas para Claude
+
+Este proyecto hace vídeos verticales (1080×1920, 30 fps, de 20 a 60 s) de **recetas raras de cocinas del mundo**, vistas desde arriba. Es solo contenido de cocina: **sin marcas, academias, ventas ni llamadas a la acción**.
+1. **Gancho**: el plato terminado, su nombre y un dato curioso («En Japón esto se come…»).
+2. **Ingredientes**: «Solo necesitas esto», con etiquetas verdes.
+3. **Pasos**: 4 a 6 pasos muy cortos, vistos desde arriba, con manos de uñas verde lima que cocinan sobre mármol.
+4. **Cierre**: el plato terminado otra vez y una pregunta para que comenten («¿La probarías?»).
+
+Todo se dibuja con código: no hay fotos, ni IA de imagen o vídeo, ni emojis.
+
+El panel (`servidor.mjs`) te llama con `claude -p` en cuatro momentos:
+- para dar 6 recetas;
+- para escribir el guion;
+- para poner las emociones de ElevenLabs;
+- para escribir el código de las escenas de la receta.
+
+Responde **solo** lo que pide cada prompt.
+
+## Cuando la persona te escribe en el chat «instalar», «abrir» o «iniciar»
+
+Esto aplica solo en una conversación normal con la persona, nunca cuando te llama el panel.
+- **instalar**:
+  1. Revisa que haya Node.js 20 o más nuevo y Python 3.10 o más nuevo. Si falta alguno, instálalo con winget.
+  2. Ejecuta `npm install --no-fund --no-audit`.
+  3. Instala los paquetes de Python: `python -m pip install faster-whisper soundfile numpy scipy pyloudnorm kokoro-onnx==0.6.1`.
+  4. Si faltan los efectos, genéralos con `python herramientas/sfx_cocina.py`.
+- **abrir**:
+  1. Arranca `node servidor.mjs` en segundo plano.
+  2. Cuando diga «listo en http://localhost:4555», abre esa dirección.
+  3. Explica el uso en 3 líneas:
+     - en «Cocina», elige la cocina, la variante, lo rara que la quieres y la duración;
+     - elige una de las 6 recetas;
+     - revisa el guion, sube la voz de ElevenLabs (o usa Kokoro) y pulsa «Crear el vídeo». El MP4 se copia solo a Descargas.
+
+## Cuando escribes las escenas de una receta
+
+- Escribe **un solo archivo**: `motor/src/episodios/<id>/escenas.tsx`. No toques:
+  - `motor/src/kit/`, `Video.tsx`, `final.tsx`, `capas.tsx`;
+  - `ep.ts`, `actual.ts` ni los JSON.
+- Escribe **todas** las escenas del guion: el gancho, los ingredientes, los pasos y el cierre.
+- **Lo que ya pone el motor; no lo dibujes:** los subtítulos cinéticos de arriba a la izquierda (con las *palabras clave* en cursiva) y la música.
+- **Nunca** dibujes logos, nombres de marca, de canal o de academia, flechas de «toca aquí» ni nada de venta.
+- **Cierre** (última escena, línea `cierre`): el plato terminado grande y bonito, con `Destello`, vapor si es caliente, una mano que lo acerca o prueba con tenedor/palillos, y un zoom lento hacia el plato.
+- **Cocina del plato**: ambienta con objetos de su cocina dibujados por código (palillos, wok con `Sarten`, cuenco de soja, esterilla de bambú, tortillas…). Si algo no está en el kit, dibújalo tú en el mismo `escenas.tsx` como SVG simple con la paleta `C` (formas planas, sombra suave con `Sombra`), con el mismo estilo cenital.
+- Tus escenas deben ser **funciones puras del tiempo `t`**: lo que dibujas en `t` depende solo de `t`, sin estados ni azar no fijado (usa `rnd(semilla)`).
+- El **fotograma 0 es el gancho visual**: el plato terminado grande y apetitoso, con una mano. Tiene que impactar desde el primer cuadro.
+- `t` está en **segundos absolutos** del vídeo. Nunca escribas segundos a mano. Usa:
+  - `V("s03a").s` y `V("s03a").e`: inicio y fin de una línea de voz;
+  - `esc("s03").s` y `esc("s03").e`: inicio y fin de una escena;
+  - `en("s03a", 0.6)`: el 60 % de una línea, por ejemplo cuando se dice la palabra «ajo» al final de la frase.
+
+### Contrato del archivo
+
+```tsx
+import React from "react";
+import { Mundo, Cam, Sombra, camara, golpeZoom, deriva, Mano, Fogon, Olla, Sarten, Salsa, Espagueti, Trocitos, Tabla, Cuchillo, Rallador, Planta, Trapo,
+  Cuchara, Pinzas, Tenedor, Bol, Vaso, Ing, Plato, Vapor, Chorro, Cae, Destello, Etiqueta, C, GUION, V, esc, en, k, io, outC, lerp, pop, anima, remolino, vaiven, rnd } from "../../kit";
+import type { Sfx } from "../../Video";
+
+export const ESCENAS: Record<string, React.FC<{ t: number }>> = { s01: S01 /* …una por escena de la receta */ };
+export const SONIDOS: { s: Sfx; t: number; v?: number }[] = [{ s: "chisporroteo", t: en("s03a", 0.2) }];
+```
+
+- Cada escena devuelve `<Mundo cam={…}>…</Mundo>`: un SVG de 1080×1920 visto desde arriba, con el mármol ya puesto. Las coordenadas del mundo coinciden con la pantalla cuando la cámara es `{ cx: 540, cy: 960, z: 1 }`.
+- **Una cocina fija y la cámara se mueve por ella** (como en la referencia). Define una vez `const Cocina = ({t}) => …` con el fogón, la olla, la sartén, la tabla y la planta en posiciones fijas. Su contenido sale de funciones puras de `t`, por ejemplo `EnSarten` y `EnOlla`: lo que ya se echó se queda dentro. Cada escena:
+  1. dibuja `<Cocina t={t} />`;
+  2. encima, las manos y el utensilio de esa acción;
+  3. y elige su plano.
+- **Cámara**:
+  - `camara(t, [{ t, cx, cy, z }, …])` hace un movimiento suave entre claves;
+  - `golpeZoom(cam, t, [cortes])` da un golpe de zoom en cada corte;
+  - `deriva(cam, t, a, b, dz)` hace un zoom lento.
+  - Usa primeros planos de la sartén (`z` de 1.5 a 1.8) para rallar, exprimir, remover y salpimentar, y planos medios (`z` de 1.1 a 1.3) para pasar cosas de un recipiente a otro.
+- **Movimiento de manos**:
+  - `anima(t, [{ t, x, y, rot }, …])` mueve entre posiciones;
+  - `vaiven(t, porSeg)` va de −1 a 1, para rallar o batir;
+  - `remolino(t, radio, vueltas)` da `[dx, dy]` para remover.
+  - Las manos entran desde abajo: la derecha por abajo a la derecha (`rot` de −20 a −50) y la izquierda (`lado="izq"`) por abajo a la izquierda (`rot` de 20 a 50). Nunca se quedan quietas: respiran (`Math.sin(t*2)*6`).
+- **Composición**: deja libre la franja de los subtítulos (arriba, de 120 a 340 en pantalla). El sujeto va en el centro o un poco abajo.
+
+### El kit (`motor/src/kit`)
+
+- **`mano.tsx`: `Mano`**, vista desde arriba, con uñas largas lima y manga de punto.
+  - `x` e `y` son el centro de la palma. Con `rot=0` los dedos apuntan arriba.
+  - Props: `s` (tamaño), `lado` ("der" o "izq"), `cierra` (0 abierta, 1 agarra), `indice` (cierre solo del índice; para señalar, `cierra={0.9} indice={0}`), `pulgar`, `abre` y `manga`.
+  - Lo que sostiene se dibuja DESPUÉS de la mano, cerca de las uñas (unos 180 px por delante del centro de la palma, en la dirección de `rot`).
+  - `puntaIndice(m)` da dónde queda la punta del índice.
+- **`cocina.tsx`**:
+  - `Fogon`: `fuegos` son los anillos `[x, y, r]` relativos al centro; `on` va de 0 a 1 por fuego.
+  - `Olla` (`t`, `r`, `agua`, `hierve`; children = contenido recortado) y `Sarten` (`r`, `mango` en grados; children recortado).
+  - `Salsa`: líquido que cubre el fondo, con `nivel`, `color` y `t`.
+  - `Espagueti`: `cocido` < 0.5 = abanico crudo; `giro` = grados al remover.
+  - `Trocitos`: picado, ralladura o pimienta ya dentro. Props: `n`, `u` (cuántos ya cayeron), `color`, `tam` y `forma` (punto, tira u hoja).
+  - Utensilios: `Tabla`, `Cuchillo`, `Rallador`, `Planta`, `Trapo`, `Bol` (children), `Cuchara` (`acero` = cucharón), `Pinzas` (`abre`), `Tenedor` y `Vaso` (`color`, `hielo`, `rodaja`).
+- **`ingredientes.tsx`: `<Ing tipo x y s rot color />`**. Tipos: limon, limonMitad, lima, naranja, ajo, dienteAjo, mantequilla, pasta, queso, pimienta (molinillo), sal, azucar, harina, arroz, aceite, miel, frasco, huevo, tomate, cebolla, albahaca, leche, nata, chocolate, fresa, platano, aguacate, pan, pollo, zanahoria, champinon, pimiento; de cocinas del mundo: soja (cuenco de salsa; `color` para otras salsas), nori, tofu, guindilla, jengibre, sesamo, cebolleta, cilantro, fideos, gamba, salmon, carne, tortilla, maiz, coco, kimchi, curry, pepino, mango, pina, frijoles, yogur y matcha; y bol (bol con `color`, para lo que no está en el catálogo).
+- **`platos.tsx`: `<Plato comida x y s color giro />`**. `comida`: pasta, sopa, ensalada, tarta, tortitas, tostada, huevos, arroz, bowl, galletas o generico. También ramen, sushi, gyozas, tacos, curry y brochetas. Usa `GUION.plato` y `GUION.colorPlato` en el gancho y el cierre.
+- **`efectos.tsx`**, dentro del Mundo:
+  - `Vapor`;
+  - `Chorro`: de (x1,y1) a (x2,y2) mientras `u` va de 0 a 1;
+  - `Cae`: lluvia de trocitos entre los segundos `a` y `b`, para rallar, salpimentar o echar picado;
+  - `Destello`: brillo cuando algo queda perfecto;
+  - `Etiqueta`: la etiqueta verde manuscrita con línea para los ingredientes.
+- **`util.ts`**:
+  - la paleta `C`;
+  - `k(t, a, b)`: progreso de 0 a 1;
+  - `pop(t, at)`: aparición con rebote;
+  - `io` y `outC`: curvas;
+  - `lerp`;
+  - `rnd(seed)()`: azar fijo.
+
+### Sonidos (`SONIDOS`)
+
+Pon solo los de tu receta: plato, pop (cada ingrediente o etiqueta), hervor, chisporroteo (algo cae en la sartén caliente), corte, rallar, chorrito, remover, molinillo, whoosh, ding (en «listo»), click y tic. El motor los deja ≥12 dB por debajo de la voz; no subas `v` por encima de 1,3.
+
+### Calidad mínima (mira la referencia)
+
+- **Escena de ingredientes**:
+  - salen de `GUION.ingredientes`, repartidos en 2 columnas, cada uno con su `Etiqueta`;
+  - aparecen uno tras otro con `pop`, con un sonido pop cada uno.
+- **Cada paso se VE**: lo que dice la frase pasa en pantalla en ese momento. Cae la mantequilla y se derrite, el ajo cae en trocitos, la ralladura llueve, el chorrito cae y la pasta entra.
+- **Acumulación**: lo que se echó se queda en la sartén hasta el final. Al remover, todo gira junto (`giro`).
+- **Cámara viva**: cambia de plano en cada escena, con un golpe de zoom en los cortes y una deriva lenta. Vapor sobre la olla mientras hierve.
+- **Último paso**: «… y listo» con `Destello` y un ding.
+- **Primer fotograma**: el plato ya terminado, grande, con su ambientación. Nunca un fotograma vacío.
+- **Escena de ingredientes**: en su primer fotograma ya se ven los 2 primeros ingredientes (empieza los `pop` 0,3 s antes de `esc("s02").s`); los demás van saliendo detrás.
