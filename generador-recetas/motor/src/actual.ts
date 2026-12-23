@@ -1,2 +1,2 @@
 // LO ESCRIBE EL SERVIDOR: escenas del episodio que se está renderizando.
-export * from "./episodios/omusoba-fideos-envueltos-en-tortilla-mx916de6/escenas";
+export * from "./episodios/jugo-de-sandia-con-agua-de-coco-y-li-my07anjc/escenas";

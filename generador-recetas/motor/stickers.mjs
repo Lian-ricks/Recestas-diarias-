@@ -2,6 +2,7 @@
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { renderStill, selectComposition } from "@remotion/renderer";
+import { NAV } from "./render.mjs";
 import { empaquetar } from "./render.mjs";
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const TODOS = ["limon", "limonMitad", "ajo", "mantequilla", "queso", "tomate", "huevo", "aguacate", "fresa", "albahaca", "pimienta", "chocolate", "pasta", "champinon",
@@ -12,7 +13,7 @@ const TODOS = ["limon", "limonMitad", "ajo", "mantequilla", "queso", "tomate", "
 const CUALES = process.argv.length > 2 ? process.argv.slice(2) : TODOS;
 const serveUrl = await empaquetar();
 for (const cual of CUALES) {
-  const comp = await selectComposition({ serveUrl, id: "Sticker", inputProps: { cual } });
-  await renderStill({ composition: comp, serveUrl, frame: 0, output: path.join(AQUI, "..", "panel", "img", `stk-${cual}.png`), imageFormat: "png", inputProps: { cual } });
+  const comp = await selectComposition({ serveUrl, id: "Sticker", inputProps: { cual }, ...NAV });
+  await renderStill({ composition: comp, serveUrl, frame: 0, output: path.join(AQUI, "..", "panel", "img", `stk-${cual}.png`), imageFormat: "png", inputProps: { cual }, ...NAV });
   console.log("stk-" + cual);
 }

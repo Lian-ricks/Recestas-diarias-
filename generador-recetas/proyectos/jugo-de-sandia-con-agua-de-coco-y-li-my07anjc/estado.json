@@ -1,0 +1,55 @@
+{
+ "titulo": "Jugo de sandía con agua de coco y lima",
+ "plato": "bebida",
+ "cocina": "Hidratación y frescura",
+ "duracion": 30,
+ "idea": {
+  "titulo": "Jugo de sandía con agua de coco y lima",
+  "origen": "Bebida popular en Brasil y el Caribe",
+  "cocina": "Hidratación y frescura",
+  "rareza": 2,
+  "gancho": "Dos frutas que son casi pura agua, juntas en un vaso rojo brillante",
+  "dato": "La sandía es más del 90 % agua y el agua de coco tiene potasio.",
+  "plato": "bebida",
+  "color": "#E8394F",
+  "utensilios": [
+   "licuadora",
+   "vaso",
+   "tabla"
+  ],
+  "ingredientes": [
+   {
+    "nombre": "sandía",
+    "tipo": "bol",
+    "color": "#E8394F"
+   },
+   {
+    "nombre": "agua de coco",
+    "tipo": "coco"
+   },
+   {
+    "nombre": "lima",
+    "tipo": "lima"
+   },
+   {
+    "nombre": "hielo",
+    "tipo": "bol",
+    "color": "#DDEFF7"
+   }
+  ],
+  "pasos": [
+   "Corta la sandía en trozos y ponla en la licuadora.",
+   "Añade un vaso de agua de coco.",
+   "Licúa un minuto.",
+   "Sirve en un vaso con hielo.",
+   "Exprime media lima encima y listo."
+  ],
+  "magia": "El chorro rojo cayendo en el vaso con hielo y la lima exprimida encima",
+  "nota": "Sin azúcar añadida. Si tienes problemas de riñón o te limitan el potasio, consulta antes con tu médico."
+ },
+ "creadoGuion": "2026-12-23T14:01:03.912Z",
+ "voz": "kokoro",
+ "duracionReal": 20.2,
+ "video": "video.mp4",
+ "creado": "2026-12-23T14:16:46.892Z"
+}

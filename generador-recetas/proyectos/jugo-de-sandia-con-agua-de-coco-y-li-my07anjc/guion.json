@@ -1,0 +1,143 @@
+{
+ "titulo": "Jugo de sandía con agua de coco y lima",
+ "origen": "Brasil",
+ "plato": "bebida",
+ "colorPlato": "#E8394F",
+ "dato": "La sandía es más del 90 % agua y el agua de coco tiene potasio.",
+ "ingredientes": [
+  {
+   "nombre": "sandía",
+   "tipo": "bol",
+   "color": "#E8394F"
+  },
+  {
+   "nombre": "agua de coco",
+   "tipo": "coco"
+  },
+  {
+   "nombre": "lima",
+   "tipo": "lima"
+  },
+  {
+   "nombre": "hielo",
+   "tipo": "bol",
+   "color": "#DDEFF7"
+  }
+ ],
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "accion": "Vaso grande de jugo rojo brillante con hielo y rodaja de lima, visto desde arriba, una mano lo sostiene sobre el mármol junto a media sandía.",
+   "lineas": [
+    {
+     "id": "s01a",
+     "tipo": "gancho",
+     "txt": "Jugo de *sandía* con agua de *coco* y lima."
+    },
+    {
+     "id": "s01b",
+     "tipo": "dato",
+     "txt": "La sandía es más del *90 %* agua.",
+     "tts": "La sandía es más del noventa por ciento agua."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "INGREDIENTES",
+   "accion": "Sandía en trozos, coco abierto, lima y un bol de hielo aparecen uno tras otro con su etiqueta verde.",
+   "lineas": [
+    {
+     "id": "s02a",
+     "tipo": "ingredientes",
+     "txt": "Solo necesitas *esto*."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "CORTAR",
+   "accion": "Sobre la tabla, el cuchillo corta la sandía en cubos y las manos los echan en el vaso de la licuadora.",
+   "lineas": [
+    {
+     "id": "s03a",
+     "tipo": "paso",
+     "txt": "Corta la *sandía* en trozos."
+    },
+    {
+     "id": "s03b",
+     "tipo": "paso",
+     "txt": "Ponla en la *licuadora*."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "AGUA DE COCO",
+   "accion": "La mano inclina el coco y un chorro de agua transparente cae sobre los trozos rojos de la licuadora.",
+   "lineas": [
+    {
+     "id": "s04a",
+     "tipo": "paso",
+     "txt": "Añade un vaso de agua de *coco*."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "LICUAR",
+   "accion": "Primer plano de la licuadora desde arriba: los trozos giran en remolino hasta volverse un líquido rojo liso con espuma rosada.",
+   "lineas": [
+    {
+     "id": "s05a",
+     "tipo": "paso",
+     "txt": "Licúa un *minuto*."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "SERVIR",
+   "accion": "Una mano echa cubos de hielo en el vaso y la otra vierte el chorro rojo de la jarra de la licuadora encima.",
+   "lineas": [
+    {
+     "id": "s06a",
+     "tipo": "paso",
+     "txt": "Sirve en un vaso con mucho *hielo*."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "LIMA",
+   "accion": "Las dos manos exprimen media lima sobre el vaso, caen gotas verdes y se pone una rodaja en el borde con un destello.",
+   "lineas": [
+    {
+     "id": "s07a",
+     "tipo": "paso",
+     "txt": "Exprime media *lima* encima y *listo*."
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "titulo": "CIERRE",
+   "accion": "El vaso de jugo rojo con hielo y rodaja de lima, grande y brillante, una mano lo acerca a cámara con un zoom lento.",
+   "lineas": [
+    {
+     "id": "s08a",
+     "tipo": "cierre",
+     "txt": "Si te limitan el potasio, consulta a tu *médico*."
+    },
+    {
+     "id": "s08b",
+     "tipo": "cierre",
+     "txt": "¿Lo *tomarías*?"
+    }
+   ]
+  }
+ ],
+ "cocina": "Hidratación y frescura",
+ "variante": "Con agua de coco"
+}

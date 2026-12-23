@@ -259,7 +259,7 @@ async function hacerVideo(id) {
     }
     sigue(id);
     etapa(id, "Renderizando el video", 0);
-    const { video, empaquetar } = await import("./motor/render.mjs");
+    const { video, empaquetar, NAV } = await import("./motor/render.mjs");
     const { makeCancelSignal, renderStill, selectComposition } = await import("@remotion/renderer");
     const { cancelSignal, cancel } = makeCancelSignal();
     trabajos[id].cancelarRender = cancel;
@@ -269,8 +269,8 @@ async function hacerVideo(id) {
     sigue(id);
     // portada para el recetario (el plato en el gancho)
     try {
-      const comp = await selectComposition({ serveUrl, id: "Episodio" });
-      await renderStill({ composition: comp, serveUrl, frame: Math.min(comp.durationInFrames - 1, 20), output: path.join(PROY, id, "foto.jpg"), imageFormat: "jpeg", scale: 1 / 3 });
+      const comp = await selectComposition({ serveUrl, id: "Episodio", ...NAV });
+      await renderStill({ composition: comp, serveUrl, frame: Math.min(comp.durationInFrames - 1, 20), output: path.join(PROY, id, "foto.jpg"), imageFormat: "jpeg", scale: 1 / 3, ...NAV });
     } catch (e) { log(id, `Sin portada: ${e.message}`); }
     etapa(id, "Dejando el volumen a −14 LUFS", 0.99);
     const final = path.join(PROY, id, "video.mp4");
