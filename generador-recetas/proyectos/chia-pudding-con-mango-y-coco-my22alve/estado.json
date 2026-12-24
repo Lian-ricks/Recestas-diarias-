@@ -1,0 +1,58 @@
+{
+ "titulo": "Chia pudding con mango y coco",
+ "plato": "bowl",
+ "cocina": "Comidas naturales",
+ "duracion": 50,
+ "idea": {
+  "titulo": "Chia pudding con mango y coco",
+  "origen": "Desayuno popular hoy en muchos países; la chía es una semilla tradicional de México y Guatemala",
+  "cocina": "Intestino y saciedad",
+  "rareza": 3,
+  "gancho": "Unas semillas secas se convierten solas en un pudin durante la noche",
+  "dato": "La chía aporta fibra, que ayuda al intestino a funcionar con regularidad.",
+  "plato": "bowl",
+  "color": "#F2B33D",
+  "utensilios": [
+   "vaso",
+   "cuchara",
+   "tabla",
+   "cuchillo"
+  ],
+  "ingredientes": [
+   {
+    "nombre": "semillas de chía",
+    "tipo": "bol",
+    "color": "#5A5450"
+   },
+   {
+    "nombre": "leche de coco",
+    "tipo": "coco"
+   },
+   {
+    "nombre": "mango",
+    "tipo": "mango"
+   },
+   {
+    "nombre": "miel",
+    "tipo": "miel"
+   }
+  ],
+  "pasos": [
+   "Echa la chía en un vaso.",
+   "Cúbrela con leche de coco y una cucharadita de miel.",
+   "Remueve y déjala reposar toda la noche.",
+   "Por la mañana, corona con mango en cubitos y listo."
+  ],
+  "magia": "las semillas sueltas se hinchan y forman un gel espeso",
+  "nota": "Nada de miel en menores de 1 año. Con poca agua al día, la chía puede caer pesada: tómala con agua."
+ },
+ "textoFijo": null,
+ "redes": {
+  "titulo": "Semillas secas que solas se vuelven pudin en una noche",
+  "descripcion": "Sin fuego ni horno: chía, leche de coco, un toque de miel y mango por la mañana. Un desayuno fresco que se prepara solo mientras duermes.",
+  "hashtags": "#chia #pudindechia #desayunosaludable #recetasnaturales #mango #lechedecoco #recetasfaciles #sinhorno #comidasana #desayuno"
+ },
+ "creadoGuion": "2026-12-24T21:16:36.026Z",
+ "voz": "kokoro",
+ "duracionReal": 42.2
+}

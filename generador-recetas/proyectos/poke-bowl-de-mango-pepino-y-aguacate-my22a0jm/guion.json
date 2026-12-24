@@ -1,0 +1,201 @@
+{
+ "titulo": "Poke bowl de mango, pepino y aguacate",
+ "remate": "Sin pescado sigue siendo poke: el aguacate le da la cremosidad del pescado y el mango el color, y de paso tu corazón recibe potasio y tus defensas, vitamina C.",
+ "redes": {
+  "titulo": "Un poke sin pescado crudo… ¿sigue siendo poke?",
+  "descripcion": "La versión vegetal del poke hawaiano, con mango, pepino y aguacate en franjas sobre arroz blanco. Fresco, colorido y listo en minutos. Usa poca soja si cuidas la presión.",
+  "hashtags": "#pokebowl #recetasnaturales #comidasana #aguacate #mango #recetasfaciles #bowl #comidasaludable #recetavegetal #almuerzosano"
+ },
+ "origen": "Hawái",
+ "caliente": false,
+ "plato": "bowl",
+ "colorPlato": "#F2B33D",
+ "dato": "El aguacate aporta grasas saludables y potasio, que ayuda a mantener la presión arterial normal.",
+ "ingredientes": [
+  {
+   "nombre": "arroz",
+   "tipo": "arroz"
+  },
+  {
+   "nombre": "mango",
+   "tipo": "mango"
+  },
+  {
+   "nombre": "pepino",
+   "tipo": "pepino"
+  },
+  {
+   "nombre": "aguacate",
+   "tipo": "aguacate"
+  },
+  {
+   "nombre": "salsa de soja",
+   "tipo": "soja"
+  },
+  {
+   "nombre": "sésamo",
+   "tipo": "sesamo"
+  }
+ ],
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "accion": "DR. Salud a cámara con el poke bowl terminado en la encimera.",
+   "lineas": [
+    {
+     "id": "s01a",
+     "tipo": "gancho",
+     "txt": "Un *poke* hawaiano sin pescado crudo… ¿sigue siendo poke?",
+     "tts": "Un poque hawaiano sin pescado crudo… ¿sigue siendo poque?"
+    },
+    {
+     "id": "s01b",
+     "tipo": "dato",
+     "txt": "Tu *corazón* y tus *defensas* tienen la respuesta."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "INGREDIENTES",
+   "lineas": [
+    {
+     "id": "s02a",
+     "tipo": "ingredientes",
+     "txt": "Seis cosas, y solo una hace de *pescado*."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "PASO 1",
+   "accion": "La mano vuelca con una cuchara el arroz blanco al fondo del bol y lo aplana.",
+   "lineas": [
+    {
+     "id": "s03a",
+     "tipo": "paso",
+     "txt": "Pon el *arroz* en el fondo del bol."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "PASO 2",
+   "accion": "Sobre la tabla, el cuchillo corta el mango y el pepino en cubitos que se van amontonando.",
+   "lineas": [
+    {
+     "id": "s04a",
+     "tipo": "paso",
+     "txt": "Corta el *mango* y el pepino en cubitos."
+    },
+    {
+     "id": "s04b",
+     "tipo": "paso",
+     "txt": "El mango pone el *color* del atún."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "PASO 3",
+   "accion": "Las manos abren el aguacate en la tabla y el cuchillo lo corta en láminas que se abren en abanico.",
+   "lineas": [
+    {
+     "id": "s05a",
+     "tipo": "paso",
+     "txt": "Abre el *aguacate* en láminas."
+    },
+    {
+     "id": "s05b",
+     "tipo": "paso",
+     "txt": "Ahí está: cremoso como el *pescado*."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "PASO 4",
+   "accion": "Las manos colocan sobre el arroz franjas de mango amarillo, pepino verde claro y aguacate verde oscuro.",
+   "lineas": [
+    {
+     "id": "s06a",
+     "tipo": "paso",
+     "txt": "Acomoda todo en *franjas* por colores."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "PASO 5",
+   "accion": "Un chorrito fino de soja cae desde el cuenco y llueve sésamo sobre las franjas; destello final.",
+   "lineas": [
+    {
+     "id": "s07a",
+     "tipo": "paso",
+     "txt": "Riega con poca *soja* y sésamo, y *listo*."
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "titulo": "BENEFICIO",
+   "organo": "corazon",
+   "nutriente": "potasio",
+   "efecto": "ayuda a la presión arterial normal",
+   "alimento": "aguacate",
+   "lineas": [
+    {
+     "id": "s08a",
+     "tipo": "beneficio",
+     "txt": "Pero tu *corazón* necesita potasio para la presión."
+    },
+    {
+     "id": "s08b",
+     "tipo": "beneficio",
+     "txt": "Y el *potasio* del aguacate viaja hasta él."
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "titulo": "BENEFICIO",
+   "organo": "defensas",
+   "nutriente": "vitamina C",
+   "efecto": "contribuye a las defensas normales",
+   "alimento": "mango",
+   "lineas": [
+    {
+     "id": "s09a",
+     "tipo": "beneficio",
+     "txt": "Mientras, tus *defensas* trabajan sin parar."
+    },
+    {
+     "id": "s09b",
+     "tipo": "beneficio",
+     "txt": "La *vitamina C* del mango les ayuda a funcionar bien."
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "titulo": "CIERRE",
+   "accion": "DR. Salud a cámara con el poke bowl terminado.",
+   "lineas": [
+    {
+     "id": "s10a",
+     "tipo": "cierre",
+     "txt": "Sin pescado sigue siendo *poke*: el aguacate lo hace cremoso y el mango le da vida.",
+     "tts": "Sin pescado sigue siendo poque: el aguacate lo hace cremoso y el mango le da vida."
+    },
+    {
+     "id": "s10b",
+     "tipo": "cierre",
+     "txt": "Poca soja si cuidas la presión. ¿Lo *probarías*?"
+    }
+   ]
+  }
+ ],
+ "cocina": "Comidas naturales",
+ "variante": "Bowls y ensaladas"
+}

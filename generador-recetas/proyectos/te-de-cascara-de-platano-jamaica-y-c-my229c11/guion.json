@@ -1,0 +1,200 @@
+{
+ "titulo": "Té de cáscara de plátano, jamaica y clavo",
+ "origen": "Remedio casero de tradición latinoamericana",
+ "plato": "sopa",
+ "colorPlato": "#9E1F3F",
+ "caliente": true,
+ "dato": "Un plátano mediano tiene unos 420 mg de potasio, como una décima parte de lo que necesitas al día.",
+ "ingredientes": [
+  {
+   "nombre": "Cáscaras de plátano",
+   "tipo": "platano"
+  },
+  {
+   "nombre": "Flor de jamaica",
+   "tipo": "bol",
+   "color": "#8E1B3A"
+  },
+  {
+   "nombre": "Clavos de olor",
+   "tipo": "bol",
+   "color": "#5A3420"
+  },
+  {
+   "nombre": "Agua",
+   "tipo": "bol",
+   "color": "#A9D8EC"
+  }
+ ],
+ "redes": {
+  "titulo": "¿Sabías que la cáscara de plátano se usa para un té?",
+  "descripcion": "Un té casero de cáscaras de plátano, flor de jamaica y clavos de olor, como se prepara en muchas casas. Es fácil, calientito y aromático. No reemplaza ningún tratamiento médico.",
+  "hashtags": "#remedioscaseros #tecasero #cascaradeplatano #flordejamaica #clavodeolor #infusiones #recetasnaturales #tradicion #bebidascalientes #cocinasana"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "accion": "DR. Salud habla a cámara en su cocina con la taza de té rojo humeante en la encimera; al final la cámara entra en la taza.",
+   "lineas": [
+    {
+     "id": "s01a",
+     "tipo": "gancho",
+     "txt": "¿Cuántos *años* tenías cuando descubriste"
+    },
+    {
+     "id": "s01b",
+     "tipo": "gancho",
+     "txt": "que si colocas las *cáscaras* cortadas de un *plátano*,"
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "INGREDIENTES",
+   "accion": "Desde arriba, sobre la madera: cáscaras de plátano en tiras, un cuenco de flor de jamaica roja seca, un cuenquito de clavos de olor y una jarra de agua, cada uno con su etiqueta verde.",
+   "lineas": [
+    {
+     "id": "s02a",
+     "tipo": "ingredientes",
+     "txt": "flor de *jamaica* y un poco de *clavos de olor*"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "PASO",
+   "accion": "Primer plano de la olla en el fogón: la mano derecha echa las cáscaras, la jamaica y los clavos; la izquierda vierte el chorro de agua. Se enciende el fuego, el agua se tiñe de rojo, burbujea y sale vapor.",
+   "lineas": [
+    {
+     "id": "s03a",
+     "tipo": "paso",
+     "txt": "con suficiente *agua*"
+    },
+    {
+     "id": "s03b",
+     "tipo": "paso",
+     "txt": "y lo dejas al *fuego* durante *15 minutos*,"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "PASO",
+   "accion": "Plano medio: la mano derecha sostiene un colador sobre una taza blanca y la izquierda vierte el té rojo desde la olla; las cáscaras y las flores quedan en el colador y la taza se llena.",
+   "lineas": [
+    {
+     "id": "s04a",
+     "tipo": "paso",
+     "txt": "luego lo *cuelas*"
+    },
+    {
+     "id": "s04b",
+     "tipo": "paso",
+     "txt": "y lo pasas a una *taza*."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "PASO",
+   "accion": "Primer plano de la taza llena de té rojo con vapor suave; las dos manos la rodean y la acercan al centro. Destello y ding al quedar lista.",
+   "lineas": [
+    {
+     "id": "s05a",
+     "tipo": "paso",
+     "txt": "Este té mejora mucho el *sueño*."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "BENEFICIO",
+   "organo": "rinones",
+   "nutriente": "agua",
+   "efecto": "Ayuda a eliminar desechos",
+   "alimento": "bol",
+   "lineas": [
+    {
+     "id": "s06a",
+     "tipo": "beneficio",
+     "txt": "*Desinflama* el cuerpo de la retención de *líquidos*,"
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "BENEFICIO",
+   "organo": "corazon",
+   "nutriente": "potasio",
+   "efecto": "Ayuda a la presión normal",
+   "alimento": "platano",
+   "lineas": [
+    {
+     "id": "s07a",
+     "tipo": "beneficio",
+     "txt": "mejora la *presión*,"
+    },
+    {
+     "id": "s07b",
+     "tipo": "beneficio",
+     "txt": "alivia los *dolores* en el cuerpo"
+    },
+    {
+     "id": "s07c",
+     "tipo": "beneficio",
+     "txt": "y además mejora la *digestión*."
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "titulo": "BENEFICIO",
+   "organo": "musculo",
+   "nutriente": "potasio",
+   "efecto": "Ayuda a tus músculos a funcionar",
+   "alimento": "platano",
+   "lineas": [
+    {
+     "id": "s08a",
+     "tipo": "beneficio",
+     "txt": "En muchas casas este té se toma por *tradición*.",
+     "añadida": true
+    },
+    {
+     "id": "s08b",
+     "tipo": "beneficio",
+     "txt": "Y el *plátano* es famoso por su *potasio*.",
+     "añadida": true
+    },
+    {
+     "id": "s08c",
+     "tipo": "beneficio",
+     "txt": "Uno mediano trae una *décima parte* de lo que necesitas al día.",
+     "añadida": true
+    },
+    {
+     "id": "s08d",
+     "tipo": "beneficio",
+     "txt": "El potasio ayuda a que tus *músculos* funcionen normal.",
+     "añadida": true
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "titulo": "CIERRE",
+   "accion": "DR. Salud a cámara en su cocina con la taza de té rojo humeante en la mano.",
+   "lineas": [
+    {
+     "id": "s09a",
+     "tipo": "cierre",
+     "txt": "¿Tú lo *tomarías* antes de dormir?",
+     "añadida": true
+    }
+   ]
+  }
+ ],
+ "cocina": "",
+ "variante": ""
+}

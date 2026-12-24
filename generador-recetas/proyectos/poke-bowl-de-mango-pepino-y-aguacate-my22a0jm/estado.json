@@ -1,0 +1,65 @@
+{
+ "titulo": "Poke bowl de mango, pepino y aguacate",
+ "plato": "bowl",
+ "cocina": "Comidas naturales",
+ "duracion": 50,
+ "idea": {
+  "titulo": "Poke bowl de mango, pepino y aguacate",
+  "origen": "Hawái (versión vegetal del poke tradicional)",
+  "cocina": "Bowl fresco hawaiano",
+  "rareza": 3,
+  "gancho": "El poke hawaiano lleva pescado crudo, pero esta versión con mango se come igual en una isla que en tu casa",
+  "dato": "El aguacate aporta grasas saludables y potasio, que el corazón necesita para latir con ritmo normal.",
+  "plato": "bowl",
+  "color": "#F2B33D",
+  "utensilios": [
+   "bol",
+   "tabla",
+   "cuchillo"
+  ],
+  "ingredientes": [
+   {
+    "nombre": "arroz",
+    "tipo": "arroz"
+   },
+   {
+    "nombre": "mango",
+    "tipo": "mango"
+   },
+   {
+    "nombre": "pepino",
+    "tipo": "pepino"
+   },
+   {
+    "nombre": "aguacate",
+    "tipo": "aguacate"
+   },
+   {
+    "nombre": "salsa de soja",
+    "tipo": "soja"
+   },
+   {
+    "nombre": "sésamo",
+    "tipo": "sesamo"
+   }
+  ],
+  "pasos": [
+   "Pon el arroz en el fondo del bol.",
+   "Corta el mango y el pepino en cubitos.",
+   "Abre el aguacate en láminas.",
+   "Acomoda todo por colores.",
+   "Riega con soja y sésamo, y listo."
+  ],
+  "magia": "los colores van en franjas sobre el arroz blanco: amarillo, verde claro y verde oscuro",
+  "nota": "La salsa de soja tiene mucha sal: usa poca o una baja en sodio si cuidas la presión."
+ },
+ "textoFijo": null,
+ "redes": {
+  "titulo": "Un poke sin pescado crudo… ¿sigue siendo poke?",
+  "descripcion": "La versión vegetal del poke hawaiano, con mango, pepino y aguacate en franjas sobre arroz blanco. Fresco, colorido y listo en minutos. Usa poca soja si cuidas la presión.",
+  "hashtags": "#pokebowl #recetasnaturales #comidasana #aguacate #mango #recetasfaciles #bowl #comidasaludable #recetavegetal #almuerzosano"
+ },
+ "creadoGuion": "2026-12-24T21:16:08.386Z",
+ "voz": "kokoro",
+ "duracionReal": 41.5
+}

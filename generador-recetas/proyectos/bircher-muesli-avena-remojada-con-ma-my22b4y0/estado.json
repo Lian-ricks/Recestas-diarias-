@@ -1,0 +1,67 @@
+{
+ "titulo": "Bircher muesli: avena remojada con manzana y yogur",
+ "plato": "bowl",
+ "cocina": "Postres naturales",
+ "duracion": 50,
+ "idea": {
+  "titulo": "Bircher muesli: avena remojada con manzana y yogur",
+  "origen": "Suiza, creado por el médico Maximilian Bircher-Benner hacia 1900",
+  "cocina": "Intestino y saciedad",
+  "rareza": 3,
+  "gancho": "Un médico suizo lo inventó hace más de 100 años y la avena se come cruda, remojada toda la noche",
+  "dato": "La avena aporta fibra (betaglucano), que ayuda al intestino y da saciedad",
+  "plato": "bowl",
+  "color": "#E9DCC0",
+  "utensilios": [
+   "bol",
+   "rallador",
+   "cuchara"
+  ],
+  "ingredientes": [
+   {
+    "nombre": "avena",
+    "tipo": "bol",
+    "color": "#D9C49A"
+   },
+   {
+    "nombre": "manzana",
+    "tipo": "bol",
+    "color": "#C8402F"
+   },
+   {
+    "nombre": "yogur",
+    "tipo": "yogur"
+   },
+   {
+    "nombre": "leche",
+    "tipo": "leche"
+   },
+   {
+    "nombre": "limón",
+    "tipo": "limon"
+   },
+   {
+    "nombre": "miel",
+    "tipo": "miel"
+   }
+  ],
+  "pasos": [
+   "Echa la avena en un bol con la leche.",
+   "Ralla una manzana encima.",
+   "Exprime unas gotas de limón.",
+   "Mezcla con el yogur y deja reposar en la nevera toda la noche.",
+   "Por la mañana, un hilo de miel y listo."
+  ],
+  "magia": "La manzana rallada cae como lluvia sobre la avena y el limón evita que se oscurezca",
+  "nota": "Sin miel para menores de 1 año. Si eres celíaco, usa avena certificada sin gluten."
+ },
+ "textoFijo": null,
+ "redes": {
+  "titulo": "Un médico suizo daba avena CRUDA a sus pacientes. Esta es la razón",
+  "descripcion": "Avena, manzana rallada, limón y yogur, y la nevera hace el resto mientras duermes. Es el desayuno que inventó un médico suizo hacia 1900 y se sigue preparando igual. Sin olla y sin fuego.",
+  "hashtags": "#birchermuesli #avena #desayunosaludable #recetasnaturales #overnightoats #avenaremojada #fibra #desayunosano #recetasfaciles #comidasana"
+ },
+ "creadoGuion": "2026-12-24T21:17:00.744Z",
+ "voz": "kokoro",
+ "duracionReal": 42.2
+}

@@ -1,0 +1,163 @@
+{
+ "titulo": "Agua con bicarbonato y limón en ayunas",
+ "origen": "Remedio casero popular",
+ "plato": "bebida",
+ "caliente": false,
+ "colorPlato": "#F2F0D2",
+ "dato": "Medio limón aporta unos 15 a 20 mg de vitamina C.",
+ "ingredientes": [
+  {
+   "nombre": "Agua",
+   "tipo": "bol",
+   "color": "#CFE8F5"
+  },
+  {
+   "nombre": "Bicarbonato de sodio",
+   "tipo": "bol",
+   "color": "#F7F7F2"
+  },
+  {
+   "nombre": "Limón",
+   "tipo": "limon"
+  }
+ ],
+ "redes": {
+  "titulo": "¿Manos dormidas y cansancio? El remedio popular que se toma en ayunas",
+  "descripcion": "Este es un remedio casero muy popular: medio vaso de agua con bicarbonato y el jugo de medio limón, en ayunas. Por tradición se toma unos días. Si tomas medicinas o tienes la presión alta, pregúntale antes a tu médico.",
+  "hashtags": "#remedioscaseros #limon #bicarbonato #enayunas #recetasnaturales #remediosdelaabuela #vitaminac #bebidasnaturales #saludnatural #tipsdesalud"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "accion": "DR. Salud habla a cámara en su cocina con un vaso de agua turbia con una rodaja de limón en la encimera; al final la cámara entra al vaso.",
+   "lineas": [
+    {
+     "id": "s01a",
+     "tipo": "gancho",
+     "txt": "Si sientes que tus *manos* se adormecen con frecuencia,"
+    },
+    {
+     "id": "s01b",
+     "tipo": "dato",
+     "txt": "tienes dolores de *cabeza*, fatiga o sensación de *pesadez* en las piernas."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "INGREDIENTES",
+   "accion": "Vista cenital de la encimera de madera: aparecen con pop una jarrita de agua, un cuenco de bicarbonato blanco y un limón, cada uno con su etiqueta verde; en el centro, un vaso vacío.",
+   "lineas": [
+    {
+     "id": "s02a",
+     "tipo": "ingredientes",
+     "txt": "Toma en *ayunas* medio vaso de *agua*"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "PASO 1",
+   "accion": "Primer plano del vaso con agua hasta la mitad: la mano derecha entra con una cucharita de bicarbonato y la vuelca dentro; cae una nubecita blanca y suben burbujitas.",
+   "lineas": [
+    {
+     "id": "s03a",
+     "tipo": "paso",
+     "txt": "con *bicarbonato* de sodio"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "PASO 2",
+   "accion": "La mano izquierda sujeta el vaso y la derecha exprime medio limón sobre él; caen gotas de jugo y el agua se pone amarilla pálida y hace espuma; luego una cuchara remueve.",
+   "lineas": [
+    {
+     "id": "s04a",
+     "tipo": "paso",
+     "txt": "y el jugo de medio *limón*"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "PASO 3",
+   "accion": "Plano medio: aparecen uno tras otro tres vasos iguales en fila sobre la encimera, uno por día, con un destello y un ding en el último.",
+   "lineas": [
+    {
+     "id": "s05a",
+     "tipo": "paso",
+     "txt": "durante *tres días*."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "BENEFICIO",
+   "organo": "defensas",
+   "nutriente": "vitamina C",
+   "efecto": "contribuye a defensas normales",
+   "alimento": "limon",
+   "accion": "Cuerpo en rayos X: se encienden las defensas, la vitamina C viaja desde el limón y las defensas pasan de preocupadas a felices.",
+   "lineas": [
+    {
+     "id": "s06a",
+     "tipo": "beneficio",
+     "txt": "Medio *limón* te da un chorrito de *vitamina C*,",
+     "añadida": true
+    },
+    {
+     "id": "s06b",
+     "tipo": "beneficio",
+     "txt": "que contribuye al funcionamiento normal de tus *defensas*.",
+     "añadida": true
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "BENEFICIO",
+   "organo": "cerebro",
+   "nutriente": "agua",
+   "efecto": "ayuda a la concentración normal",
+   "alimento": "bol",
+   "accion": "Cuerpo en rayos X: se enciende el cerebro, gotas de agua suben desde el vaso y el cerebro pasa de preocupado a feliz.",
+   "lineas": [
+    {
+     "id": "s07a",
+     "tipo": "beneficio",
+     "txt": "Y ese medio vaso de *agua* también cuenta:",
+     "añadida": true
+    },
+    {
+     "id": "s07b",
+     "tipo": "beneficio",
+     "txt": "beber agua ayuda a mantener tu *concentración* normal.",
+     "añadida": true
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "titulo": "CIERRE",
+   "accion": "DR. Salud a cámara con el vaso terminado en la mano.",
+   "lineas": [
+    {
+     "id": "s08a",
+     "tipo": "cierre",
+     "txt": "Si tomas medicinas, pregúntale antes a tu *médico*.",
+     "añadida": true
+    },
+    {
+     "id": "s08b",
+     "tipo": "cierre",
+     "txt": "¿Lo *tomarías* en ayunas?",
+     "añadida": true
+    }
+   ]
+  }
+ ],
+ "cocina": "",
+ "variante": ""
+}
