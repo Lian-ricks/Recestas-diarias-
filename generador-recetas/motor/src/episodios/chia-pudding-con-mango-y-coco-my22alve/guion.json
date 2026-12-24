@@ -1,0 +1,185 @@
+{
+ "titulo": "Chia pudding con mango y coco",
+ "remate": "Nadie lo cocina: la fibra de la chía bebe el líquido toda la noche y lo vuelve gel. Esa misma fibra es la que ayuda a tu intestino, por eso hay que tomarla con agua.",
+ "redes": {
+  "titulo": "Semillas secas que solas se vuelven pudin en una noche",
+  "descripcion": "Sin fuego ni horno: chía, leche de coco, un toque de miel y mango por la mañana. Un desayuno fresco que se prepara solo mientras duermes.",
+  "hashtags": "#chia #pudindechia #desayunosaludable #recetasnaturales #mango #lechedecoco #recetasfaciles #sinhorno #comidasana #desayuno"
+ },
+ "origen": "México y Guatemala (la chía), hoy popular en muchos países",
+ "caliente": false,
+ "plato": "bowl",
+ "colorPlato": "#F2B33D",
+ "dato": "La chía aporta fibra, que ayuda al intestino a funcionar con regularidad.",
+ "ingredientes": [
+  {
+   "nombre": "semillas de chía",
+   "tipo": "bol",
+   "color": "#5A5450"
+  },
+  {
+   "nombre": "leche de coco",
+   "tipo": "coco"
+  },
+  {
+   "nombre": "mango",
+   "tipo": "mango"
+  },
+  {
+   "nombre": "miel",
+   "tipo": "miel"
+  }
+ ],
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "accion": "DR. Salud a cámara junto al bowl de pudin de chía con mango.",
+   "lineas": [
+    {
+     "id": "s01a",
+     "tipo": "gancho",
+     "txt": "Esta noche echo semillas *secas* en un vaso… y mañana es un *pudin*."
+    },
+    {
+     "id": "s01b",
+     "tipo": "dato",
+     "txt": "Sin fuego. Y tu *intestino* sale ganando."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "INGREDIENTES",
+   "lineas": [
+    {
+     "id": "s02a",
+     "tipo": "ingredientes",
+     "txt": "Cuatro cosas. Y ninguna es *gelatina*."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "PASO 1",
+   "accion": "La mano derecha vuelca una cuchara de semillas de chía oscuras que caen y cubren el fondo del vaso.",
+   "lineas": [
+    {
+     "id": "s03a",
+     "tipo": "paso",
+     "txt": "Echa tres cucharadas de *chía* en un vaso."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "PASO 2",
+   "accion": "Un chorro blanco de leche de coco cae en el vaso y las semillas flotan; luego la cuchara deja caer un hilo dorado de miel.",
+   "lineas": [
+    {
+     "id": "s04a",
+     "tipo": "paso",
+     "txt": "Cúbrela con *leche de coco*."
+    },
+    {
+     "id": "s04b",
+     "tipo": "paso",
+     "txt": "Y una cucharadita de *miel*."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "PASO 3",
+   "accion": "La cuchara remueve en círculos y las semillas giran juntas; después la mano tapa el vaso con un trapo.",
+   "lineas": [
+    {
+     "id": "s05a",
+     "tipo": "paso",
+     "txt": "*Remueve* bien, o se te hacen grumos."
+    },
+    {
+     "id": "s05b",
+     "tipo": "paso",
+     "txt": "Ahora, a la nevera *toda la noche*."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "PASO 4",
+   "accion": "La cuchara levanta un gel espeso de chía; en la tabla el cuchillo corta mango en cubitos que caen encima del vaso, con destello.",
+   "lineas": [
+    {
+     "id": "s06a",
+     "tipo": "paso",
+     "txt": "Por la mañana, ya no hay semillas sueltas: hay *gel*."
+    },
+    {
+     "id": "s06b",
+     "tipo": "paso",
+     "txt": "Corona con *mango* en cubitos… y *listo*."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "BENEFICIO",
+   "organo": "intestino",
+   "nutriente": "fibra",
+   "efecto": "ayuda al tránsito intestinal",
+   "alimento": "mango",
+   "lineas": [
+    {
+     "id": "s07a",
+     "tipo": "beneficio",
+     "txt": "Tu *intestino* necesita algo que empuje, o todo va lento."
+    },
+    {
+     "id": "s07b",
+     "tipo": "beneficio",
+     "txt": "La *fibra* de la chía y el mango le ayuda a moverse."
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "titulo": "BENEFICIO",
+   "organo": "defensas",
+   "nutriente": "vitamina C",
+   "efecto": "ayuda a las defensas normales",
+   "alimento": "mango",
+   "lineas": [
+    {
+     "id": "s08a",
+     "tipo": "beneficio",
+     "txt": "Pero el mango guarda otra sorpresa para tus *defensas*."
+    },
+    {
+     "id": "s08b",
+     "tipo": "beneficio",
+     "txt": "Su *vitamina C* ayuda a tu sistema inmunitario a funcionar normal."
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "titulo": "CIERRE",
+   "accion": "DR. Salud a cámara con el bowl terminado.",
+   "lineas": [
+    {
+     "id": "s09a",
+     "tipo": "cierre",
+     "txt": "¿El secreto? Su *fibra* bebe el líquido y se vuelve gel… tómala con agua."
+    },
+    {
+     "id": "s09b",
+     "tipo": "cierre",
+     "txt": "¿Lo *probarías* mañana?"
+    }
+   ]
+  }
+ ],
+ "cocina": "Comidas naturales",
+ "variante": "Desayunos"
+}

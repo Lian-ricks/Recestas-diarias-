@@ -1,0 +1,201 @@
+{
+ "titulo": "Bircher muesli: avena remojada con manzana y yogur",
+ "remate": "La noche hace el trabajo del fuego: la avena se ablanda sola en la nevera y no pierde su fibra.",
+ "redes": {
+  "titulo": "Un médico suizo daba avena CRUDA a sus pacientes. Esta es la razón",
+  "descripcion": "Avena, manzana rallada, limón y yogur, y la nevera hace el resto mientras duermes. Es el desayuno que inventó un médico suizo hacia 1900 y se sigue preparando igual. Sin olla y sin fuego.",
+  "hashtags": "#birchermuesli #avena #desayunosaludable #recetasnaturales #overnightoats #avenaremojada #fibra #desayunosano #recetasfaciles #comidasana"
+ },
+ "origen": "Suiza",
+ "caliente": false,
+ "plato": "bowl",
+ "colorPlato": "#E9DCC0",
+ "dato": "Lo creó el médico suizo Maximilian Bircher-Benner hacia 1900, y la avena se come cruda, ablandada al remojo toda la noche.",
+ "ingredientes": [
+  {
+   "nombre": "avena",
+   "tipo": "bol",
+   "color": "#D9C49A"
+  },
+  {
+   "nombre": "manzana",
+   "tipo": "bol",
+   "color": "#C8402F"
+  },
+  {
+   "nombre": "yogur",
+   "tipo": "yogur"
+  },
+  {
+   "nombre": "leche",
+   "tipo": "leche"
+  },
+  {
+   "nombre": "limón",
+   "tipo": "limon"
+  },
+  {
+   "nombre": "miel",
+   "tipo": "miel"
+  }
+ ],
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "accion": "DR. Salud a cámara con el bowl de bircher muesli terminado en la encimera.",
+   "lineas": [
+    {
+     "id": "s01a",
+     "tipo": "gancho",
+     "txt": "Un *médico* suizo daba avena *cruda*… dejada toda la noche."
+    },
+    {
+     "id": "s01b",
+     "tipo": "dato",
+     "txt": "Tu *intestino* y tu hambre de media mañana están en juego."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "INGREDIENTES",
+   "lineas": [
+    {
+     "id": "s02a",
+     "tipo": "ingredientes",
+     "txt": "Ni olla ni fuego: el *truco* está en otra cosa."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "PASO 1",
+   "accion": "La mano vuelca el bol de avena en un bol grande y la otra echa un chorro de leche encima.",
+   "lineas": [
+    {
+     "id": "s03a",
+     "tipo": "paso",
+     "txt": "Echa la *avena* en un bol con la *leche*."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "PASO 2",
+   "accion": "Primer plano: la mano frota la manzana contra el rallador y la ralladura roja y crema cae como lluvia sobre la avena.",
+   "lineas": [
+    {
+     "id": "s04a",
+     "tipo": "paso",
+     "txt": "Ralla una *manzana* encima, como lluvia."
+    },
+    {
+     "id": "s04b",
+     "tipo": "paso",
+     "txt": "Pero en minutos se pondría *marrón*…"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "PASO 3",
+   "accion": "Las manos aprietan medio limón y caen unas gotas sobre la manzana rallada, que conserva su color claro.",
+   "lineas": [
+    {
+     "id": "s05a",
+     "tipo": "paso",
+     "txt": "Unas gotas de *limón*, y la manzana sigue *clara*."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "PASO 4",
+   "accion": "La cuchara echa el yogur y remueve en círculos; todo gira junto y el bol se cubre con un trapo.",
+   "lineas": [
+    {
+     "id": "s06a",
+     "tipo": "paso",
+     "txt": "Mezcla con el *yogur* y a la *nevera*."
+    },
+    {
+     "id": "s06b",
+     "tipo": "paso",
+     "txt": "Toda la noche. Y ahí pasa *algo*."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "PASO 5",
+   "accion": "Por la mañana la avena ya está cremosa; la mano deja caer un hilo de miel en espiral, con un destello.",
+   "lineas": [
+    {
+     "id": "s07a",
+     "tipo": "paso",
+     "txt": "Por la mañana, un hilo de *miel*… y *listo*."
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "titulo": "BENEFICIO",
+   "organo": "intestino",
+   "nutriente": "fibra",
+   "efecto": "ayuda al tránsito intestinal",
+   "alimento": "bol",
+   "lineas": [
+    {
+     "id": "s08a",
+     "tipo": "beneficio",
+     "txt": "Tu *intestino* necesita fibra para moverse a su ritmo."
+    },
+    {
+     "id": "s08b",
+     "tipo": "beneficio",
+     "txt": "Un puñado de *avena* trae *fibra* que le ayuda a moverse."
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "titulo": "BENEFICIO",
+   "organo": "corazon",
+   "nutriente": "betaglucanos",
+   "efecto": "ayuda al colesterol normal",
+   "alimento": "bol",
+   "lineas": [
+    {
+     "id": "s09a",
+     "tipo": "beneficio",
+     "txt": "Mientras, por tu *sangre* viaja el colesterol."
+    },
+    {
+     "id": "s09b",
+     "tipo": "beneficio",
+     "txt": "Y los *betaglucanos* de la avena ayudan a mantenerlo normal."
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "titulo": "CIERRE",
+   "accion": "DR. Salud a cámara con el bowl terminado y una cuchara llena.",
+   "lineas": [
+    {
+     "id": "s10a",
+     "tipo": "cierre",
+     "txt": "La *noche* la ablanda sola, sin fuego y sin perder fibra."
+    },
+    {
+     "id": "s10b",
+     "tipo": "cierre",
+     "txt": "Sin miel para bebés. ¿Lo *probarías* mañana?"
+    }
+   ]
+  }
+ ],
+ "cocina": "Postres naturales",
+ "variante": "Con avena"
+}

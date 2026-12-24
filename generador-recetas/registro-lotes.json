@@ -1,0 +1,28 @@
+{
+  "audiosUsados": [
+    "1LWxnrUGE3m7fij2NmwkB9b8dvMgwpBR9",
+    "17LJa8WO1Bm8faXEhrcepLhRf6PSkJQsW",
+    "15uGxe-Bu-xPSRsUUR0TFK0iPdm-0DCSF"
+  ],
+  "titulos": [
+    "Agua de limón, ajo y canela",
+    "Tarator, sopa fría de yogur y pepino",
+    "Mango con chile, limón y sal",
+    "Ful medames, habas guisadas con limón",
+    "Agua con bicarbonato y limón en ayunas",
+    "Té de cáscara de plátano, jamaica y clavo",
+    "Poke bowl de mango, pepino y aguacate",
+    "Chia pudding con mango y coco",
+    "Bircher muesli: avena remojada con manzana y yogur"
+  ],
+  "lotes": [
+    {
+      "fecha": "2026-12-23",
+      "carpeta": "1HSYlAc7LUxHJca4uo0ebWMW1BkXT_QoC"
+    },
+    {
+      "fecha": "2026-12-24",
+      "carpeta": "1vzrQJj3kXvmUXfg-zRXYul-ahAvqVifm"
+    }
+  ]
+}
