@@ -1,0 +1,205 @@
+{
+ "titulo": "Ful medames: habas guisadas con limón y comino",
+ "remate": "El limón no se pone por el sabor: su vitamina C ayuda a aprovechar el hierro de las habas. Por eso en El Cairo nunca falta.",
+ "redes": {
+  "titulo": "En El Cairo desayunan esto desde hace siglos… y nunca sin limón",
+  "descripcion": "Ful medames, el desayuno callejero de Egipto: habas guisadas con ajo, comino, limón y aceite de oliva. El limón tiene una razón de ser que pocos conocen. Si tienes favismo, hazlo con garbanzos.",
+  "hashtags": "#recetasnaturales #fulmedames #habas #desayunosaludable #comidasana #legumbres #recetasfaciles #cocinaegipcia #proteinavegetal #fibra #comidareal"
+ },
+ "origen": "Egipto",
+ "caliente": true,
+ "plato": "bowl",
+ "colorPlato": "#8A6A3B",
+ "dato": "Las habas aportan fibra para el intestino y proteína vegetal para los músculos.",
+ "ingredientes": [
+  {
+   "nombre": "habas cocidas",
+   "tipo": "bol",
+   "color": "#8A6A3B"
+  },
+  {
+   "nombre": "ajo",
+   "tipo": "ajo"
+  },
+  {
+   "nombre": "limón",
+   "tipo": "limon"
+  },
+  {
+   "nombre": "comino",
+   "tipo": "frasco",
+   "color": "#A8742E"
+  },
+  {
+   "nombre": "aceite de oliva",
+   "tipo": "aceite"
+  },
+  {
+   "nombre": "tomate",
+   "tipo": "tomate"
+  }
+ ],
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "accion": "DR. Salud a cámara en su cocina con el bowl de ful medames humeante en la encimera.",
+   "lineas": [
+    {
+     "id": "s01a",
+     "tipo": "gancho",
+     "txt": "En El Cairo desayunan *habas* desde hace siglos… y nunca sin *limón*."
+    },
+    {
+     "id": "s01b",
+     "tipo": "dato",
+     "txt": "Tu *intestino* y tus *músculos* ganan."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "INGREDIENTES",
+   "accion": "Los seis ingredientes salen uno a uno en dos columnas con sus etiquetas verdes.",
+   "lineas": [
+    {
+     "id": "s02a",
+     "tipo": "ingredientes",
+     "txt": "Seis cosas. Y una cambia *todo*."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "PASO 1",
+   "accion": "Desde arriba, la mano vierte las habas con un poco de su agua en la olla sobre el fogón encendido y empieza a salir vapor.",
+   "lineas": [
+    {
+     "id": "s03a",
+     "tipo": "paso",
+     "txt": "Calienta las *habas* con un poco de su agua."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "PASO 2",
+   "accion": "Primer plano de la olla: la mano aprieta con el tenedor y la mitad de las habas se convierte en puré, la otra mitad queda entera.",
+   "lineas": [
+    {
+     "id": "s04a",
+     "tipo": "paso",
+     "txt": "Aplasta la *mitad* con el tenedor; la otra, entera."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "PASO 3",
+   "accion": "Caen trocitos de ajo y una lluvia de comino en la olla, y luego la mano exprime medio limón y cae el chorro.",
+   "lineas": [
+    {
+     "id": "s05a",
+     "tipo": "paso",
+     "txt": "Añade *ajo*, *comino* y un chorro de limón."
+    },
+    {
+     "id": "s05b",
+     "tipo": "paso",
+     "txt": "Ese *limón* no está por el sabor."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "PASO 4",
+   "accion": "Las habas pasan al bol, cae el tomate picado encima y un chorro dorado de aceite de oliva gira en espiral sobre las habas humeantes, con un destello.",
+   "lineas": [
+    {
+     "id": "s06a",
+     "tipo": "paso",
+     "txt": "Sirve con *tomate* picado y aceite de oliva, y *listo*."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "BENEFICIO",
+   "organo": "intestino",
+   "nutriente": "fibra",
+   "efecto": "ayuda al tránsito intestinal",
+   "alimento": "bol",
+   "lineas": [
+    {
+     "id": "s07a",
+     "tipo": "beneficio",
+     "txt": "Tu *intestino* necesita fibra para moverse."
+    },
+    {
+     "id": "s07b",
+     "tipo": "beneficio",
+     "txt": "Y la *fibra* de las habas ayuda al tránsito normal."
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "titulo": "BENEFICIO",
+   "organo": "musculo",
+   "nutriente": "proteína",
+   "efecto": "ayuda a mantener la masa muscular",
+   "alimento": "bol",
+   "lineas": [
+    {
+     "id": "s08a",
+     "tipo": "beneficio",
+     "txt": "Tus *músculos* piden material para mantenerse."
+    },
+    {
+     "id": "s08b",
+     "tipo": "beneficio",
+     "txt": "La *proteína* vegetal de las habas les ayuda."
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "titulo": "BENEFICIO",
+   "organo": "sangre",
+   "nutriente": "vitamina C",
+   "efecto": "mejora la absorción del hierro",
+   "alimento": "limon",
+   "lineas": [
+    {
+     "id": "s09a",
+     "tipo": "beneficio",
+     "txt": "Pero el *hierro* de las plantas cuesta aprovecharlo."
+    },
+    {
+     "id": "s09b",
+     "tipo": "beneficio",
+     "txt": "Hasta que llega la *vitamina C* del limón y mejora su absorción."
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "titulo": "CIERRE",
+   "accion": "DR. Salud a cámara con el bowl terminado y humeante.",
+   "lineas": [
+    {
+     "id": "s10a",
+     "tipo": "cierre",
+     "txt": "Por eso el *limón* nunca falta: es la llave del hierro."
+    },
+    {
+     "id": "s10b",
+     "tipo": "cierre",
+     "txt": "Con favismo, mejor con garbanzos. ¿Lo *desayunarías*?"
+    }
+   ]
+  }
+ ],
+ "cocina": "Comidas naturales",
+ "variante": "Con legumbres"
+}

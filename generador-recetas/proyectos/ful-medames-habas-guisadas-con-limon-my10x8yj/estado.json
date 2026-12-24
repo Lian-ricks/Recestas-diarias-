@@ -1,0 +1,66 @@
+{
+ "titulo": "Ful medames: habas guisadas con limón y comino",
+ "plato": "bowl",
+ "cocina": "Comidas naturales",
+ "duracion": 50,
+ "idea": {
+  "titulo": "Ful medames: habas guisadas con limón y comino",
+  "origen": "Egipto (desayuno tradicional en la calle)",
+  "cocina": "Músculos e intestino",
+  "rareza": 3,
+  "gancho": "En El Cairo se desayunan habas guisadas desde hace siglos, ¿y tú?",
+  "dato": "Las habas aportan fibra para el intestino y proteína vegetal para los músculos.",
+  "plato": "bowl",
+  "color": "#8A6A3B",
+  "utensilios": [
+   "olla",
+   "bol",
+   "tenedor"
+  ],
+  "ingredientes": [
+   {
+    "nombre": "habas cocidas",
+    "tipo": "bol",
+    "color": "#8A6A3B"
+   },
+   {
+    "nombre": "ajo",
+    "tipo": "ajo"
+   },
+   {
+    "nombre": "limón",
+    "tipo": "limon"
+   },
+   {
+    "nombre": "comino",
+    "tipo": "frasco",
+    "color": "#A8742E"
+   },
+   {
+    "nombre": "aceite de oliva",
+    "tipo": "aceite"
+   },
+   {
+    "nombre": "tomate",
+    "tipo": "tomate"
+   }
+  ],
+  "pasos": [
+   "Calienta las habas con un poco de su agua.",
+   "Aplasta la mitad con el tenedor.",
+   "Añade ajo, comino y un chorro de limón.",
+   "Sirve con tomate picado y aceite de oliva, y listo."
+  ],
+  "magia": "el chorro dorado de aceite cayendo en espiral sobre las habas humeantes",
+  "nota": "Las personas con favismo (déficit de G6PD) no deben comer habas; se puede hacer con garbanzos."
+ },
+ "textoFijo": null,
+ "redes": {
+  "titulo": "En El Cairo desayunan esto desde hace siglos… y nunca sin limón",
+  "descripcion": "Ful medames, el desayuno callejero de Egipto: habas guisadas con ajo, comino, limón y aceite de oliva. El limón tiene una razón de ser que pocos conocen. Si tienes favismo, hazlo con garbanzos.",
+  "hashtags": "#recetasnaturales #fulmedames #habas #desayunosaludable #comidasana #legumbres #recetasfaciles #cocinaegipcia #proteinavegetal #fibra #comidareal"
+ },
+ "creadoGuion": "2026-12-24T03:50:26.971Z",
+ "voz": "kokoro",
+ "duracionReal": 43.5
+}
