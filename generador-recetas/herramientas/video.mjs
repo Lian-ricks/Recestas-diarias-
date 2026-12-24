@@ -39,10 +39,10 @@ if (modo === "audio") {
 } else if (modo === "idea") {
   // EVITAR: títulos ya hechos en días anteriores (separados por « | »), para no repetir
   const evitar = process.env.EVITAR ? `No repitas ninguna de estas recetas ya publicadas: ${process.env.EVITAR}` : "";
-  const { ideas } = await api("/api/ideas", { cocina: arg, variante: variante || "cualquiera", rareza: "rara", duracion: 35, extra: evitar });
+  const { ideas } = await api("/api/ideas", { cocina: arg, variante: variante || "cualquiera", rareza: "rara", duracion: 50, extra: evitar });
   if (!ideas?.length) throw new Error("Claude no devolvió ideas");
   process.stderr.write(`Idea: ${ideas[0].titulo}\n`);
-  ({ id } = await api("/api/guion", { idea: ideas[0], duracion: 35, cocina: arg, variante }));
+  ({ id } = await api("/api/guion", { idea: ideas[0], duracion: 50, cocina: arg, variante }));
 } else {
   console.error('Uso: node herramientas/video.mjs audio <archivo> | idea "<categoría>" [variante]');
   process.exit(1);

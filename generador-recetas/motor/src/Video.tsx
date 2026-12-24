@@ -4,9 +4,10 @@
 import React, { useEffect, useState } from "react";
 import { AbsoluteFill, Audio, Sequence, continueRender, delayRender, staticFile, useCurrentFrame } from "remotion";
 import { T } from "./ep";
-import { ESC, FPS, LINEAS, TOTAL, habla } from "./kit/tiempo";
+import { ESC, FPS, GUION, LINEAS, TOTAL, V, habla } from "./kit/tiempo";
 import { Subtitulos } from "./capas";
 import { EscenaDoctor } from "./kit/estudio";
+import { EscenaCuerpo, esOrgano, sonidosCuerpo } from "./kit/cuerpo";
 import * as EP from "./actual";
 
 export type Sfx =
@@ -16,6 +17,18 @@ export type Sfx =
 const NIVEL = { musica: 0.06, sfx: 0.2 };
 const ep = EP as unknown as { ESCENAS: Record<string, React.FC<{ t: number }>>; SONIDOS?: { s: Sfx; t: number; v?: number }[] };
 const fr = (s: number) => Math.max(0, Math.round(s * FPS));
+
+// escenas de BENEFICIO: las del guion con "organo" (no la primera ni la última, que son de DR. Salud)
+const BENEFICIOS = ESC.map((x, i) => {
+  const g = GUION.escenas.find((y) => y.id === x.id);
+  if (!g || i === 0 || i === ESC.length - 1 || !esOrgano(g.organo)) return null;
+  const segunda = g.lineas[1]?.id;
+  let corte: number | undefined;
+  try { corte = segunda ? V(segunda).s : undefined; } catch { corte = undefined; }
+  return { ...x, organo: g.organo, nutriente: g.nutriente, efecto: g.efecto, alimento: g.alimento, corte };
+}).filter((x): x is NonNullable<typeof x> => !!x);
+const PRIMER_BEN = BENEFICIOS[0]?.id;
+const SONIDOS_CUERPO = BENEFICIOS.flatMap((b) => sonidosCuerpo(b.s, b.e, b.id === PRIMER_BEN, b.corte));
 
 const useFuentes = () => {
   const [h] = useState(() => delayRender("fuentes"));
@@ -34,7 +47,9 @@ export const Video: React.FC = () => {
   const f = useCurrentFrame();
   const t = f / FPS;
   const e = ESC.find((x) => t >= x.s && t < x.e) ?? (t < ESC[0].s ? ESC[0] : ESC[ESC.length - 1]);
-  const sonidos = (ep.SONIDOS ?? []).filter((s) => s.t >= 0 && s.t < TOTAL / FPS);
+  const ben = BENEFICIOS.find((b) => b.id === e.id);
+  const sonidos = [...(ep.SONIDOS ?? []).filter((s) => !BENEFICIOS.some((b) => s.t >= b.s && s.t < b.e)), ...SONIDOS_CUERPO]
+    .filter((s) => s.t >= 0 && s.t < TOTAL / FPS);
   const completo = (T as { completo?: string }).completo;
   // una escena sin dibujo (p. ej. de un guion viejo) mantiene la última que sí existe
   const conDibujo = ESC.filter((x) => ep.ESCENAS[x.id] && x.s <= t);
@@ -43,6 +58,7 @@ export const Video: React.FC = () => {
     <AbsoluteFill style={{ background: "#9E6E45", overflow: "hidden" }}>
       {e.id === ESC[0].id ? <EscenaDoctor t={t} s={0} e={e.e} modo="gancho" />
         : e.id === ESC[ESC.length - 1].id && ESC.length > 1 ? <EscenaDoctor t={t} s={e.s} e={TOTAL / FPS} modo="cierre" />
+        : ben ? <EscenaCuerpo t={t} s={ben.s} e={ben.e} corte={ben.corte} organo={ben.organo} nutriente={ben.nutriente} efecto={ben.efecto} alimento={ben.alimento} primera={ben.id === PRIMER_BEN} />
         : Escena ? <Escena t={t} /> : <div style={{ position: "absolute", top: 900, width: "100%", textAlign: "center", fontSize: 50 }}>Falta la escena {e.id}</div>}
       <Subtitulos t={t} />
       {completo && <Audio src={staticFile(completo)} />}

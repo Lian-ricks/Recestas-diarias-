@@ -8,7 +8,9 @@ export const TOTAL: number = T.total;
 export const FIN = TOTAL / FPS;
 
 export type Linea = { id: string; tipo?: string; txt: string; tts?: string; nosub?: boolean };
-export type Escena = { id: string; titulo?: string; auto?: boolean; accion?: string; imagen?: string; lineas: Linea[] };
+export type Escena = { id: string; titulo?: string; auto?: boolean; accion?: string; imagen?: string; lineas: Linea[];
+  /** escenas de BENEFICIO (las dibuja el motor, kit/cuerpo.tsx) */
+  organo?: string; nutriente?: string; efecto?: string; alimento?: string };
 export type Ingrediente = { nombre: string; tipo: string; color?: string };
 export type Guion = {
   titulo: string; plato?: string; colorPlato?: string; nicho?: string; ingredientes?: Ingrediente[];

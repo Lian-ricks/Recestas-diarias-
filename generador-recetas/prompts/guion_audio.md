@@ -6,11 +6,17 @@ TEXTO:
 {{texto}}
 
 REGLAS:
-- No cambies, quites ni añadas palabras. Puedes corregir solo tildes y puntuación evidentes de la transcripción. Concatenando todas las líneas en orden debe salir el texto completo.
+- No cambies ni quites palabras del texto original (solo puedes AÑADIR las líneas marcadas "añadida":true que se piden abajo). Puedes corregir solo tildes y puntuación evidentes de la transcripción. Concatenando en orden todas las líneas sin "añadida" debe salir el texto completo.
 - s01 GANCHO: la primera o las dos primeras frases ("tipo":"gancho" y, si hay, "tipo":"dato"). La dice DR. Salud a cámara.
 - s02 INGREDIENTES: la frase donde aparecen los ingredientes o la siguiente ("tipo":"ingredientes").
 - Escenas de PASOS ("tipo":"paso"): lo que describe la preparación, una acción visible por escena. Cada escena lleva "accion": qué se ve desde arriba (utensilio, qué hace la mano, qué cae dentro), coherente con lo que se dice en ese momento aunque la frase no sea un paso.
-- Última escena CIERRE ("tipo":"cierre"): las últimas frases. La dice DR. Salud a cámara.
+- BENEFICIO: si el texto dice en qué ayuda al cuerpo, esas frases van en escenas "titulo":"BENEFICIO" (1 por parte del cuerpo) con "organo", "nutriente", "efecto" y "alimento" (ver abajo). Además AÑADE después del texto original 1 o 2 escenas de BENEFICIO nuevas, con líneas nuevas marcadas "añadida":true, que expliquen con la TABLA en qué ayuda la receta y cómo mejora esa parte del cuerpo (cada frase es una imagen, números como cosas de casa, «tu» y «tus»). Las palabras del texto original no se cambian; las añadidas solo dicen lo que permite la TABLA.
+  - "organo": corazon, rinones, higado, estomago, intestino, pulmones, cerebro, huesos, piel, ojos, garganta, sangre, musculo, defensas o energia;
+  - "nutriente": de la tabla, máx. 14 caracteres; "efecto": máx. 34 caracteres con el verbo prudente de la tabla (aunque el texto original diga otra cosa, en pantalla solo sale lo de la tabla); "alimento": un "tipo" del kit de los ingredientes.
+- Última escena CIERRE ("tipo":"cierre"): DR. Salud a cámara. Si las últimas frases del texto original ya se usaron, el cierre es una línea añadida ("añadida":true) con una pregunta corta para que comenten («¿Lo *tomarías*?»).
+
+TABLA DE BENEFICIOS (la única fuente para lo que se añade y lo que sale en pantalla):
+{{beneficios}}
 - Líneas de máximo unas 14 palabras: parte las frases largas en varias líneas por comas o puntos (cada línea es un subtítulo).
 - 1 o 2 palabras clave por línea entre *asteriscos* (salen en cursiva).
 - "ingredientes": 3-7 {"nombre","tipo"} con tipos del kit: limon, lima, naranja, ajo, dienteAjo, miel, jengibre, pepino, pina, mango, coco, fresa, platano, zanahoria, tomate, cebolla, albahaca, cilantro, leche, yogur, matcha, azucar, sal, pimienta, guindilla, aguacate, huevo, harina, arroz, aceite, mantequilla, queso, pan, pollo, champinon, pimiento, chocolate, frijoles, maiz, tortilla; si no está, "bol" o "frasco" con "color" hex.

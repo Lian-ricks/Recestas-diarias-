@@ -1,16 +1,17 @@
 # Panel «Remedios naturales»: reglas para Claude
 
-Este proyecto hace vídeos verticales (1080×1920, 30 fps, de 20 a 60 s) de **recetas de remedios naturales caseros** (jugos, aguas frescas, infusiones, tés, caldos, batidos), con DR. Salud hablando a cámara y la preparación vista desde arriba. Es solo contenido de recetas: **sin marcas, academias, ventas ni llamadas a la acción**.
+Este proyecto hace vídeos verticales (1080×1920, 30 fps, de 20 a 60 s) de **recetas naturales**: remedios caseros (jugos, infusiones, tés, caldos, batidos), comidas y postres sanos, con DR. Salud hablando a cámara y la preparación vista desde arriba. Es solo contenido de recetas: **sin marcas, academias, ventas ni llamadas a la acción**.
 1. **Gancho**: DR. Salud habla a cámara en su cocina (plano frontal con profundidad) con el remedio en la encimera; al final la cámara entra al vaso.
 2. **Ingredientes**: «Solo necesitas esto», con etiquetas verdes.
 3. **Pasos**: 3 a 6 pasos muy cortos, vistos desde arriba, con las manos de plastilina del DR. Salud que preparan sobre una encimera de madera.
-4. **Cierre**: DR. Salud otra vez a cámara con el remedio terminado y una pregunta para que comenten («¿Lo tomarías?»).
+4. **En qué te ayuda** (2 o 3 escenas de BENEFICIO, las dibuja el motor con `kit/cuerpo.tsx` al estilo de los canales de ciencia animada): el cuerpo en rayos X, el órgano se enciende, la cámara entra, el nutriente viaja del alimento al órgano y este pasa de preocupado a feliz, con etiquetas que saltan en su palabra. Solo con beneficios de `prompts/beneficios.md`.
+5. **Cierre**: DR. Salud otra vez a cámara con la receta terminada, el remate y una pregunta para que comenten («¿Lo tomarías?»).
 
 **Honestidad en salud (en los guiones que escribes tú):** solo beneficios con respaldo general y prudente («hidrata», «aporta vitamina C», «tiene potasio»); los usos populares se cuentan como tradición («en México se toma para…»). Nunca digas que cura, previene enfermedades, desintoxica, «limpia» órganos, quema grasa o sustituye al médico, ni en el guion ni en textos dibujados. Nada de ganchos tramposos («solo ven mis vídeos quienes dan me gusta»).
 
-**DR. Salud (personaje fijo):** el presentador de plastilina de todos los vídeos. La **primera escena (gancho) y la última (cierre) las pone el motor** (`kit/estudio.tsx`): DR. Salud hablando a cámara en su cocina, moviendo la boca con la voz. **No escribas esas dos escenas**; escribe solo las del medio (ingredientes y pasos), vistas desde arriba. En ellas solo se ven sus manos: las `Mano` del kit ya son sus manos de plastilina con la manga de la bata.
+**DR. Salud (personaje fijo):** el presentador de plastilina de todos los vídeos. La **primera escena (gancho) y la última (cierre) las pone el motor** (`kit/estudio.tsx`): DR. Salud hablando a cámara en su cocina, moviendo la boca con la voz. **No escribas esas dos escenas ni las de BENEFICIO** (las que llevan `organo`); escribe solo ingredientes y pasos, vistos desde arriba. En ellas solo se ven sus manos: las `Mano` del kit ya son sus manos de plastilina con la manga de la bata.
 
-**Guion del audio:** si la persona da un guion o un audio de referencia, la voz dice ese texto **tal cual**, palabra por palabra; solo se reparte en escenas.
+**Guion del audio:** si la persona da un guion o un audio de referencia, la voz dice ese texto **tal cual**, palabra por palabra; solo se reparte en escenas. Se le añaden al final 1 o 2 escenas de BENEFICIO y el cierre (líneas marcadas `"añadida": true`), solo con la tabla de beneficios.
 
 **Motor de retención:** los guiones que escribes tú siguen el MOTOR DE RETENCIÓN de `prompts/guion.md`: apertura por fricción, escritura inversa (primero el remate), apuestas tempranas, 3 o 4 giros cada 10–15 s, cierre con payoff y autochequeo de gancho, cronómetro y densidad. Si el tema no da para giros reales, propón descartarlo en vez de estirarlo.
 
@@ -47,7 +48,7 @@ Esto aplica solo en una conversación normal con la persona, nunca cuando te lla
 - Escribe **un solo archivo**: `motor/src/episodios/<id>/escenas.tsx`. No toques:
   - `motor/src/kit/`, `Video.tsx`, `final.tsx`, `capas.tsx`;
   - `ep.ts`, `actual.ts` ni los JSON.
-- Escribe las escenas del medio del guion (ingredientes y pasos). La primera y la última las pone el motor con DR. Salud a cámara; no las escribas.
+- Escribe las escenas del medio del guion (ingredientes y pasos). La primera y la última las pone el motor con DR. Salud a cámara, y las de BENEFICIO (con `organo`) las pone `kit/cuerpo.tsx`; no las escribas.
 - **Lo que ya pone el motor; no lo dibujes:** el gancho y el cierre con DR. Salud, los subtítulos cinéticos centrados (con las *palabras clave* en cursiva) y la música.
 - **Nunca** dibujes logos, nombres de marca, de canal o de academia, flechas de «toca aquí» ni nada de venta.
 - **Cocina del plato**: ambienta con objetos de su cocina dibujados por código (palillos, wok con `Sarten`, cuenco de soja, esterilla de bambú, tortillas…). Si algo no está en el kit, dibújalo tú en el mismo `escenas.tsx` como SVG simple con la paleta `C` (formas planas, sombra suave con `Sombra`), con el mismo estilo cenital.
@@ -132,21 +133,21 @@ Pon solo los de tu receta: plato, pop (cada ingrediente o etiqueta), hervor, chi
 - **Último paso**: «… y listo» con `Destello` y un ding.
 - **Escena de ingredientes**: en su primer fotograma ya se ven los 2 primeros ingredientes (empieza los `pop` 0,3 s antes de `esc("s02").s`); los demás van saliendo detrás.
 
-## LOTE DIARIO (3 vídeos al día en Google Drive)
+## LOTE DIARIO (5 vídeos al día en Google Drive)
 
 Cuando te pidan «el lote diario» (lo lanza una tarea programada cada noche), haz esto. Sin preguntas: es automático.
 
 1. **Preparar**: en `generador-recetas/`, si falta `node_modules`, `voz/modelo` o el modelo de Whisper, instala como en «instalar». Arranca el panel en segundo plano (el motor usa solo el Chromium de `/opt/pw-browsers`): `node servidor.mjs &` y espera a «listo».
-2. **Fecha**: la de República Dominicana, `TZ=America/Santo_Domingo date +%F` (AAAA-MM-DD). Si `registro-lotes.json` ya tiene un lote con esa fecha, no hagas otro (son 3 vídeos al día, no más): termina diciendo que el de hoy ya estaba hecho.
+2. **Fecha**: la de República Dominicana, `TZ=America/Santo_Domingo date +%F` (AAAA-MM-DD). Si `registro-lotes.json` ya tiene un lote con esa fecha, no hagas otro (son 5 vídeos al día, no más): termina diciendo que el de hoy ya estaba hecho.
 3. **Drive**: hay dos carpetas «Remedios Caseros», una dentro de la otra:
    - **Salida** (la de fuera, id `1vz0bRAM1gwkF4XJFIJifyE02-2qpDR0d`): aquí van las subcarpetas con fecha y `registro-lotes.json`.
    - **Material** (la de dentro, id `1ffGlkf90awG1nCwjtJJwzT6i0HVUN_nY`): los reels de referencia, en pares `….720p.mp4` (imagen) y `….audio.mp4` (voz). No escribas nada aquí.
    Lee `registro-lotes.json` de la carpeta de salida (id `1z0mi_CvF6dVDGN4KwNxF_qMHCuKEHYTe`; descárgalo): tiene `audiosUsados` (ids de Drive) y `titulos` (recetas ya hechas).
-4. **Vídeo 1 · remedio**: busca en la carpeta de material con `parentId = '1ffGlkf90awG1nCwjtJJwzT6i0HVUN_nY' and title contains 'audio'` un audio que no esté en `audiosUsados`, descárgalo (el conector lo guarda en un archivo) y ejecuta `node herramientas/video.mjs audio <archivo>`. La voz dice su texto tal cual.
-5. **Vídeo 2 · comida**: `EVITAR="<titulos separados por | >" node herramientas/video.mjs idea "Comidas naturales" "<variante>"`, rotando la variante (Desayunos, Almuerzos rápidos, Cenas ligeras, Con legumbres, Bowls y ensaladas, Sopas y cremas).
-6. **Vídeo 3 · postre**: igual con `"Postres naturales"` (Sin azúcar añadida, Con fruta, Sin horno, Con avena, Con cacao, Helados naturales).
+4. **Vídeos 1 y 2 · remedios**: busca en la carpeta de material con `parentId = '1ffGlkf90awG1nCwjtJJwzT6i0HVUN_nY' and title contains 'audio'` 2 audios que no estén en `audiosUsados`, descárgalos (el conector los guarda en archivos) y ejecuta `node herramientas/video.mjs audio <archivo>` con cada uno. La voz dice su texto tal cual y se le añade la parte «en qué te ayuda». Si ya no quedan audios sin usar, haz esos remedios con `idea "Remedios de la abuela"` (u otra categoría de remedios) y dilo en el resumen.
+5. **Vídeos 3 y 4 · comidas**: 2 veces `EVITAR="<titulos separados por | >" node herramientas/video.mjs idea "Comidas naturales" "<variante>"`, con 2 variantes distintas, rotando (Desayunos, Almuerzos rápidos, Cenas ligeras, Con legumbres, Bowls y ensaladas, Sopas y cremas).
+6. **Vídeo 5 · postre**: igual con `"Postres naturales"` (Sin azúcar añadida, Con fruta, Sin horno, Con avena, Con cacao, Helados naturales).
    Cada comando imprime en su última línea un JSON con `id`, `titulo`, `video` (ruta del MP4 de 1080×1920) y `redes` (`titulo`, `descripcion`, `hashtags`). Si uno falla, reinténtalo una vez; si vuelve a fallar, sigue con los demás y dilo en el resumen.
-7. **Subir**: crea (o reutiliza si ya existe) la subcarpeta con la fecha dentro de la carpeta de salida. El conector solo acepta archivos de hasta ~7 MB: comprime antes cada vídeo con `herramientas/para_drive.sh <video.mp4> <video_drive.mp4>` (sigue en 1080×1920) y sube el `video_drive.mp4` con `create_file` (`base64Content` = referencia `sha256:<hash>:<ruta>`, `contentMimeType: video/mp4`, `disableConversionToGoogleType: true`), con el nombre `1 - Remedio - <titulo>.mp4`, `2 - Comida - …`, `3 - Postre - …`.
+7. **Subir**: crea (o reutiliza si ya existe) la subcarpeta con la fecha dentro de la carpeta de salida. El conector solo acepta archivos de hasta ~7 MB: comprime antes cada vídeo con `herramientas/para_drive.sh <video.mp4> <video_drive.mp4>` (sigue en 1080×1920) y sube el `video_drive.mp4` con `create_file` (`base64Content` = referencia `sha256:<hash>:<ruta>`, `contentMimeType: video/mp4`, `disableConversionToGoogleType: true`), con el nombre `1 - Remedio - <titulo>.mp4`, `2 - Remedio - …`, `3 - Comida - …`, `4 - Comida - …`, `5 - Postre - …`.
 8. **Hoja para redes**: en la misma subcarpeta crea la hoja «Publicaciones <fecha>» con `create_file` (`textContent` en CSV, `contentMimeType: text/csv`; se convierte en Hoja de cálculo de Google). Columnas: `N.º, Tipo, Archivo, Título, Descripción, Hashtags`. Si `redes` falta, escríbelos tú: título de máx. 70 caracteres con gancho, descripción de 2-3 frases naturales y 8-12 hashtags en español.
-9. **Registro**: añade el id del audio usado y los 3 títulos a `registro-lotes.json` y actualízalo en Drive (`update_file`).
-10. **Resumen**: termina con los 3 títulos, el enlace de la subcarpeta y cualquier fallo.
+9. **Registro**: añade los ids de los audios usados y los 5 títulos a `registro-lotes.json` y actualízalo en Drive (`update_file`).
+10. **Resumen**: termina con los 5 títulos, el enlace de la subcarpeta y cualquier fallo.

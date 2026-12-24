@@ -19,6 +19,7 @@ HONESTIDAD (obligatorio):
 - Si un ingrediente tiene un aviso conocido (embarazo, anticoagulantes, diabetes, niños pequeños, miel en menores de 1 año…), ponlo en "nota".
 
 Dame 6 recetas DISTINTAS de la categoría pedida que:
+- Ayuden de verdad a una parte del cuerpo por sus ingredientes (potasio → corazón y presión, vitamina C → defensas y piel, fibra → intestino, agua → riñones, calcio → huesos, proteína → músculos, hierro → sangre): el vídeo explica en qué te ayuda y cómo mejora ese órgano. Di en "dato" qué parte del cuerpo y qué nutriente.
 - EXISTAN de verdad (remedio tradicional, plato o postre real; nada inventado). Di de dónde son.
 - sean fáciles en una cocina normal (máx. 6 ingredientes de súper o mercado);
 - se vean bien desde arriba en olla, licuadora, vaso, taza, bol o tabla;

@@ -23,6 +23,7 @@ fs.mkdirSync(PROY, { recursive: true });
 const leer = (p, def) => { try { return JSON.parse(fs.readFileSync(p, "utf8")); } catch { return def; } };
 const escribir = (p, o) => { fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, JSON.stringify(o, null, 1)); };
 const idValido = (id) => /^[a-z0-9-]{3,60}$/.test(id ?? "");
+const BENEFICIOS = () => fs.readFileSync(path.join(RAIZ, "prompts", "beneficios.md"), "utf8");
 const prompt = (nombre, vars) => fs.readFileSync(path.join(RAIZ, "prompts", `${nombre}.md`), "utf8").replace(/\{\{(\w+)\}\}/g, (_, k) => String(vars[k] ?? ""));
 const limitaDur = (d) => Math.min(DUR_MAX, Math.max(DUR_MIN, Math.round(Number(d) || 30)));
 const slug = (s) => (s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
@@ -196,7 +197,7 @@ function apuntarEpisodio(id) {
 async function claudeEscenas(id, extra) {
   const guion = leer(path.join(EPIS, id, "guion.json"));
   const tiempos = leer(path.join(EPIS, id, "tiempos.json"));
-  const texto = prompt("escenas", { titulo: guion.titulo, id, total: (tiempos.total / 30).toFixed(1), ids: guion.escenas.filter((e) => !e.auto).map((e) => e.id).join(", "), extra });
+  const texto = prompt("escenas", { titulo: guion.titulo, id, total: (tiempos.total / 30).toFixed(1), ids: guion.escenas.filter((e, i, l) => !e.auto && !e.organo && i > 0 && i < l.length - 1).map((e) => e.id).join(", "), extra });
   const herramientas = "Read,Write,Edit,Glob,Grep,Bash(npx tsc:*),Bash(node motor/foto.mjs:*)";
   const r = await correr(await claudeBin(), [...BASE_CLAUDE, "--output-format", "stream-json", "--verbose", "--permission-mode", "acceptEdits", "--allowedTools", herramientas], {
     id,
@@ -399,8 +400,8 @@ const servidor = http.createServer(async (req, res) => {
       const d = limitaDur(duracion);
       // con textoFijo (la narración de un vídeo de referencia) la voz dice ese texto tal cual; Claude solo lo reparte en escenas
       const guion = textoFijo
-        ? await claudeJSON(prompt("guion_audio", { texto: String(textoFijo).slice(0, 4000) }))
-        : await claudeJSON(prompt("guion", { idea: JSON.stringify(idea, null, 1), duracion: d, palabras: Math.round(d * 2.6) }));
+        ? await claudeJSON(prompt("guion_audio", { texto: String(textoFijo).slice(0, 4000), beneficios: BENEFICIOS() }))
+        : await claudeJSON(prompt("guion", { idea: JSON.stringify(idea, null, 1), duracion: d, palabras: Math.round(d * 2.6), beneficios: BENEFICIOS() }));
       if (guion.descartar) return enviar(res, 422, { error: `Claude propone descartar este remedio: ${guion.descartar}${guion.propuesta ? ` · Propuesta: ${guion.propuesta}` : ""}`, descartar: guion.descartar, propuesta: guion.propuesta || "" });
       if (!Array.isArray(guion.escenas) || !guion.escenas.length) throw new Error("El guion llegó incompleto, prueba otra vez");
       completarGuion(guion, { cocina: String(cocina || idea?.cocina || "").slice(0, 40), variante: String(variante || "").slice(0, 50) });
