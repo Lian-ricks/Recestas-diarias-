@@ -1,5 +1,5 @@
 // LO ESCRIBE EL SERVIDOR: datos del episodio que se está renderizando.
-import T from "./episodios/agua-con-bicarbonato-y-limon-en-ayun-my228qvg/tiempos.json";
-import G from "./episodios/agua-con-bicarbonato-y-limon-en-ayun-my228qvg/guion.json";
+import T from "./episodios/chia-pudding-con-mango-y-coco-my22alve/tiempos.json";
+import G from "./episodios/chia-pudding-con-mango-y-coco-my22alve/guion.json";
 
 export { G, T };
