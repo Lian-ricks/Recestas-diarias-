@@ -36,10 +36,12 @@ const TROZOS: Trozo[] = LINEAS.filter((l) => !l.nosub && l.txt?.trim()).flatMap(
 TROZOS.forEach((x, i) => { const sig = TROZOS[i + 1]; x.e = sig && sig.s - x.e < 0.9 ? sig.s : x.e + 0.5; });
 
 export const Subtitulos: React.FC<{ t: number }> = ({ t }) => {
-  const c = TROZOS.find((x) => t >= x.s - 0.05 && t < x.e);
+  const i = TROZOS.findIndex((x) => t >= x.s - 0.05 && t < x.e);
+  const c = TROZOS[i];
   if (!c) return null;
+  // capa propia y una clave por trozo: Chromium no debe reutilizar píxeles del trozo anterior (dejaba «fantasmas» sobre DR. Salud)
   return (
-    <div style={{ position: "absolute", left: 90, top: 1180, width: 900, textAlign: "center", fontFamily: FONT_SANS, fontWeight: 700, fontSize: 64, lineHeight: 1.15, color: "#FFFFFF", letterSpacing: -0.5,
+    <div key={i} style={{ willChange: "transform", transform: "translateZ(0)", isolation: "isolate", position: "absolute", left: 90, top: 1180, width: 900, textAlign: "center", fontFamily: FONT_SANS, fontWeight: 700, fontSize: 64, lineHeight: 1.15, color: "#FFFFFF", letterSpacing: -0.5,
       textShadow: `0 0 3px ${C.tinta}, 0 3px 0 ${C.tinta}, 0 0 18px rgba(0,0,0,.45)`, WebkitTextStroke: `2px ${C.tinta}`, paintOrder: "stroke fill" }}>
       {c.pal.map((p, i) => {
         const u = k(t, p.s - 0.06, p.s + 0.12);
