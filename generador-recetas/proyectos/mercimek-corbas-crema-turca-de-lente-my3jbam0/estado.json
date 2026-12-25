@@ -1,0 +1,67 @@
+{
+ "titulo": "Mercimek çorbası: crema turca de lentejas rojas con limón",
+ "plato": "sopa",
+ "cocina": "Comidas naturales",
+ "duracion": 50,
+ "idea": {
+  "titulo": "Mercimek çorbası: crema turca de lentejas rojas con limón",
+  "origen": "Turquía, sopa casera de cada día",
+  "cocina": "Sangre y energía",
+  "rareza": 3,
+  "gancho": "Las lentejas rojas se vuelven amarillas al hervir y en Turquía se toman con limón exprimido encima",
+  "dato": "Las lentejas aportan hierro, que forma parte de la sangre, y el limón aporta vitamina C, que ayuda a aprovecharlo",
+  "plato": "sopa",
+  "color": "#E9A23B",
+  "utensilios": [
+   "olla",
+   "cuenco",
+   "cuchara"
+  ],
+  "ingredientes": [
+   {
+    "nombre": "lentejas rojas",
+    "tipo": "bol",
+    "color": "#D9734A"
+   },
+   {
+    "nombre": "cebolla",
+    "tipo": "cebolla"
+   },
+   {
+    "nombre": "zanahoria",
+    "tipo": "zanahoria"
+   },
+   {
+    "nombre": "comino",
+    "tipo": "bol",
+    "color": "#A0703A"
+   },
+   {
+    "nombre": "limón",
+    "tipo": "limon"
+   },
+   {
+    "nombre": "sal",
+    "tipo": "sal"
+   }
+  ],
+  "pasos": [
+   "Sofríe la cebolla y la zanahoria picadas.",
+   "Echa las lentejas rojas y cúbrelas de agua.",
+   "Hierve 20 minutos con comino y sal.",
+   "Tritura hasta que quede cremosa.",
+   "Exprime limón encima y listo."
+  ],
+  "magia": "Las lentejas rojas pasan a amarillo dorado y la crema brilla con el chorro de limón",
+  "nota": "Las legumbres pueden dar gases; empieza con poca cantidad si no estás acostumbrado."
+ },
+ "textoFijo": null,
+ "redes": {
+  "titulo": "Lentejas rojas que salen amarillas… y el limón que no es adorno",
+  "descripcion": "En Turquía esta crema de lentejas rojas se toma cada día, con limón exprimido encima. Al hervir, el rojo se vuelve amarillo dorado. Y ese limón tiene su razón de estar ahí.",
+  "hashtags": "#recetasnaturales #lentejas #sopacasera #cocinaturca #recetasfaciles #comidasana #hierro #vitaminac #cremadelentejas #recetassaludables"
+ },
+ "creadoGuion": "2026-12-25T22:00:47.739Z",
+ "voz": "kokoro",
+ "duracionReal": 44.1
+}

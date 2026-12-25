@@ -1,0 +1,189 @@
+{
+ "titulo": "Batido de pasas y ajonjolí",
+ "origen": "Remedio casero tradicional latinoamericano",
+ "plato": "bebida",
+ "colorPlato": "#B8916B",
+ "dato": "El ajonjolí aporta calcio, necesario para mantener los huesos normales.",
+ "ingredientes": [
+  {
+   "nombre": "Uvas pasas",
+   "tipo": "bol",
+   "color": "#5A2A3C"
+  },
+  {
+   "nombre": "Semillas de ajonjolí",
+   "tipo": "sesamo"
+  },
+  {
+   "nombre": "Agua",
+   "tipo": "bol",
+   "color": "#CFE8F5"
+  }
+ ],
+ "caliente": false,
+ "redes": {
+  "titulo": "Pasas y ajonjolí: el batido de la abuela para tus huesos",
+  "descripcion": "Un batido casero con uvas pasas remojadas y ajonjolí, listo en minutos. El ajonjolí aporta calcio, que es necesario para mantener los huesos normales. ¿Lo tomarías?",
+  "hashtags": "#remedioscaseros #recetasnaturales #ajonjoli #uvaspasas #batidosaludable #huesos #calcio #recetasfaciles #comidasana #bebidasnaturales"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "accion": "DR. Salud a cámara en su cocina con el vaso de batido de pasas y ajonjolí en la encimera.",
+   "lineas": [
+    {
+     "id": "s01a",
+     "tipo": "gancho",
+     "txt": "Tus *huesos* se volverán más fuertes que nunca"
+    },
+    {
+     "id": "s01b",
+     "tipo": "dato",
+     "txt": "y tus *articulaciones* se fortalecerán con esto."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "INGREDIENTES",
+   "accion": "Vista desde arriba: un bol con uvas pasas, un bol de ajonjolí y una jarra de agua aparecen con etiquetas verdes; la mano echa agua sobre las pasas en un bol para dejarlas en remojo.",
+   "lineas": [
+    {
+     "id": "s02a",
+     "tipo": "ingredientes",
+     "txt": "Pon en *remojo* media taza de *uvas pasas* durante una hora,"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "PASO 1",
+   "accion": "La mano inclina el bol y las pasas hinchadas caen dentro del vaso de la licuadora, vista desde arriba.",
+   "lineas": [
+    {
+     "id": "s03a",
+     "tipo": "paso",
+     "txt": "agrégalas a la *licuadora*,"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "PASO 2",
+   "accion": "Primer plano de la licuadora: la mano espolvorea con una cuchara las semillas de ajonjolí, que llueven sobre las pasas.",
+   "lineas": [
+    {
+     "id": "s04a",
+     "tipo": "paso",
+     "txt": "añade un poco de semillas de *ajonjolí*,"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "PASO 3",
+   "accion": "La mano vierte dos vasos de agua con un chorro dentro de la licuadora; después pulsa el botón y todo gira hasta quedar un líquido beige.",
+   "lineas": [
+    {
+     "id": "s05a",
+     "tipo": "paso",
+     "txt": "dos vasos de *agua* y *licúa* bien."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "PASO 4",
+   "accion": "Plano medio: la mano izquierda sostiene un colador sobre un vaso y la derecha vierte el batido de la licuadora, que pasa por el colador.",
+   "lineas": [
+    {
+     "id": "s06a",
+     "tipo": "paso",
+     "txt": "Puedes *colar* si lo prefieres."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "PASO 5",
+   "accion": "El vaso lleno de batido beige en el centro de la encimera; la mano lo acerca y aparece un destello con un ding: listo.",
+   "lineas": [
+    {
+     "id": "s07a",
+     "tipo": "paso",
+     "txt": "Tómalo *dos veces* por semana en *ayunas*."
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "titulo": "BENEFICIO",
+   "organo": "energia",
+   "nutriente": "carbohidratos",
+   "efecto": "Dan energía con fibra de fruta",
+   "alimento": "bol",
+   "lineas": [
+    {
+     "id": "s08a",
+     "tipo": "beneficio",
+     "txt": "Esto mejorará tu *energía*"
+    },
+    {
+     "id": "s08b",
+     "tipo": "beneficio",
+     "txt": "y acabará con los *dolores articulares*."
+    },
+    {
+     "id": "s08c",
+     "tipo": "beneficio",
+     "txt": "Las *pasas* son fruta seca y te dan *energía*.",
+     "añadida": true
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "titulo": "BENEFICIO",
+   "organo": "huesos",
+   "nutriente": "calcio",
+   "efecto": "Necesario para huesos normales",
+   "alimento": "sesamo",
+   "lineas": [
+    {
+     "id": "s09a",
+     "tipo": "beneficio",
+     "txt": "El *ajonjolí* tiene *calcio*.",
+     "añadida": true
+    },
+    {
+     "id": "s09b",
+     "tipo": "beneficio",
+     "txt": "Y el calcio es necesario para mantener tus *huesos* normales.",
+     "añadida": true
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "titulo": "CIERRE",
+   "accion": "DR. Salud a cámara con el vaso de batido de pasas y ajonjolí terminado.",
+   "lineas": [
+    {
+     "id": "s10a",
+     "tipo": "cierre",
+     "txt": "Pasas y ajonjolí en un solo *vaso*.",
+     "añadida": true
+    },
+    {
+     "id": "s10b",
+     "tipo": "cierre",
+     "txt": "¿Lo *tomarías*?",
+     "añadida": true
+    }
+   ]
+  }
+ ],
+ "cocina": "",
+ "variante": ""
+}

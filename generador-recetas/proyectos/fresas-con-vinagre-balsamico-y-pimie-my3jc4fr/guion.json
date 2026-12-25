@@ -1,0 +1,198 @@
+{
+ "titulo": "Fresas con vinagre balsámico y pimienta negra",
+ "remate": "La pimienta casi no pica: en Módena la usan para despertar el dulce de la fresa, y el balsámico la deja brillante como caramelo.",
+ "redes": {
+  "titulo": "¿Pimienta en las fresas? El postre italiano que sorprende",
+  "descripcion": "En Módena se comen fresas con balsámico y pimienta negra. Son cuatro ingredientes y diez minutos de reposo. El contraste te va a sorprender.",
+  "hashtags": "#fresas #postresano #recetasitalianas #vinagrebalsamico #postrefacil #recetasnaturales #sinhorno #comidasana #fruta #recetasrapidas"
+ },
+ "origen": "Italia",
+ "caliente": false,
+ "plato": "bowl",
+ "colorPlato": "#C8283C",
+ "dato": "Las fresas aportan vitamina C, que ayuda a las defensas y a la piel",
+ "ingredientes": [
+  {
+   "nombre": "fresas",
+   "tipo": "fresa"
+  },
+  {
+   "nombre": "vinagre balsámico",
+   "tipo": "frasco"
+  },
+  {
+   "nombre": "miel",
+   "tipo": "miel"
+  },
+  {
+   "nombre": "pimienta negra",
+   "tipo": "pimienta"
+  }
+ ],
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "accion": "DR. Salud a cámara con un bowl de fresas brillantes y oscuras en la encimera.",
+   "lineas": [
+    {
+     "id": "s01a",
+     "tipo": "gancho",
+     "txt": "¿*Pimienta* negra… sobre fresas? En Italia esto es *postre*."
+    },
+    {
+     "id": "s01b",
+     "tipo": "dato",
+     "txt": "Y tu *piel* y tus *defensas* también salen ganando."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "INGREDIENTES",
+   "lineas": [
+    {
+     "id": "s02a",
+     "tipo": "ingredientes",
+     "txt": "Cuatro cosas… y una no *debería* estar aquí."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "PASO 1",
+   "accion": "Sobre la tabla de madera, la mano derecha corta con el cuchillo las fresas por la mitad mientras la izquierda las sujeta.",
+   "lineas": [
+    {
+     "id": "s03a",
+     "tipo": "paso",
+     "txt": "Corta las *fresas* por la mitad."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "PASO 2",
+   "accion": "Las manos empujan las mitades de fresa de la tabla al bol, donde caen y se amontonan.",
+   "lineas": [
+    {
+     "id": "s04a",
+     "tipo": "paso",
+     "txt": "Échalas en un *bol*."
+    },
+    {
+     "id": "s04b",
+     "tipo": "paso",
+     "txt": "Ahora viene lo *raro*."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "PASO 3",
+   "accion": "Una mano inclina el frasco de balsámico y cae un chorrito oscuro sobre las fresas; luego cae un hilo dorado de miel y las fresas brillan.",
+   "lineas": [
+    {
+     "id": "s05a",
+     "tipo": "paso",
+     "txt": "Un chorrito de *balsámico* y un hilo de *miel*."
+    },
+    {
+     "id": "s05b",
+     "tipo": "paso",
+     "txt": "Mira cómo *brillan*."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "PASO 4",
+   "accion": "La mano gira el molinillo sobre el bol y llueven puntitos negros de pimienta encima de las fresas.",
+   "lineas": [
+    {
+     "id": "s06a",
+     "tipo": "paso",
+     "txt": "Muele *pimienta* negra encima."
+    },
+    {
+     "id": "s06b",
+     "tipo": "paso",
+     "txt": "Sí, de *verdad*."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "PASO 5",
+   "accion": "La cuchara remueve las fresas en el bol, todo gira junto bañado en balsámico, y sale un destello.",
+   "lineas": [
+    {
+     "id": "s07a",
+     "tipo": "paso",
+     "txt": "Mezcla, deja reposar diez minutos y *listo*."
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "titulo": "BENEFICIO",
+   "organo": "defensas",
+   "nutriente": "vitamina C",
+   "efecto": "ayuda a las defensas",
+   "alimento": "fresa",
+   "lineas": [
+    {
+     "id": "s08a",
+     "tipo": "beneficio",
+     "txt": "Tus *defensas* trabajan cada día sin descanso."
+    },
+    {
+     "id": "s08b",
+     "tipo": "beneficio",
+     "txt": "Y la *vitamina C* de la fresa les ayuda a funcionar.",
+     "tts": "Y la vitamina ce de la fresa les ayuda a funcionar."
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "titulo": "BENEFICIO",
+   "organo": "piel",
+   "nutriente": "vitamina C",
+   "efecto": "ayuda a formar colágeno",
+   "alimento": "fresa",
+   "lineas": [
+    {
+     "id": "s09a",
+     "tipo": "beneficio",
+     "txt": "Mientras, tu *piel* necesita colágeno todos los días."
+    },
+    {
+     "id": "s09b",
+     "tipo": "beneficio",
+     "txt": "Y esa misma *vitamina C* ayuda a *formarlo*.",
+     "tts": "Y esa misma vitamina ce ayuda a formarlo."
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "titulo": "CIERRE",
+   "accion": "DR. Salud a cámara con el bowl de fresas terminado.",
+   "lineas": [
+    {
+     "id": "s10a",
+     "tipo": "cierre",
+     "txt": "¿El secreto? La *pimienta* casi no pica: despierta el *dulce* de la fresa."
+    },
+    {
+     "id": "s10b",
+     "tipo": "cierre",
+     "txt": "Sin miel para menores de un año. ¿Lo *probarías*?"
+    }
+   ]
+  }
+ ],
+ "cocina": "Postres naturales",
+ "variante": "Con fruta"
+}

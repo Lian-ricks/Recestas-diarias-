@@ -1,0 +1,59 @@
+{
+ "titulo": "Fresas con vinagre balsámico y pimienta negra",
+ "plato": "bowl",
+ "cocina": "Postres naturales",
+ "duracion": 50,
+ "idea": {
+  "titulo": "Fresas con vinagre balsámico y pimienta negra",
+  "origen": "Italia (Módena, Emilia-Romaña)",
+  "cocina": "Postre de fruta italiano",
+  "rareza": 4,
+  "gancho": "¿Pimienta en las fresas? En Italia es un postre clásico y el contraste sorprende",
+  "dato": "Las fresas aportan vitamina C, que ayuda a las defensas y a la piel",
+  "plato": "bowl",
+  "color": "#C8283C",
+  "utensilios": [
+   "tabla",
+   "cuchillo",
+   "bol",
+   "cuchara"
+  ],
+  "ingredientes": [
+   {
+    "nombre": "fresas",
+    "tipo": "fresa"
+   },
+   {
+    "nombre": "vinagre balsámico",
+    "tipo": "frasco",
+    "color": "#3B1F1A"
+   },
+   {
+    "nombre": "miel",
+    "tipo": "miel"
+   },
+   {
+    "nombre": "pimienta negra",
+    "tipo": "pimienta"
+   }
+  ],
+  "pasos": [
+   "Corta las fresas por la mitad.",
+   "Échalas en un bol.",
+   "Añade un chorrito de balsámico y un hilo de miel.",
+   "Muele un poco de pimienta negra encima.",
+   "Mezcla, deja reposar 10 minutos y listo."
+  ],
+  "magia": "el balsámico oscuro baña las fresas y las deja brillantes como caramelo",
+  "nota": "No dar miel a menores de 1 año."
+ },
+ "textoFijo": null,
+ "redes": {
+  "titulo": "¿Pimienta en las fresas? El postre italiano que sorprende",
+  "descripcion": "En Módena se comen fresas con balsámico y pimienta negra. Son cuatro ingredientes y diez minutos de reposo. El contraste te va a sorprender.",
+  "hashtags": "#fresas #postresano #recetasitalianas #vinagrebalsamico #postrefacil #recetasnaturales #sinhorno #comidasana #fruta #recetasrapidas"
+ },
+ "creadoGuion": "2026-12-25T22:01:26.395Z",
+ "voz": "kokoro",
+ "duracionReal": 41
+}

@@ -1,0 +1,64 @@
+{
+ "titulo": "Caldo de miso con tofu y cebolleta",
+ "plato": "sopa",
+ "cocina": "Comidas naturales",
+ "duracion": 50,
+ "idea": {
+  "titulo": "Caldo de miso con tofu y cebolleta",
+  "origen": "Japón (misoshiru)",
+  "cocina": "Músculos y digestión ligera",
+  "rareza": 3,
+  "gancho": "En Japón se cena sopa de pasta de soja fermentada: ¿eso se toma de noche?",
+  "dato": "El tofu aporta proteína para los músculos y el caldo caliente hidrata.",
+  "plato": "sopa",
+  "color": "#C9A15A",
+  "utensilios": [
+   "olla",
+   "cuenco",
+   "cuchillo",
+   "tabla"
+  ],
+  "ingredientes": [
+   {
+    "nombre": "pasta de miso",
+    "tipo": "frasco",
+    "color": "#B8863B"
+   },
+   {
+    "nombre": "tofu",
+    "tipo": "tofu"
+   },
+   {
+    "nombre": "alga nori",
+    "tipo": "nori"
+   },
+   {
+    "nombre": "cebolleta",
+    "tipo": "cebolleta"
+   },
+   {
+    "nombre": "agua",
+    "tipo": "bol",
+    "color": "#BFE3F2"
+   }
+  ],
+  "pasos": [
+   "Calienta el agua sin que hierva.",
+   "Disuelve el miso con una cuchara.",
+   "Corta el tofu en cubitos y échalo.",
+   "Añade tiras de nori.",
+   "Cebolleta picada encima y listo."
+  ],
+  "magia": "el miso se disuelve y el agua clara se vuelve una nube dorada",
+  "nota": "El miso tiene mucha sal: con presión alta o dieta baja en sodio, usa poco."
+ },
+ "textoFijo": null,
+ "redes": {
+  "titulo": "En Japón cenan soja fermentada… y tiene su razón",
+  "descripcion": "El misoshiru es la sopa que en Japón se toma hasta de noche. Agua caliente, miso, tofu, nori y cebolleta: listo en minutos. Si cuidas la sal, usa poco miso.",
+  "hashtags": "#recetasnaturales #sopademiso #comidajaponesa #tofu #cenaligera #recetasfaciles #comidasana #caldocasero #proteinavegetal #cocinasaludable"
+ },
+ "creadoGuion": "2026-12-25T22:00:58.225Z",
+ "voz": "kokoro",
+ "duracionReal": 41.6
+}

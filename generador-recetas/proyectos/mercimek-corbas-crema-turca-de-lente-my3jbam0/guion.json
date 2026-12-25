@@ -1,0 +1,201 @@
+{
+ "titulo": "Mercimek çorbası: crema turca de lentejas rojas con limón",
+ "remate": "El limón no es adorno: su vitamina C ayuda a aprovechar el hierro de las lentejas.",
+ "redes": {
+  "titulo": "Lentejas rojas que salen amarillas… y el limón que no es adorno",
+  "descripcion": "En Turquía esta crema de lentejas rojas se toma cada día, con limón exprimido encima. Al hervir, el rojo se vuelve amarillo dorado. Y ese limón tiene su razón de estar ahí.",
+  "hashtags": "#recetasnaturales #lentejas #sopacasera #cocinaturca #recetasfaciles #comidasana #hierro #vitaminac #cremadelentejas #recetassaludables"
+ },
+ "origen": "Turquía",
+ "caliente": true,
+ "plato": "sopa",
+ "colorPlato": "#E9A23B",
+ "dato": "Las lentejas aportan hierro y la vitamina C del limón ayuda a aprovecharlo.",
+ "ingredientes": [
+  {
+   "nombre": "lentejas rojas",
+   "tipo": "bol",
+   "color": "#D9734A"
+  },
+  {
+   "nombre": "cebolla",
+   "tipo": "cebolla"
+  },
+  {
+   "nombre": "zanahoria",
+   "tipo": "zanahoria"
+  },
+  {
+   "nombre": "comino",
+   "tipo": "bol",
+   "color": "#A0703A"
+  },
+  {
+   "nombre": "limón",
+   "tipo": "limon"
+  },
+  {
+   "nombre": "sal",
+   "tipo": "sal"
+  }
+ ],
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "accion": "DR. Salud a cámara con un cuenco de crema amarilla humeante y medio limón en la encimera.",
+   "lineas": [
+    {
+     "id": "s01a",
+     "tipo": "gancho",
+     "txt": "Echas lentejas *rojas* a la olla… y sale una sopa *amarilla*."
+    },
+    {
+     "id": "s01b",
+     "tipo": "dato",
+     "txt": "Y ese *limón* encima tiene un trabajo con tu *sangre*."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "INGREDIENTES",
+   "lineas": [
+    {
+     "id": "s02a",
+     "tipo": "ingredientes",
+     "txt": "Seis cosas. Y una no está solo por el *sabor*."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "PASO 1",
+   "accion": "Desde arriba, la mano remueve con cuchara la cebolla y la zanahoria picadas que chisporrotean en la olla.",
+   "lineas": [
+    {
+     "id": "s03a",
+     "tipo": "paso",
+     "txt": "Sofríe la *cebolla* y la *zanahoria* picadas."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "PASO 2",
+   "accion": "La mano vuelca el cuenco de lentejas rojas en la olla y cae un chorro de agua que las cubre.",
+   "lineas": [
+    {
+     "id": "s04a",
+     "tipo": "paso",
+     "txt": "Echa las *lentejas* rojas y cúbrelas de agua."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "PASO 3",
+   "accion": "La olla hierve con vapor, cae una lluvia de comino y sal, y el contenido pasa de rojo a amarillo dorado.",
+   "lineas": [
+    {
+     "id": "s05a",
+     "tipo": "paso",
+     "txt": "Hierve *veinte minutos* con comino y sal."
+    },
+    {
+     "id": "s05b",
+     "tipo": "paso",
+     "txt": "Mira: el *rojo* se va."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "PASO 4",
+   "accion": "La mano bate dentro de la olla y la sopa se vuelve una crema lisa y brillante que gira.",
+   "lineas": [
+    {
+     "id": "s06a",
+     "tipo": "paso",
+     "txt": "Tritura hasta que quede *cremosa*."
+    },
+    {
+     "id": "s06b",
+     "tipo": "paso",
+     "txt": "En *Turquía* la toman así cada día."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "PASO 5",
+   "accion": "Primer plano del cuenco de crema: la mano exprime medio limón y caen gotas que brillan, con destello final.",
+   "lineas": [
+    {
+     "id": "s07a",
+     "tipo": "paso",
+     "txt": "Exprime *limón* encima y *listo*."
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "titulo": "BENEFICIO",
+   "organo": "sangre",
+   "nutriente": "vitamina C",
+   "efecto": "mejora la absorción del hierro",
+   "alimento": "limon",
+   "lineas": [
+    {
+     "id": "s08a",
+     "tipo": "beneficio",
+     "txt": "Las *lentejas* traen hierro para tus glóbulos rojos… pero cuesta aprovecharlo."
+    },
+    {
+     "id": "s08b",
+     "tipo": "beneficio",
+     "txt": "La *vitamina C* del limón ayuda a absorberlo."
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "titulo": "BENEFICIO",
+   "organo": "ojos",
+   "nutriente": "vitamina A",
+   "efecto": "ayuda a mantener la visión normal",
+   "alimento": "zanahoria",
+   "lineas": [
+    {
+     "id": "s09a",
+     "tipo": "beneficio",
+     "txt": "Y la *zanahoria* manda vitamina A a tus *ojos*."
+    },
+    {
+     "id": "s09b",
+     "tipo": "beneficio",
+     "txt": "Les ayuda a mantener la visión normal."
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "titulo": "CIERRE",
+   "accion": "DR. Salud a cámara con el cuenco de crema humeante y el limón exprimido al lado.",
+   "lineas": [
+    {
+     "id": "s10a",
+     "tipo": "cierre",
+     "txt": "Por eso el limón no es adorno: te ayuda a aprovechar el *hierro*."
+    },
+    {
+     "id": "s10b",
+     "tipo": "cierre",
+     "txt": "Si no estás acostumbrado a legumbres, empieza con poca. ¿La *probarías*?"
+    }
+   ]
+  }
+ ],
+ "cocina": "Comidas naturales",
+ "variante": "Con legumbres"
+}
