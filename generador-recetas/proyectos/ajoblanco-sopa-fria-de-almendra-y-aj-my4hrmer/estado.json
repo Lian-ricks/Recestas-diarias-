@@ -1,0 +1,70 @@
+{
+ "titulo": "Ajoblanco: sopa fría de almendra y ajo con uvas",
+ "plato": "sopa",
+ "cocina": "Comidas naturales",
+ "duracion": 50,
+ "idea": {
+  "titulo": "Ajoblanco: sopa fría de almendra y ajo con uvas",
+  "origen": "Málaga, Andalucía (España)",
+  "cocina": "Sopas frías andaluzas",
+  "rareza": 5,
+  "gancho": "Una sopa blanca, fría y con uvas flotando: «¿eso se toma?»",
+  "dato": "La almendra aporta vitamina E y grasas buenas, que ayudan al corazón y a la piel.",
+  "plato": "sopa",
+  "color": "#F2EDE0",
+  "utensilios": [
+   "licuadora",
+   "cuenco"
+  ],
+  "ingredientes": [
+   {
+    "nombre": "almendras",
+    "tipo": "bol",
+    "color": "#E9D9B8"
+   },
+   {
+    "nombre": "ajo",
+    "tipo": "ajo"
+   },
+   {
+    "nombre": "pan del día anterior",
+    "tipo": "bol",
+    "color": "#E3C48E"
+   },
+   {
+    "nombre": "aceite de oliva",
+    "tipo": "frasco",
+    "color": "#B8A83A"
+   },
+   {
+    "nombre": "agua fría",
+    "tipo": "bol",
+    "color": "#CFE6F2"
+   },
+   {
+    "nombre": "uvas",
+    "tipo": "bol",
+    "color": "#9DBF5A"
+   }
+  ],
+  "pasos": [
+   "Remoja el pan en agua.",
+   "Echa almendras, ajo y pan a la licuadora.",
+   "Licúa con agua fría y un chorro de aceite.",
+   "Sirve con uvas encima y listo."
+  ],
+  "magia": "Todo se vuelve una crema blanquísima y las uvas verdes caen encima",
+  "nota": "No apto para alergia a frutos secos. Lleva gluten por el pan; usa pan sin gluten si hace falta."
+ },
+ "textoFijo": null,
+ "redes": {
+  "titulo": "Una sopa blanca, helada y con uvas: ¿eso se toma?",
+  "descripcion": "En Málaga se toma el ajoblanco, una sopa fría de almendra, ajo y pan que sale blanquísima sin leche ni crema. Las uvas encima tienen su razón. No es apta si tienes alergia a los frutos secos, y si evitas el gluten usa pan sin gluten.",
+  "hashtags": "#ajoblanco #sopafria #recetasnaturales #cocinaandaluza #malaga #recetasfaciles #comidasana #almendras #recetasdeverano #cocinaespañola"
+ },
+ "creadoGuion": "2026-12-26T14:05:16.467Z",
+ "voz": "kokoro",
+ "duracionReal": 43.5,
+ "video": "video.mp4",
+ "creado": "2026-12-26T14:15:45.685Z"
+}

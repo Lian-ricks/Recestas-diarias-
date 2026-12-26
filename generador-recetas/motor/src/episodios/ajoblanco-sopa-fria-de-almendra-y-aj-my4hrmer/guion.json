@@ -1,0 +1,199 @@
+{
+ "titulo": "Ajoblanco: sopa fría de almendra y ajo con uvas",
+ "remate": "La uva dulce apaga el ajo, y el ajoblanco es la abuela del gazpacho: ya se tomaba antes de que llegara el tomate de América.",
+ "redes": {
+  "titulo": "Una sopa blanca, helada y con uvas: ¿eso se toma?",
+  "descripcion": "En Málaga se toma el ajoblanco, una sopa fría de almendra, ajo y pan que sale blanquísima sin leche ni crema. Las uvas encima tienen su razón. No es apta si tienes alergia a los frutos secos, y si evitas el gluten usa pan sin gluten.",
+  "hashtags": "#ajoblanco #sopafria #recetasnaturales #cocinaandaluza #malaga #recetasfaciles #comidasana #almendras #recetasdeverano #cocinaespañola"
+ },
+ "origen": "España",
+ "caliente": false,
+ "plato": "sopa",
+ "colorPlato": "#F2EDE0",
+ "dato": "Se dice que el ajoblanco es la abuela del gazpacho: ya se tomaba antes de que llegara el tomate de América.",
+ "ingredientes": [
+  {
+   "nombre": "almendras",
+   "tipo": "bol"
+  },
+  {
+   "nombre": "ajo",
+   "tipo": "ajo"
+  },
+  {
+   "nombre": "pan del día anterior",
+   "tipo": "bol"
+  },
+  {
+   "nombre": "aceite de oliva",
+   "tipo": "frasco"
+  },
+  {
+   "nombre": "agua fría",
+   "tipo": "bol"
+  },
+  {
+   "nombre": "uvas",
+   "tipo": "bol"
+  }
+ ],
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "accion": "DR. Salud a cámara en su cocina con un cuenco de sopa blanca y uvas verdes flotando; al final la cámara entra al cuenco.",
+   "lineas": [
+    {
+     "id": "s01a",
+     "tipo": "gancho",
+     "txt": "En Málaga toman una sopa *blanca*, helada… y con *uvas* flotando."
+    },
+    {
+     "id": "s01b",
+     "tipo": "dato",
+     "txt": "Y tu *corazón* gana algo en cada cucharada."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "INGREDIENTES",
+   "accion": "Los seis ingredientes salen de pie en fila sobre la encimera, uno tras otro, cada uno con su etiqueta.",
+   "lineas": [
+    {
+     "id": "s02a",
+     "tipo": "ingredientes",
+     "txt": "Sin leche, y sale *blanquísima*."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "PASO 1",
+   "accion": "Bol de vidrio con trozos de pan; la jarra vierte agua dentro y el pan se empapa; sale la etiqueta «PAN DE AYER».",
+   "lineas": [
+    {
+     "id": "s03a",
+     "tipo": "paso",
+     "txt": "Remoja el *pan* de ayer en agua."
+    },
+    {
+     "id": "s03b",
+     "tipo": "paso",
+     "txt": "Pan duro: ese es el *truco*."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "PASO 2",
+   "accion": "Licuadora de pie en la encimera; caen las almendras, un diente de ajo y el pan empapado y se quedan en el vaso; sale la etiqueta «1 TAZA DE ALMENDRAS».",
+   "lineas": [
+    {
+     "id": "s04a",
+     "tipo": "paso",
+     "txt": "Echa las *almendras*, un *ajo* y el pan."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "PASO 3",
+   "accion": "La jarra vierte agua fría y un chorro de aceite en la licuadora; licúa y el contenido pasa de beige a blanco cremoso; salen las etiquetas «AGUA FRÍA» y «UN CHORRITO».",
+   "lineas": [
+    {
+     "id": "s05a",
+     "tipo": "paso",
+     "txt": "Licúa con *agua fría* y un chorro de *aceite*."
+    },
+    {
+     "id": "s05b",
+     "tipo": "paso",
+     "txt": "Mira cómo se vuelve *blanca* como leche."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "PASO 4",
+   "accion": "Cuenco de cerámica con la crema blanca; caen uvas verdes encima y se quedan flotando; sale la etiqueta «UVAS ENCIMA» y el anillo de listo.",
+   "lineas": [
+    {
+     "id": "s06a",
+     "tipo": "paso",
+     "txt": "¿Uvas con *ajo*? Ya verás."
+    },
+    {
+     "id": "s06b",
+     "tipo": "paso",
+     "txt": "Sirve bien frío, *uvas* encima… y *listo*."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "BENEFICIO",
+   "organo": "corazon",
+   "nutriente": "polifenoles",
+   "efecto": "protege las grasas de la sangre",
+   "alimento": "frasco",
+   "lineas": [
+    {
+     "id": "s07a",
+     "tipo": "beneficio",
+     "txt": "Tu *corazón* reparte grasas por la sangre todo el día."
+    },
+    {
+     "id": "s07b",
+     "tipo": "beneficio",
+     "txt": "Y los *polifenoles* del aceite de oliva las protegen del daño."
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "titulo": "BENEFICIO",
+   "organo": "rinones",
+   "nutriente": "agua",
+   "efecto": "ayuda a eliminar desechos",
+   "alimento": "bol",
+   "lineas": [
+    {
+     "id": "s08a",
+     "tipo": "beneficio",
+     "txt": "Tus *riñones* filtran unos 180 litros de sangre al día.",
+     "tts": "Tus riñones filtran unos ciento ochenta litros de sangre al día."
+    },
+    {
+     "id": "s08b",
+     "tipo": "beneficio",
+     "txt": "Y el *agua* fría les ayuda a sacar los desechos."
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "titulo": "CIERRE",
+   "accion": "DR. Salud a cámara con el cuenco de ajoblanco terminado y las uvas flotando.",
+   "lineas": [
+    {
+     "id": "s09a",
+     "tipo": "cierre",
+     "txt": "La uva dulce apaga el *ajo*… y es la abuela del *gazpacho*."
+    },
+    {
+     "id": "s09b",
+     "tipo": "cta",
+     "txt": "*Guárdalo* para el próximo día de calor."
+    },
+    {
+     "id": "s09c",
+     "tipo": "pregunta",
+     "txt": "¿Con uvas o con *melón*? Te leo."
+    }
+   ]
+  }
+ ],
+ "cocina": "Comidas naturales",
+ "variante": "Sopas y cremas"
+}

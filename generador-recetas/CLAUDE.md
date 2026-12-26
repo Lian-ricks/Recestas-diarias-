@@ -95,7 +95,7 @@ Pon solo los de tu receta: plato, pop (cada ingrediente o etiqueta), hervor, chi
 
 ### Calidad mínima (mira la referencia)
 
-- **Escena de ingredientes**: los de `GUION.ingredientes` de pie sobre la encimera en fila (con `Ing` o dibujados), entrando uno tras otro con `pop` (empieza 0,3 s antes de `esc("s02").s`), cada uno con su `Chip` de nombre o cantidad y un pop.
+- **Escena de ingredientes**: los de `GUION.ingredientes` de pie sobre la encimera (con `Ing` o dibujados), **GRANDES**: que llenen el ancho de la pantalla (cada uno de unos 220–300 px de alto en pantalla; usa `base` 1.6 o más, o `Ing` con `s` alto). Máximo 3 o 4 a la vez: si son más, entran en 2 tandas (los primeros salen por un lado y entran los siguientes). Entran uno tras otro con `pop` (empieza 0,3 s antes de `esc("s02").s`), con un pop cada uno y UN solo `Chip` con el nombre del último que entró.
 - **Cada paso se VE**: lo que dice la frase pasa en pantalla en ese momento, con su `Chip` de cantidad o tiempo.
 - **Acumulación**: lo que se echó se queda dentro hasta el final; al licuar o cocinar cambia de color con `mezcla`.
 - **Cámara viva**: cada escena es un plano nuevo (otro recipiente u otro `cx`/`base`), con acercamiento lento (`z`).
