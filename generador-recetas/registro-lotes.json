@@ -2,7 +2,9 @@
   "audiosUsados": [
     "1LWxnrUGE3m7fij2NmwkB9b8dvMgwpBR9",
     "17LJa8WO1Bm8faXEhrcepLhRf6PSkJQsW",
-    "15uGxe-Bu-xPSRsUUR0TFK0iPdm-0DCSF"
+    "15uGxe-Bu-xPSRsUUR0TFK0iPdm-0DCSF",
+    "12gYEPYsvir8-noU9mpPOMy_2dsX0QZbF",
+    "1bKAaMCmzqyCpyeGbD8I4XODoT_E_KfPy"
   ],
   "titulos": [
     "Agua de limón, ajo y canela",
@@ -13,7 +15,12 @@
     "Té de cáscara de plátano, jamaica y clavo",
     "Poke bowl de mango, pepino y aguacate",
     "Chia pudding con mango y coco",
-    "Bircher muesli: avena remojada con manzana y yogur"
+    "Bircher muesli: avena remojada con manzana y yogur",
+    "Batido de pasas y ajonjolí",
+    "Agua de flor de jamaica con limón y canela",
+    "Mercimek çorbası: crema turca de lentejas rojas con limón",
+    "Caldo de miso con tofu y cebolleta",
+    "Fresas con vinagre balsámico y pimienta negra"
   ],
   "lotes": [
     {
@@ -23,6 +30,10 @@
     {
       "fecha": "2026-12-24",
       "carpeta": "1vzrQJj3kXvmUXfg-zRXYul-ahAvqVifm"
+    },
+    {
+      "fecha": "2026-12-25",
+      "carpeta": "19tYvK38RC0lEhikJ6LxZAbVOoBoViNLp"
     }
   ]
 }

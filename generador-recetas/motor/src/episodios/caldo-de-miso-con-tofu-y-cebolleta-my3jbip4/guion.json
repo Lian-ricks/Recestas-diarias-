@@ -1,0 +1,197 @@
+{
+ "titulo": "Caldo de miso con tofu y cebolleta",
+ "remate": "En Japón la cenan porque es ligera y caliente, y su tofu trae proteína para tus músculos; eso sí, con poco miso si cuidas la sal.",
+ "redes": {
+  "titulo": "En Japón cenan soja fermentada… y tiene su razón",
+  "descripcion": "El misoshiru es la sopa que en Japón se toma hasta de noche. Agua caliente, miso, tofu, nori y cebolleta: listo en minutos. Si cuidas la sal, usa poco miso.",
+  "hashtags": "#recetasnaturales #sopademiso #comidajaponesa #tofu #cenaligera #recetasfaciles #comidasana #caldocasero #proteinavegetal #cocinasaludable"
+ },
+ "origen": "Japón",
+ "caliente": true,
+ "plato": "sopa",
+ "colorPlato": "#C9A15A",
+ "dato": "El tofu aporta proteína para los músculos y el caldo caliente hidrata.",
+ "ingredientes": [
+  {
+   "nombre": "pasta de miso",
+   "tipo": "frasco"
+  },
+  {
+   "nombre": "tofu",
+   "tipo": "tofu"
+  },
+  {
+   "nombre": "alga nori",
+   "tipo": "nori"
+  },
+  {
+   "nombre": "cebolleta",
+   "tipo": "cebolleta"
+  },
+  {
+   "nombre": "agua",
+   "tipo": "bol"
+  }
+ ],
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "accion": "DR. Salud a cámara con el cuenco de caldo dorado humeante en la encimera.",
+   "lineas": [
+    {
+     "id": "s01a",
+     "tipo": "gancho",
+     "txt": "En Japón *cenan* pasta de soja *fermentada*… en agua caliente."
+    },
+    {
+     "id": "s01b",
+     "tipo": "dato",
+     "txt": "Y tus *músculos* podrían agradecerlo esta noche."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "INGREDIENTES",
+   "accion": "Salen el frasco de miso, el tofu, el nori, la cebolleta y el bol de agua con sus etiquetas verdes.",
+   "lineas": [
+    {
+     "id": "s02a",
+     "tipo": "ingredientes",
+     "txt": "Cinco cosas… y una no puede *hervir* nunca."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "PASO 1",
+   "accion": "El agua clara entra en la olla sobre el fogón y empieza a salir un vapor suave, sin burbujas grandes.",
+   "lineas": [
+    {
+     "id": "s03a",
+     "tipo": "paso",
+     "txt": "Calienta el *agua*, pero que no hierva."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "PASO 2",
+   "accion": "La mano disuelve una cucharada de miso en la olla con remolinos y el agua clara se vuelve una nube dorada.",
+   "lineas": [
+    {
+     "id": "s04a",
+     "tipo": "paso",
+     "txt": "Disuelve el *miso* con una cuchara."
+    },
+    {
+     "id": "s04b",
+     "tipo": "paso",
+     "txt": "Mira: el agua clara se vuelve *nube dorada*."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "PASO 3",
+   "accion": "En la tabla el cuchillo corta el tofu en cubitos y la mano los echa a la olla.",
+   "lineas": [
+    {
+     "id": "s05a",
+     "tipo": "paso",
+     "txt": "Corta el *tofu* en cubitos y échalo."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "PASO 4",
+   "accion": "Los dedos dejan caer tiras finas de nori sobre el caldo dorado, que flotan entre el tofu.",
+   "lineas": [
+    {
+     "id": "s06a",
+     "tipo": "paso",
+     "txt": "Añade tiras de *nori*… huele a mar."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "PASO 5",
+   "accion": "Llueve cebolleta picada sobre el caldo y aparece un destello.",
+   "lineas": [
+    {
+     "id": "s07a",
+     "tipo": "paso",
+     "txt": "Cebolleta picada encima y *listo*."
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "titulo": "BENEFICIO",
+   "organo": "musculo",
+   "nutriente": "proteína",
+   "efecto": "ayuda a mantener la masa muscular",
+   "alimento": "tofu",
+   "lineas": [
+    {
+     "id": "s08a",
+     "tipo": "beneficio",
+     "txt": "Tus *músculos* se gastan un poco cada día."
+    },
+    {
+     "id": "s08b",
+     "tipo": "beneficio",
+     "txt": "Y la *proteína* del tofu ayuda a mantenerlos."
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "titulo": "BENEFICIO",
+   "organo": "rinones",
+   "nutriente": "agua",
+   "efecto": "ayuda a eliminar desechos",
+   "alimento": "bol",
+   "lineas": [
+    {
+     "id": "s09a",
+     "tipo": "beneficio",
+     "txt": "Mientras, tus *riñones* filtran unos 180 litros de sangre al día.",
+     "tts": "Mientras, tus riñones filtran unos ciento ochenta litros de sangre al día."
+    },
+    {
+     "id": "s09b",
+     "tipo": "beneficio",
+     "txt": "Y este caldo te da *agua* para sacar los desechos."
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "titulo": "CIERRE",
+   "accion": "DR. Salud a cámara con el cuenco de miso terminado y humeante.",
+   "lineas": [
+    {
+     "id": "s10a",
+     "tipo": "cierre",
+     "txt": "Por eso la *cenan*: ligera, caliente y con proteína."
+    },
+    {
+     "id": "s10b",
+     "tipo": "cierre",
+     "txt": "Ojo: el miso trae mucha *sal*; si cuidas la presión, usa poco."
+    },
+    {
+     "id": "s10c",
+     "tipo": "cierre",
+     "txt": "¿La *cenarías*?"
+    }
+   ]
+  }
+ ],
+ "cocina": "Comidas naturales",
+ "variante": "Cenas ligeras"
+}

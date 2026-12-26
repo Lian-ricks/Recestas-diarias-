@@ -154,12 +154,12 @@ const Jarrita: React.FC<{ x: number; y: number; rot?: number; s?: number; nivel:
 
 const jarritaEn = (t: number) => anima(t, [
   { t: T_REMOJO - 0.45, x: AGUA_P.x, y: AGUA_P.y, rot: 0, s: 1 },
-  { t: T_REMOJO, x: PASAS.x + 270, y: PASAS.y - 30, rot: -18, s: 1.06 },
-  { t: T_REMOJO_FIN, x: PASAS.x + 265, y: PASAS.y - 25, rot: -26, s: 1.06 },
+  { t: T_REMOJO, x: PASAS.x + 310, y: PASAS.y - 60, rot: -18, s: 1.06 },
+  { t: T_REMOJO_FIN, x: PASAS.x + 305, y: PASAS.y - 55, rot: -26, s: 1.06 },
   { t: T_REMOJO_FIN + 0.45, x: AGUA_P.x, y: AGUA_P.y, rot: 0, s: 1 },
   { t: T_AGUA - 0.35, x: AGUA_P.x, y: AGUA_P.y, rot: 0, s: 1 },
-  { t: T_AGUA, x: LIC.x + 280, y: LIC.y + 20, rot: -18, s: 1.06 },
-  { t: T_AGUA_FIN, x: LIC.x + 275, y: LIC.y + 25, rot: -30, s: 1.06 },
+  { t: T_AGUA, x: LIC.x + 340, y: LIC.y - 30, rot: -18, s: 1.06 },
+  { t: T_AGUA_FIN, x: LIC.x + 335, y: LIC.y - 25, rot: -30, s: 1.06 },
   { t: T_AGUA_FIN + 0.4, x: AGUA_P.x, y: AGUA_P.y, rot: 0, s: 1 },
 ]);
 const nivelJarrita = (t: number) => 1 - 0.3 * k(t, T_REMOJO, T_REMOJO_FIN) - 0.6 * k(t, T_AGUA, T_AGUA_FIN);
@@ -274,7 +274,7 @@ const Batido: React.FC<{ x: number; y: number; s?: number; t: number; nivel?: nu
           <g transform={`rotate(${Math.sin(t * 0.8) * 6})`}><Trocitos r={rr * 0.9} n={20} color="#E8D6BC" tam={9} seed={17} u={nivel} /></g>
         </g>
       )}
-      {semillas > 0 && <Trocitos r={rr * 0.55} n={26} u={semillas} color={SESAMO} tam={9} seed={23} forma="hoja" />}
+      {semillas > 0 && <Trocitos r={rr * 0.55} n={30} u={semillas} color={SESAMO} tam={6} seed={23} forma="hoja" />}
       <circle r={r} fill="none" stroke="#fff" strokeWidth={7} opacity={0.95} />
       <path d={`M${-r * 0.75} ${-r * 0.35} A${r * 0.82} ${r * 0.82} 0 0 1 ${-r * 0.3} ${-r * 0.76}`} fill="none" stroke="#fff" strokeWidth={9} strokeLinecap="round" opacity={0.7} />
     </g>
@@ -345,8 +345,8 @@ const S02: React.FC<{ t: number }> = ({ t }) => {
   const e = esc("s02");
   const ings = GUION.ingredientes ?? [];
   const cam = golpeZoom(deriva(camara(t, [
-    { t: e.s, cx: 560, cy: 1000, z: 1.12 },
-    { t: T_REMOJO - 0.3, cx: 560, cy: 1010, z: 1.02 },
+    { t: e.s, cx: 560, cy: 1000, z: 1.2 },
+    { t: T_REMOJO - 0.3, cx: 560, cy: 1010, z: 1.08 },
     { t: T_REMOJO + 0.2, cx: 450, cy: 1040, z: 1.22 },
     { t: e.e, cx: 430, cy: 1040, z: 1.26 },
   ]), t, e.s, e.e, 0.04), t, [e.s]);
@@ -354,9 +354,9 @@ const S02: React.FC<{ t: number }> = ({ t }) => {
   const POS: { x: number; y: number; dx: number }[] = [
     { x: PASAS.x + 40, y: PASAS.y - 120, dx: 40 },
     { x: SES.x - 40, y: SES.y - 105, dx: -360 },
-    { x: AGUA_P.x - 40, y: AGUA_P.y - 115, dx: -200 },
+    { x: AGUA_P.x + 60, y: AGUA_P.y - 95, dx: 30 },
   ];
-  const ap = (i: number) => e.s - 0.3 + i * 0.25;
+  const ap = (i: number) => e.s - 0.45 + i * 0.22;
   const escala = (i: number) => Math.max(0.01, pop(t, ap(i), 0.35));
   const jt = jarritaEn(t);
   const [px, py] = picoJarrita(jt);
@@ -373,9 +373,11 @@ const S02: React.FC<{ t: number }> = ({ t }) => {
       </g>
       {usaMano && <Mano x={ax + 70} y={ay + 200 + resp(t)} rot={-18 + jt.rot * 0.5} cierra={0.7} />}
       <g transform={`translate(${SES.x} ${SES.y}) scale(${escala(1)}) translate(${-SES.x} ${-SES.y})`}><BolSesamo t={t} /></g>
-      {ings.slice(0, 3).map((g, i) => (
-        <Etiqueta key={i} t={t} at={ap(i) + 0.12} x={POS[i].x} y={POS[i].y} texto={g.nombre} dx={POS[i].dx} dy={-70} />
-      ))}
+      {ings.slice(0, 3).map((g, i) => {
+        // la etiqueta del agua viaja con la jarrita
+        const ox = i === 2 ? jt.x - AGUA_P.x : 0, oy = i === 2 ? jt.y - AGUA_P.y : 0;
+        return <Etiqueta key={i} t={t} at={ap(i) + 0.12} x={POS[i].x + ox} y={POS[i].y + oy} texto={g.nombre} dx={POS[i].dx} dy={-70} />;
+      })}
     </Mundo>
   );
 };
@@ -391,13 +393,13 @@ const S03: React.FC<{ t: number }> = ({ t }) => {
   const b = bolPasasEn(t);
   const a = (b.rot * Math.PI) / 180;
   const lado = (lx: number, ly: number): [number, number] => [b.x + (lx * Math.cos(a) - ly * Math.sin(a)) * b.s, b.y + (lx * Math.sin(a) + ly * Math.cos(a)) * b.s];
-  const [lx, ly] = lado(-150, 110), [rx, ry] = lado(150, 120);
+  const [lx, ly] = lado(-125, 150), [rx, ry] = lado(125, 150);
   return (
     <Mundo cam={cam}>
       <Cocina t={t} />
       <Cae t={t} a={T_VUELCA} b={T_VUELCA_FIN - 0.1} x={LIC.x - 40} y={LIC.y + 30} ancho={150} color={PASA} tam={22} n={12} seed={8} />
-      <Mano x={lx - 60} y={ly + 150 + resp(t)} rot={30 + b.rot * 0.5} lado="izq" cierra={0.6} />
-      <Mano x={rx + 60} y={ry + 150 + resp(t, 1)} rot={-30 + b.rot * 0.5} cierra={0.6} />
+      <Mano x={lx - 40} y={ly + 70 + resp(t)} rot={35} lado="izq" cierra={0.6} />
+      <Mano x={rx + 40} y={ry + 70 + resp(t, 1)} rot={-35} cierra={0.6} />
     </Mundo>
   );
 };
@@ -493,10 +495,10 @@ const S06: React.FC<{ t: number }> = ({ t }) => {
 const S07: React.FC<{ t: number }> = ({ t }) => {
   const e = esc("s07");
   const u = io(k(t, T_LLEVA, T_LISTO - 0.15));
-  const gx = lerp(VASO.x, 540, u), gy = lerp(VASO.y, 760, u), gs = lerp(1, 1.5, u);
+  const gx = lerp(VASO.x, 480, u), gy = lerp(VASO.y, 860, u), gs = lerp(1, 1.5, u);
   const cam: CamT = golpeZoom(deriva(camara(t, [
     { t: e.s, cx: 300, cy: 600, z: 1.3 },
-    { t: T_LISTO - 0.1, cx: 540, cy: 830, z: 1.32 },
+    { t: T_LISTO - 0.1, cx: 500, cy: 900, z: 1.32 },
   ]), t, e.s, e.e, 0.1), t, [e.s, T_LISTO]);
   const r = 115 * gs;
   const suelta = k(t, T_LISTO + 0.2, T_LISTO + 0.7);
@@ -504,7 +506,7 @@ const S07: React.FC<{ t: number }> = ({ t }) => {
     <Mundo cam={cam}>
       <Cocina t={t} sinVaso />
       <Batido x={gx} y={gy} s={gs} t={t} nivel={1} semillas={k(t, T_LISTO - 0.3, T_LISTO)} sombra={lerp(0.25, 0.18, u)} />
-      <Mano x={gx + r * 0.8 + 150 + suelta * 120 + resp(t) * 0.5} y={gy + r * 0.8 + 170 + suelta * 200 + resp(t)} rot={-40} cierra={0.55 - 0.3 * suelta} />
+      <Mano x={gx + r * 0.72 + 95 + suelta * 140 + resp(t) * 0.5} y={gy + r * 0.72 + 115 + suelta * 220 + resp(t)} rot={-40} cierra={0.55 - 0.3 * suelta} />
       <Destello t={t} at={T_LISTO} x={gx - r * 0.45} y={gy - r * 0.4} s={1.4} />
       <Destello t={t} at={T_LISTO + 0.18} x={gx + r * 0.45} y={gy + r * 0.2} s={1} />
       <Destello t={t} at={T_LISTO + 0.7} x={gx - r * 0.1} y={gy - r * 0.75} s={1.1} />
@@ -515,7 +517,7 @@ const S07: React.FC<{ t: number }> = ({ t }) => {
 export const ESCENAS: Record<string, React.FC<{ t: number }>> = { s02: S02, s03: S03, s04: S04, s05: S05, s06: S06, s07: S07 };
 
 export const SONIDOS: { s: Sfx; t: number; v?: number }[] = [
-  ...[0, 1, 2].map((i) => ({ s: "pop" as Sfx, t: Math.max(0, esc("s02").s - 0.3 + i * 0.25), v: 0.7 })),
+  ...[0, 1, 2].map((i) => ({ s: "pop" as Sfx, t: Math.max(0, esc("s02").s - 0.45 + i * 0.22), v: 0.7 })),
   { s: "chorrito", t: T_REMOJO, v: 0.9 },
   { s: "whoosh", t: T_ALZA_BOL + 0.05, v: 0.5 },
   { s: "pop", t: T_VUELCA + 0.1, v: 0.6 },

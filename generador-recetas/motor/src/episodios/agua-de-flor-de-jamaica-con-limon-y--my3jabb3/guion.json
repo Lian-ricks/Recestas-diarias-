@@ -1,0 +1,174 @@
+{
+ "titulo": "Agua de flor de jamaica con limón y canela",
+ "origen": "México y el Caribe",
+ "plato": "bebida",
+ "colorPlato": "#A3123A",
+ "caliente": false,
+ "dato": "La flor de jamaica es el cáliz seco del hibisco; en México y el Caribe se toma por tradición como agua fresca.",
+ "ingredientes": [
+  {
+   "nombre": "Flor de jamaica",
+   "tipo": "bol",
+   "color": "#8B1A3A"
+  },
+  {
+   "nombre": "Agua",
+   "tipo": "bol",
+   "color": "#BFE3F2"
+  },
+  {
+   "nombre": "Limón",
+   "tipo": "limon"
+  },
+  {
+   "nombre": "Canela en rama",
+   "tipo": "bol",
+   "color": "#8B5A2B"
+  }
+ ],
+ "redes": {
+  "titulo": "Flor de jamaica: ¿fría o caliente? Así la preparo yo",
+  "descripcion": "Agua de flor de jamaica con limón y canela, como se toma por tradición en México y el Caribe. Es sobre todo agua con sabor, y el limón te da algo de vitamina C. Si tomas medicinas para la presión, consulta antes a tu médico.",
+  "hashtags": "#florDeJamaica #aguaDeJamaica #remediosCaseros #recetasNaturales #bebidasNaturales #limon #canela #hidratacion #recetaFacil #saludNatural"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "accion": "DR. Salud a cámara en su cocina con un vaso de agua de jamaica roja con hielo y rodaja de limón en la encimera; la cámara entra al vaso.",
+   "lineas": [
+    {
+     "id": "s01a",
+     "tipo": "gancho",
+     "txt": "Lo que esconde la *flor de jamaica* que tú no sabías."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "INGREDIENTES",
+   "accion": "Desde arriba, salen uno tras otro con pop y etiqueta verde: cuenco de flores de jamaica secas color vino, jarra de agua, limón y ramas de canela, en dos columnas.",
+   "lineas": [
+    {
+     "id": "s02a",
+     "tipo": "ingredientes",
+     "txt": "Esto limpia los *riñones* y trata los cálculos si lo tomas *frío*."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "PASO 1",
+   "accion": "Primer plano de una olla en el fogón encendido: la mano derecha echa el puñado de flores de jamaica en el agua caliente, que se va tiñendo de rojo intenso con vapor.",
+   "lineas": [
+    {
+     "id": "s03a",
+     "tipo": "paso",
+     "txt": "Si lo bebes *caliente* ayuda a bajar la *presión*."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "PASO 2",
+   "accion": "Primer plano de una jarra con el agua de jamaica ya colada: las dos manos exprimen medio limón y el chorrito cae dentro; la mano remueve con la cuchara.",
+   "lineas": [
+    {
+     "id": "s04a",
+     "tipo": "paso",
+     "txt": "Al mezclarlo con *limón*, mejorará la inmunidad."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "PASO 3",
+   "accion": "Plano medio: la mano deja caer una rama de canela en la jarra; luego sirve en un vaso con hielo y rodaja de limón, destello y ding de listo.",
+   "lineas": [
+    {
+     "id": "s05a",
+     "tipo": "paso",
+     "txt": "Con *canela* ayudará a regular el azúcar"
+    },
+    {
+     "id": "s05b",
+     "tipo": "paso",
+     "txt": "y si lo tomas en *ayunas*, desinflama el cuerpo."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "BENEFICIO",
+   "organo": "rinones",
+   "nutriente": "agua",
+   "efecto": "ayudan a eliminar desechos",
+   "alimento": "bol",
+   "accion": "Cuerpo en rayos X, los riñones se encienden; gotas de agua viajan del vaso a los riñones, que pasan de preocupados a felices.",
+   "lineas": [
+    {
+     "id": "s06a",
+     "tipo": "beneficio",
+     "txt": "Tus *riñones* filtran unos 180 litros de sangre al día.",
+     "añadida": true
+    },
+    {
+     "id": "s06b",
+     "tipo": "beneficio",
+     "txt": "Beber suficiente *agua* les ayuda a eliminar desechos por la orina.",
+     "añadida": true
+    },
+    {
+     "id": "s06c",
+     "tipo": "beneficio",
+     "txt": "Y este vaso es, sobre todo, *agua* con sabor.",
+     "añadida": true
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "BENEFICIO",
+   "organo": "defensas",
+   "nutriente": "vitamina C",
+   "efecto": "contribuye a defensas normales",
+   "alimento": "limon",
+   "accion": "Cuerpo en rayos X, las defensas se encienden; la vitamina C viaja del limón a las defensas, que pasan de preocupadas a felices.",
+   "lineas": [
+    {
+     "id": "s07a",
+     "tipo": "beneficio",
+     "txt": "Medio *limón* te da unos 15 a 20 mg de vitamina C.",
+     "añadida": true
+    },
+    {
+     "id": "s07b",
+     "tipo": "beneficio",
+     "txt": "Y la *vitamina C* contribuye al funcionamiento normal de tus defensas.",
+     "añadida": true
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "titulo": "CIERRE",
+   "accion": "DR. Salud a cámara con el vaso de agua de jamaica terminado en la mano.",
+   "lineas": [
+    {
+     "id": "s08a",
+     "tipo": "cierre",
+     "txt": "Si tomas pastillas para la *presión*, consulta antes a tu médico.",
+     "añadida": true
+    },
+    {
+     "id": "s08b",
+     "tipo": "cierre",
+     "txt": "¿Lo *tomarías* frío o caliente?",
+     "añadida": true
+    }
+   ]
+  }
+ ],
+ "cocina": "",
+ "variante": ""
+}
