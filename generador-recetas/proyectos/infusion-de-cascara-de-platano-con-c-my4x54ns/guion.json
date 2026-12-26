@@ -1,0 +1,213 @@
+{
+ "titulo": "Infusión de cáscara de plátano con clavo y canela",
+ "origen": "Remedio casero tradicional de Latinoamérica",
+ "plato": "sopa",
+ "caliente": true,
+ "colorPlato": "#A0622D",
+ "dato": "La cáscara del plátano se suele tirar, pero en muchas casas se hierve para hacer una infusión con especias.",
+ "ingredientes": [
+  {
+   "nombre": "Cáscara de plátano",
+   "tipo": "platano"
+  },
+  {
+   "nombre": "Hojas de laurel",
+   "tipo": "bol",
+   "color": "#5E7F3A"
+  },
+  {
+   "nombre": "Clavos de olor",
+   "tipo": "bol",
+   "color": "#5A3420"
+  },
+  {
+   "nombre": "Canela",
+   "tipo": "bol",
+   "color": "#A8642F"
+  },
+  {
+   "nombre": "Agua",
+   "tipo": "bol",
+   "color": "#BFE3F2"
+  }
+ ],
+ "redes": {
+  "titulo": "No tires la cáscara de plátano: hazte esta infusión con clavo",
+  "descripcion": "Una infusión casera con cáscara de plátano, laurel, clavo y canela, como se hace en muchas casas latinas. Calientita para la noche y lista en 10 minutos. Si tienes alguna condición de salud, consulta con tu médico.",
+  "hashtags": "#remedioscaseros #infusion #cascaradeplatano #clavodeolor #canela #laurel #recetasnaturales #tedecasa #recetasfaciles #cocinasana"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "accion": "DR. Salud a cámara en su cocina, con una taza humeante de infusión ámbar en la encimera; al final la cámara entra en la taza.",
+   "lineas": [
+    {
+     "id": "s01a",
+     "tipo": "gancho",
+     "txt": "Mezcla *clavos de olor* en las cáscaras de *plátano*."
+    },
+    {
+     "id": "s01b",
+     "tipo": "dato",
+     "txt": "Las farmacias no quieren que sepas este *secreto*."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "INGREDIENTES",
+   "accion": "Plano de una olla de barro sobre la hornilla apagada; la cáscara de plátano en trozos cae desde arriba y se queda dentro. A su lado entran de pie sobre la encimera el laurel, los clavos y la canela. Chip «1 PLÁTANO EN TROZOS».",
+   "lineas": [
+    {
+     "id": "s02a",
+     "tipo": "ingredientes",
+     "txt": "En una *olla*, coloca las cáscaras de un *plátano* en trozos."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "PASO",
+   "accion": "Primer plano de la olla: caen cuatro hojas de laurel (Chip «4 HOJAS DE LAUREL»), un puñado de clavos (Chip «1 PUÑADO DE CLAVOS»), una rama de canela; luego una jarra vierte agua hasta cubrir todo (Chip «AGUA SUFICIENTE»).",
+   "lineas": [
+    {
+     "id": "s03a",
+     "tipo": "paso",
+     "txt": "Cuatro hojas de *laurel*, un puñado de *clavos de olor*,"
+    },
+    {
+     "id": "s03b",
+     "tipo": "paso",
+     "txt": "un poco de *canela* y suficiente *agua*."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "PASO",
+   "accion": "La hornilla se enciende, la olla hierve con burbujas y vapor y el agua cambia de transparente a ámbar con mezcla; Chip «10 MIN» con barra que se llena.",
+   "lineas": [
+    {
+     "id": "s04a",
+     "tipo": "paso",
+     "txt": "Deja *hervir* durante *10 minutos*."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "BENEFICIO",
+   "organo": "musculo",
+   "nutriente": "magnesio",
+   "efecto": "Ayuda a reducir el cansancio",
+   "alimento": "platano",
+   "accion": "Cuerpo en rayos X, los músculos se encienden y el magnesio viaja del plátano hasta ellos.",
+   "lineas": [
+    {
+     "id": "s05a",
+     "tipo": "beneficio",
+     "txt": "Esta bebida mejora mucho el *sueño*."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "BENEFICIO",
+   "organo": "estomago",
+   "nutriente": "infusión",
+   "efecto": "Por tradición, tras comer",
+   "alimento": "bol",
+   "accion": "El estómago se enciende y una taza de infusión tibia llega hasta él.",
+   "lineas": [
+    {
+     "id": "s06a",
+     "tipo": "beneficio",
+     "txt": "Desinflama completamente el *abdomen*."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "BENEFICIO",
+   "organo": "pulmones",
+   "nutriente": "líquido tibio",
+   "efecto": "Alivio tibio, por tradición",
+   "alimento": "bol",
+   "accion": "Los pulmones y las vías respiratorias se encienden con el vapor tibio de la taza.",
+   "lineas": [
+    {
+     "id": "s07a",
+     "tipo": "beneficio",
+     "txt": "Limpia las *vías respiratorias*"
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "titulo": "BENEFICIO",
+   "organo": "higado",
+   "nutriente": "agua",
+   "efecto": "Ayuda al cuerpo a funcionar",
+   "alimento": "bol",
+   "accion": "El hígado se enciende y el agua de la infusión viaja hasta él.",
+   "lineas": [
+    {
+     "id": "s08a",
+     "tipo": "beneficio",
+     "txt": "y desintoxica el *cuerpo*."
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "titulo": "BENEFICIO",
+   "organo": "corazon",
+   "nutriente": "potasio",
+   "efecto": "Ayuda a la presión normal",
+   "alimento": "platano",
+   "accion": "El corazón se enciende y el potasio viaja del plátano hasta él; pasa de preocupado a feliz.",
+   "lineas": [
+    {
+     "id": "s09a",
+     "tipo": "beneficio",
+     "txt": "El plátano trae *potasio*, como una pila pequeñita para tu cuerpo.",
+     "añadida": true
+    },
+    {
+     "id": "s09b",
+     "tipo": "beneficio",
+     "txt": "El potasio ayuda a mantener tu *presión* normal.",
+     "añadida": true
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "titulo": "CIERRE",
+   "accion": "DR. Salud a cámara con la taza humeante de infusión ámbar en la encimera; salen los iconos de compartir y dos botones con la pregunta.",
+   "lineas": [
+    {
+     "id": "s10a",
+     "tipo": "cierre",
+     "txt": "Cáscara de plátano y *clavo* en una sola taza.",
+     "añadida": true
+    },
+    {
+     "id": "s10b",
+     "tipo": "cta",
+     "txt": "*Compártelo* con quien siempre bota la cáscara del plátano.",
+     "añadida": true
+    },
+    {
+     "id": "s10c",
+     "tipo": "pregunta",
+     "txt": "¿Con canela o sin *canela*? Te leo.",
+     "añadida": true
+    }
+   ]
+  }
+ ],
+ "cocina": "",
+ "variante": ""
+}

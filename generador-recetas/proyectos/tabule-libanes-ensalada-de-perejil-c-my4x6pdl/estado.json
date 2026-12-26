@@ -1,0 +1,69 @@
+{
+ "titulo": "Tabulé libanés: ensalada de perejil con bulgur y limón",
+ "plato": "ensalada",
+ "cocina": "Comidas naturales",
+ "duracion": 50,
+ "idea": {
+  "titulo": "Tabulé libanés: ensalada de perejil con bulgur y limón",
+  "origen": "Líbano y Siria",
+  "cocina": "Defensas y piel",
+  "rareza": 3,
+  "gancho": "Es una ensalada donde el protagonista no es la lechuga ni el bulgur: es un montón de perejil picado",
+  "dato": "El perejil y el limón aportan vitamina C, que ayuda a tus defensas y a tu piel.",
+  "plato": "ensalada",
+  "color": "#5FA83A",
+  "utensilios": [
+   "tabla",
+   "bol"
+  ],
+  "ingredientes": [
+   {
+    "nombre": "perejil",
+    "tipo": "bol",
+    "color": "#3E8E2F"
+   },
+   {
+    "nombre": "bulgur",
+    "tipo": "bol",
+    "color": "#C9A46A"
+   },
+   {
+    "nombre": "tomate",
+    "tipo": "tomate"
+   },
+   {
+    "nombre": "cebolla",
+    "tipo": "cebolla"
+   },
+   {
+    "nombre": "limón",
+    "tipo": "limon"
+   },
+   {
+    "nombre": "aceite de oliva",
+    "tipo": "frasco",
+    "color": "#B5A33A"
+   }
+  ],
+  "pasos": [
+   "Remoja el bulgur en agua 10 minutos.",
+   "Pica muy fino un manojo grande de perejil.",
+   "Corta el tomate y la cebolla en cubitos.",
+   "Mézclalo todo en el bol.",
+   "Riega con limón, aceite y sal, y listo."
+  ],
+  "magia": "El bol se llena de verde con una montaña de perejil y el chorro de limón lo hace brillar",
+  "nota": "El bulgur es trigo y lleva gluten; para comerlo sin gluten se puede cambiar por quinoa cocida."
+ },
+ "textoFijo": null,
+ "redes": {
+  "titulo": "La ensalada libanesa donde el perejil es el protagonista",
+  "descripcion": "El tabulé no lleva lechuga y casi nada de bulgur: lo que manda es un manojo entero de perejil. Fresco, con limón y listo en minutos. Si lo quieres sin gluten, cambia el bulgur por quinoa cocida.",
+  "hashtags": "#tabule #recetasaludable #ensaladafresca #perejil #comidalibanesa #recetasfaciles #comidanatural #almuerzosano #vitaminac #cocinacasera"
+ },
+ "creadoGuion": "2026-12-26T21:16:54.396Z",
+ "voz": "kokoro",
+ "duracionReal": 43.2,
+ "video": "video.mp4",
+ "creado": "2026-12-26T21:58:01.733Z"
+}

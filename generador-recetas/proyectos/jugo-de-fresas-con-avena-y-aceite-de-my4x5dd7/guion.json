@@ -1,0 +1,238 @@
+{
+ "titulo": "Jugo de fresas con avena y aceite de oliva",
+ "origen": "Receta casera popular",
+ "plato": "bebida",
+ "colorPlato": "#E8607A",
+ "caliente": false,
+ "dato": "Las fresas aportan vitamina C y la avena aporta fibra.",
+ "ingredientes": [
+  {
+   "nombre": "Fresas",
+   "tipo": "fresa"
+  },
+  {
+   "nombre": "Aceite de oliva",
+   "tipo": "aceite"
+  },
+  {
+   "nombre": "Avena",
+   "tipo": "bol",
+   "color": "#D9C49A"
+  },
+  {
+   "nombre": "Miel (opcional)",
+   "tipo": "miel"
+  },
+  {
+   "nombre": "Agua",
+   "tipo": "bol",
+   "color": "#CFE8F5"
+  }
+ ],
+ "redes": {
+  "titulo": "¿Aceite de oliva en las fresas? Este jugo te va a sorprender",
+  "descripcion": "Un jugo casero de fresas, avena y una cucharada de aceite de oliva, listo en un minuto en la licuadora. La miel es opcional. ¿Lo tomarías en el desayuno?",
+  "hashtags": "#recetasnaturales #jugonatural #fresas #avena #aceitedeoliva #remedioscaseros #desayunosaludable #licuados #recetasfaciles #comidasana"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "accion": "DR. Salud a cámara en su cocina con un vaso alto de jugo rosa de fresas en la encimera; al final la cámara entra al vaso.",
+   "lineas": [
+    {
+     "id": "s01a",
+     "tipo": "gancho",
+     "txt": "Pon aceite de oliva en las *fresas*."
+    },
+    {
+     "id": "s01b",
+     "tipo": "dato",
+     "txt": "Las farmacias no quieren que sepas *esto*."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "INGREDIENTES",
+   "accion": "De pie en la encimera entran con pop las fresas, la botella de aceite de oliva y el bol de avena; luego salen hacia un lado y entran la miel y el bol de agua. Al final aparece la licuadora y caen dentro las fresas. Chip «1 TAZA DE FRESAS».",
+   "lineas": [
+    {
+     "id": "s02a",
+     "tipo": "ingredientes",
+     "txt": "En la licuadora coloca una taza de *fresas* bien lavadas,"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "PASO 1",
+   "accion": "Plano de la licuadora con las fresas dentro; una Cucharita entra desde arriba y vierte el aceite de oliva dorado, que se queda sobre las fresas. Chip «1 CDA DE ACEITE».",
+   "lineas": [
+    {
+     "id": "s03a",
+     "tipo": "paso",
+     "txt": "una cucharada de *aceite de oliva*,"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "PASO 2",
+   "accion": "Otro encuadre de la licuadora; desde fuera de la pantalla caen granos de avena (CaeF forma grano) en dos tandas y se quedan encima de las fresas. Chip «2 CDAS DE AVENA».",
+   "lineas": [
+    {
+     "id": "s04a",
+     "tipo": "paso",
+     "txt": "dos cucharadas de *avena*,"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "PASO 3",
+   "accion": "Un frasco de miel se inclina y deja caer un hilo dorado en la licuadora; después una Jarra con agua vierte un ChorroF y el nivel sube. Chip «1 VASO DE AGUA».",
+   "lineas": [
+    {
+     "id": "s05a",
+     "tipo": "paso",
+     "txt": "opcionalmente *miel* y un vaso de *agua*."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "PASO 4",
+   "accion": "La licuadora se tapa y licúa (licua sacude); el contenido pasa con mezcla de trozos rojos a un jugo rosa cremoso. Luego se sirve en un VasoAlto con pajita y sale Listo con ding. Chip «LICÚA 1 MIN».",
+   "lineas": [
+    {
+     "id": "s06a",
+     "tipo": "paso",
+     "txt": "*Licúa* bien."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "BENEFICIO",
+   "organo": "intestino",
+   "nutriente": "fibra",
+   "efecto": "ayuda al tránsito intestinal",
+   "alimento": "bol",
+   "accion": "Cuerpo en rayos X, se enciende el intestino; la fibra viaja desde la avena hasta el intestino, que pasa de preocupado a feliz.",
+   "lineas": [
+    {
+     "id": "s07a",
+     "txt": "Este jugo trata el *estreñimiento*."
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "titulo": "BENEFICIO",
+   "organo": "piel",
+   "nutriente": "vitamina C",
+   "efecto": "ayuda a formar colágeno",
+   "alimento": "fresa",
+   "accion": "Se enciende la piel; la vitamina C viaja desde la fresa hasta la piel, que pasa de preocupada a feliz.",
+   "lineas": [
+    {
+     "id": "s08a",
+     "txt": "Mejora el tono de la *piel*,"
+    },
+    {
+     "id": "s08b",
+     "txt": "mejora la *digestión*."
+    },
+    {
+     "id": "s08c",
+     "txt": "*Fortalece* el cabello"
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "titulo": "BENEFICIO",
+   "organo": "corazon",
+   "nutriente": "polifenoles",
+   "efecto": "protegen los lípidos de la sangre",
+   "alimento": "aceite",
+   "accion": "Se enciende el corazón; los polifenoles viajan desde el aceite de oliva hasta el corazón, que pasa de preocupado a feliz.",
+   "lineas": [
+    {
+     "id": "s09a",
+     "txt": "y además mejora la salud *cardiovascular*."
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "titulo": "BENEFICIO",
+   "organo": "defensas",
+   "nutriente": "vitamina C",
+   "efecto": "ayuda al sistema inmunitario",
+   "alimento": "fresa",
+   "accion": "Se encienden las defensas; la vitamina C viaja desde la taza de fresas hasta las defensas, que pasan de preocupadas a felices.",
+   "lineas": [
+    {
+     "id": "s10a",
+     "añadida": true,
+     "txt": "Una taza de *fresas* trae vitamina C,"
+    },
+    {
+     "id": "s10b",
+     "añadida": true,
+     "txt": "que ayuda a tus *defensas* a funcionar normal."
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "titulo": "BENEFICIO",
+   "organo": "energia",
+   "nutriente": "carbohidratos",
+   "efecto": "dan energía con fibra",
+   "alimento": "bol",
+   "accion": "Se enciende la energía; los carbohidratos viajan desde las dos cucharadas de avena, y el indicador de energía pasa de cansado a feliz.",
+   "lineas": [
+    {
+     "id": "s11a",
+     "añadida": true,
+     "txt": "Dos cucharadas de *avena* te dan *energía*,"
+    },
+    {
+     "id": "s11b",
+     "añadida": true,
+     "txt": "y esa energía viene con su *fibra*."
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "titulo": "CIERRE",
+   "accion": "DR. Salud a cámara con el vaso alto de jugo rosa de fresas terminado; salen los iconos de guardar y compartir y dos botones con las opciones.",
+   "lineas": [
+    {
+     "id": "s12a",
+     "añadida": true,
+     "tipo": "cierre",
+     "txt": "Fresas, avena y aceite de oliva en un solo *vaso*."
+    },
+    {
+     "id": "s12b",
+     "añadida": true,
+     "tipo": "cta",
+     "txt": "*Guárdalo* para tu próximo desayuno con fresas."
+    },
+    {
+     "id": "s12c",
+     "añadida": true,
+     "tipo": "pregunta",
+     "txt": "¿Con miel o sin *miel*? Te leo."
+    }
+   ]
+  }
+ ],
+ "cocina": "",
+ "variante": ""
+}

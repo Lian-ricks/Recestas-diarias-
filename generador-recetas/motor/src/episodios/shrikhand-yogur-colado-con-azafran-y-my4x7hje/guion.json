@@ -1,0 +1,201 @@
+{
+ "titulo": "Shrikhand: yogur colado con azafrán y cardamomo",
+ "remate": "El trapo solo le quita agua al yogur: cada cucharada lleva casi el doble de yogur, y el dorado lo pone el azafrán.",
+ "redes": {
+  "titulo": "Colgó yogur en un trapo toda la noche y amaneció dorado",
+  "descripcion": "Es el shrikhand, un postre de la India que se hace colando yogur toda la noche. Se mezcla con azafrán, miel y cardamomo y queda una crema dorada y espesa. No le des miel a menores de 1 año, y si hay alergia a frutos secos, sírvelo sin pistachos.",
+  "hashtags": "#recetasnaturales #postresano #yogur #azafran #cardamomo #recetadelaindia #postresinhorno #comidasana #recetasfaciles #shrikhand"
+ },
+ "origen": "India",
+ "caliente": false,
+ "plato": "bowl",
+ "colorPlato": "#F2C14E",
+ "dato": "El yogur aporta calcio para los huesos y proteína para los músculos.",
+ "ingredientes": [
+  {
+   "nombre": "yogur natural",
+   "tipo": "yogur"
+  },
+  {
+   "nombre": "azafrán",
+   "tipo": "frasco"
+  },
+  {
+   "nombre": "cardamomo",
+   "tipo": "bol"
+  },
+  {
+   "nombre": "miel",
+   "tipo": "miel"
+  },
+  {
+   "nombre": "pistachos",
+   "tipo": "bol"
+  }
+ ],
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "accion": "DR. Salud a cámara con el cuenco de crema dorada en la encimera.",
+   "lineas": [
+    {
+     "id": "s01a",
+     "tipo": "gancho",
+     "txt": "Este *yogur* pasó la noche colgado en un trapo… y amaneció *dorado*."
+    },
+    {
+     "id": "s01b",
+     "tipo": "dato",
+     "txt": "Tus *huesos* y *músculos* ganan con esto."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "INGREDIENTES",
+   "accion": "Yogur, frasco de azafrán, bol de cardamomo, miel y bol de pistachos salen de pie en la encimera en dos tandas.",
+   "lineas": [
+    {
+     "id": "s02a",
+     "tipo": "ingredientes",
+     "txt": "Cinco cosas… pero el *truco* no es ninguna."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "PASO 1",
+   "accion": "Un colador con trapo sobre el bol de vidrio: el yogur cae dentro y gotea suero al fondo; sale el chip «TODA LA NOCHE» con barra.",
+   "lineas": [
+    {
+     "id": "s03a",
+     "tipo": "paso",
+     "txt": "Cuela el *yogur* en un trapo toda la noche."
+    },
+    {
+     "id": "s03b",
+     "tipo": "paso",
+     "txt": "Gotea solo… y al amanecer ya no parece *yogur*."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "PASO 2",
+   "accion": "Una taza pequeña con leche tibia: caen las hebras rojas de azafrán y la leche se tiñe de naranja; chip «1 CUCHARADA DE LECHE».",
+   "lineas": [
+    {
+     "id": "s04a",
+     "tipo": "paso",
+     "txt": "Remoja el *azafrán* en una cucharada de leche tibia."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "PASO 3",
+   "accion": "En el cuenco el yogur espeso y blanco: se vierte la leche de azafrán y un chorrito de miel, y al mezclar pasa de blanco a dorado; chip «1 CHORRITO DE MIEL».",
+   "lineas": [
+    {
+     "id": "s05a",
+     "tipo": "paso",
+     "txt": "Mezcla el yogur espeso con el azafrán y la *miel*."
+    },
+    {
+     "id": "s05b",
+     "tipo": "paso",
+     "txt": "Mira: el blanco se vuelve *oro*."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "PASO 4",
+   "accion": "Una cucharita entra y vacía cardamomo molido verde sobre la crema dorada del cuenco; chip «½ CDTA DE CARDAMOMO».",
+   "lineas": [
+    {
+     "id": "s06a",
+     "tipo": "paso",
+     "txt": "Añade el *cardamomo* molido."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "PASO 5",
+   "accion": "Caen pistachos picados verdes sobre el cuenco dorado y frío; anillo de «listo» con brillo; chip «PISTACHOS PICADOS».",
+   "lineas": [
+    {
+     "id": "s07a",
+     "tipo": "paso",
+     "txt": "Sirve frío con *pistachos* picados… y *listo*."
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "titulo": "BENEFICIO",
+   "organo": "huesos",
+   "nutriente": "calcio",
+   "efecto": "ayuda a mantener los huesos",
+   "alimento": "yogur",
+   "lineas": [
+    {
+     "id": "s08a",
+     "tipo": "beneficio",
+     "txt": "Tus *huesos* necesitan calcio todos los días."
+    },
+    {
+     "id": "s08b",
+     "tipo": "beneficio",
+     "txt": "Y el *calcio* del yogur es necesario para mantenerlos."
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "titulo": "BENEFICIO",
+   "organo": "musculo",
+   "nutriente": "proteína",
+   "efecto": "ayuda a mantener la masa muscular",
+   "alimento": "yogur",
+   "lineas": [
+    {
+     "id": "s09a",
+     "tipo": "beneficio",
+     "txt": "Pero tus *músculos* también piden su parte."
+    },
+    {
+     "id": "s09b",
+     "tipo": "beneficio",
+     "txt": "La *proteína* del yogur ayuda a mantener tu masa muscular."
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "titulo": "CIERRE",
+   "accion": "DR. Salud a cámara con el cuenco de shrikhand dorado y pistachos.",
+   "lineas": [
+    {
+     "id": "s10a",
+     "tipo": "cierre",
+     "txt": "El trapo solo le roba *agua*: cada cucharada es casi doble yogur."
+    },
+    {
+     "id": "s10b",
+     "tipo": "cta",
+     "txt": "*Guárdalo* para tu próximo postre sin horno."
+    },
+    {
+     "id": "s10c",
+     "tipo": "pregunta",
+     "txt": "¿Con pistachos o *sin*? Te leo."
+    }
+   ]
+  }
+ ],
+ "cocina": "Postres naturales",
+ "variante": "Sin horno"
+}

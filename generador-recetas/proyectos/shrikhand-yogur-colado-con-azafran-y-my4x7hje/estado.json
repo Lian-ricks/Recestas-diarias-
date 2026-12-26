@@ -1,0 +1,66 @@
+{
+ "titulo": "Shrikhand: yogur colado con azafrán y cardamomo",
+ "plato": "bowl",
+ "cocina": "Postres naturales",
+ "duracion": 50,
+ "idea": {
+  "titulo": "Shrikhand: yogur colado con azafrán y cardamomo",
+  "origen": "India (Gujarat y Maharashtra)",
+  "cocina": "Huesos e intestino",
+  "rareza": 4,
+  "gancho": "Un yogur que se cuelga toda la noche en un trapo y amanece convertido en crema dorada",
+  "dato": "El yogur aporta calcio para los huesos y proteína para los músculos.",
+  "plato": "bowl",
+  "color": "#F2C14E",
+  "utensilios": [
+   "colador",
+   "bol",
+   "cuenco"
+  ],
+  "ingredientes": [
+   {
+    "nombre": "yogur natural",
+    "tipo": "yogur"
+   },
+   {
+    "nombre": "azafrán",
+    "tipo": "frasco",
+    "color": "#D9480F"
+   },
+   {
+    "nombre": "cardamomo",
+    "tipo": "bol",
+    "color": "#8DA05A"
+   },
+   {
+    "nombre": "miel",
+    "tipo": "miel"
+   },
+   {
+    "nombre": "pistachos",
+    "tipo": "bol",
+    "color": "#93B85A"
+   }
+  ],
+  "pasos": [
+   "Cuela el yogur en un trapo toda la noche.",
+   "Remoja el azafrán en una cucharada de leche tibia.",
+   "Mezcla el yogur espeso con el azafrán y la miel.",
+   "Añade el cardamomo molido.",
+   "Sirve frío con pistachos picados."
+  ],
+  "magia": "El yogur blanco se vuelve dorado al caer el azafrán",
+  "nota": "No dar miel a menores de 1 año. Sin pistachos si hay alergia a frutos secos."
+ },
+ "textoFijo": null,
+ "redes": {
+  "titulo": "Colgó yogur en un trapo toda la noche y amaneció dorado",
+  "descripcion": "Es el shrikhand, un postre de la India que se hace colando yogur toda la noche. Se mezcla con azafrán, miel y cardamomo y queda una crema dorada y espesa. No le des miel a menores de 1 año, y si hay alergia a frutos secos, sírvelo sin pistachos.",
+  "hashtags": "#recetasnaturales #postresano #yogur #azafran #cardamomo #recetadelaindia #postresinhorno #comidasana #recetasfaciles #shrikhand"
+ },
+ "creadoGuion": "2026-12-26T21:17:30.891Z",
+ "voz": "kokoro",
+ "duracionReal": 45.9,
+ "video": "video.mp4",
+ "creado": "2026-12-26T22:08:38.477Z"
+}

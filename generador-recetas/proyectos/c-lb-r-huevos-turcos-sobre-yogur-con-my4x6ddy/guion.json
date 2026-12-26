@@ -1,0 +1,210 @@
+{
+ "titulo": "Çılbır: huevos turcos sobre yogur con ajo",
+ "remate": "El secreto no es el huevo: es el choque de frío y caliente, unido por el aceite rojo.",
+ "redes": {
+  "titulo": "¿Huevos calientes sobre yogur frío con ajo? En Turquía es desayuno",
+  "descripcion": "El çılbır es un desayuno turco de toda la vida: yogur frío con ajo, huevos escalfados y aceite rojo de pimentón por encima. Tiene proteína y calcio y se hace en diez minutos.",
+  "hashtags": "#recetasnaturales #desayunosaludable #huevos #yogur #cocinaturca #recetasfaciles #comidasana #desayuno #recetascaseras #proteina"
+ },
+ "origen": "Turquía",
+ "caliente": true,
+ "plato": "huevos",
+ "colorPlato": "#F2E6CF",
+ "dato": "El huevo y el yogur aportan proteína para los músculos, y el yogur tiene calcio para los huesos.",
+ "ingredientes": [
+  {
+   "nombre": "huevos",
+   "tipo": "bol"
+  },
+  {
+   "nombre": "yogur natural",
+   "tipo": "yogur"
+  },
+  {
+   "nombre": "ajo",
+   "tipo": "ajo"
+  },
+  {
+   "nombre": "pimentón",
+   "tipo": "frasco"
+  },
+  {
+   "nombre": "aceite de oliva",
+   "tipo": "frasco"
+  },
+  {
+   "nombre": "sal",
+   "tipo": "sal"
+  }
+ ],
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "accion": "DR. Salud a cámara junto al plato de çılbır en la encimera: yogur blanco, dos huevos y aceite rojo.",
+   "lineas": [
+    {
+     "id": "s01a",
+     "tipo": "gancho",
+     "txt": "Huevos *calientes* sobre yogur *frío* con ajo… en Turquía, de desayuno."
+    },
+    {
+     "id": "s01b",
+     "tipo": "dato",
+     "txt": "Tus *músculos* y tus huesos ganan con este plato."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "INGREDIENTES",
+   "accion": "Salen de pie sobre la encimera los huevos, el yogur, el ajo, el pimentón, el aceite y la sal, en dos tandas.",
+   "lineas": [
+    {
+     "id": "s02a",
+     "tipo": "ingredientes",
+     "txt": "Seis cosas, y una lo pinta todo de *rojo*."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "PASO 1",
+   "accion": "Bol de vidrio: cae el yogur, luego el ajo rallado y una pizca de sal; una cuchara remueve. Chip «1 DIENTE DE AJO».",
+   "lineas": [
+    {
+     "id": "s03a",
+     "tipo": "paso",
+     "txt": "Mezcla el *yogur* con ajo rallado y sal."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "PASO 2",
+   "accion": "Plato de pie en la encimera: el yogur blanco se extiende formando una capa. Chip «YOGUR FRÍO».",
+   "lineas": [
+    {
+     "id": "s04a",
+     "tipo": "paso",
+     "txt": "Extiéndelo en el *plato*, bien frío."
+    },
+    {
+     "id": "s04b",
+     "tipo": "paso",
+     "txt": "Ahora viene lo que parece un *error*."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "PASO 3",
+   "accion": "Olla sobre la hornilla con agua que hierve; caen dos huevos y se ven por la ventana. Chip «3 MIN» con barra.",
+   "lineas": [
+    {
+     "id": "s05a",
+     "tipo": "paso",
+     "txt": "Escalfa dos *huevos* en agua hirviendo."
+    },
+    {
+     "id": "s05b",
+     "tipo": "paso",
+     "txt": "Solo *tres minutos*: la yema queda blanda."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "PASO 4",
+   "accion": "Plato con el yogur: bajan los dos huevos escalfados y se quedan encima. Chip «2 HUEVOS».",
+   "lineas": [
+    {
+     "id": "s06a",
+     "tipo": "paso",
+     "txt": "Ponlos encima del *yogur* frío."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "PASO 5",
+   "accion": "Sartén en la hornilla: el aceite se tiñe de rojo con el pimentón; luego se vierte sobre los huevos y el yogur del plato. Chip «1 CDTA DE PIMENTÓN».",
+   "lineas": [
+    {
+     "id": "s07a",
+     "tipo": "paso",
+     "txt": "Calienta aceite con *pimentón*."
+    },
+    {
+     "id": "s07b",
+     "tipo": "paso",
+     "txt": "Riégalo por encima… y *listo*."
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "titulo": "BENEFICIO",
+   "organo": "musculo",
+   "nutriente": "proteína",
+   "efecto": "ayuda a mantener la masa muscular",
+   "alimento": "bol",
+   "lineas": [
+    {
+     "id": "s08a",
+     "tipo": "beneficio",
+     "txt": "Tus *músculos* se gastan un poco cada día."
+    },
+    {
+     "id": "s08b",
+     "tipo": "beneficio",
+     "txt": "Pero cada *huevo* les lleva unos seis gramos de proteína."
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "titulo": "BENEFICIO",
+   "organo": "huesos",
+   "nutriente": "calcio",
+   "efecto": "necesario para huesos normales",
+   "alimento": "yogur",
+   "lineas": [
+    {
+     "id": "s09a",
+     "tipo": "beneficio",
+     "txt": "Y tus *huesos* necesitan calcio para mantenerse."
+    },
+    {
+     "id": "s09b",
+     "tipo": "beneficio",
+     "txt": "El *yogur* de abajo se lo da en cada cucharada."
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "titulo": "CIERRE",
+   "accion": "DR. Salud a cámara con el plato terminado; sale el vapor de los huevos sobre el yogur.",
+   "lineas": [
+    {
+     "id": "s10a",
+     "tipo": "cierre",
+     "txt": "El truco no es el huevo: es el *choque* de frío y caliente."
+    },
+    {
+     "id": "s10b",
+     "tipo": "cta",
+     "txt": "*Guárdalo* para tu próximo desayuno de domingo."
+    },
+    {
+     "id": "s10c",
+     "tipo": "pregunta",
+     "txt": "¿Con pan o *sin pan*? Te leo."
+    }
+   ]
+  }
+ ],
+ "cocina": "Comidas naturales",
+ "variante": "Desayunos"
+}

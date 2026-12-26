@@ -1,0 +1,71 @@
+{
+ "titulo": "Çılbır: huevos turcos sobre yogur con ajo",
+ "plato": "huevos",
+ "cocina": "Comidas naturales",
+ "duracion": 50,
+ "idea": {
+  "titulo": "Çılbır: huevos turcos sobre yogur con ajo",
+  "origen": "Turquía (desayuno tradicional otomano)",
+  "cocina": "Músculos y huesos",
+  "rareza": 4,
+  "gancho": "¿Huevos escalfados encima de yogur frío con ajo? En Turquía es un clásico de desayuno",
+  "dato": "El huevo y el yogur aportan proteína para los músculos y el yogur tiene calcio para los huesos.",
+  "plato": "huevos",
+  "color": "#F2E6CF",
+  "utensilios": [
+   "olla",
+   "bol",
+   "sarten",
+   "plato"
+  ],
+  "ingredientes": [
+   {
+    "nombre": "huevos",
+    "tipo": "bol",
+    "color": "#F5E3B8"
+   },
+   {
+    "nombre": "yogur natural",
+    "tipo": "yogur"
+   },
+   {
+    "nombre": "ajo",
+    "tipo": "ajo"
+   },
+   {
+    "nombre": "pimentón",
+    "tipo": "frasco",
+    "color": "#C8381E"
+   },
+   {
+    "nombre": "aceite de oliva",
+    "tipo": "frasco",
+    "color": "#B8A23A"
+   },
+   {
+    "nombre": "sal",
+    "tipo": "sal"
+   }
+  ],
+  "pasos": [
+   "Mezcla el yogur con ajo rallado y sal.",
+   "Extiéndelo en el plato.",
+   "Escalfa dos huevos en agua hirviendo, 3 minutos.",
+   "Ponlos sobre el yogur.",
+   "Calienta aceite con pimentón y riégalo por encima, y listo."
+  ],
+  "magia": "el aceite rojo de pimentón cae sobre el yogur blanco y el huevo",
+  "nota": "Usa huevos bien escalfados si das de comer a embarazadas o niños pequeños; el ajo crudo puede molestar a estómagos sensibles."
+ },
+ "textoFijo": null,
+ "redes": {
+  "titulo": "¿Huevos calientes sobre yogur frío con ajo? En Turquía es desayuno",
+  "descripcion": "El çılbır es un desayuno turco de toda la vida: yogur frío con ajo, huevos escalfados y aceite rojo de pimentón por encima. Tiene proteína y calcio y se hace en diez minutos.",
+  "hashtags": "#recetasnaturales #desayunosaludable #huevos #yogur #cocinaturca #recetasfaciles #comidasana #desayuno #recetascaseras #proteina"
+ },
+ "creadoGuion": "2026-12-26T21:16:38.854Z",
+ "voz": "kokoro",
+ "duracionReal": 44.9,
+ "video": "video.mp4",
+ "creado": "2026-12-26T21:46:42.255Z"
+}

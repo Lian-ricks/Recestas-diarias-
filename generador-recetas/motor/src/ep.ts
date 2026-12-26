@@ -1,5 +1,5 @@
 // LO ESCRIBE EL SERVIDOR: datos del episodio que se está renderizando.
-import T from "./episodios/ajoblanco-sopa-fria-de-almendra-y-aj-my4hrmer/tiempos.json";
-import G from "./episodios/ajoblanco-sopa-fria-de-almendra-y-aj-my4hrmer/guion.json";
+import T from "./episodios/shrikhand-yogur-colado-con-azafran-y-my4x7hje/tiempos.json";
+import G from "./episodios/shrikhand-yogur-colado-con-azafran-y-my4x7hje/guion.json";
 
 export { G, T };

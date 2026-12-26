@@ -4,7 +4,9 @@
     "17LJa8WO1Bm8faXEhrcepLhRf6PSkJQsW",
     "15uGxe-Bu-xPSRsUUR0TFK0iPdm-0DCSF",
     "12gYEPYsvir8-noU9mpPOMy_2dsX0QZbF",
-    "1bKAaMCmzqyCpyeGbD8I4XODoT_E_KfPy"
+    "1bKAaMCmzqyCpyeGbD8I4XODoT_E_KfPy",
+    "1fpubWFFnMkUV-UWysSBNr3iCsGROAwm1",
+    "1YBT9l3HlhuFW5fWD62qY871E_fJYs3Rq"
   ],
   "titulos": [
     "Agua de limón, ajo y canela",
@@ -20,7 +22,12 @@
     "Agua de flor de jamaica con limón y canela",
     "Mercimek çorbası: crema turca de lentejas rojas con limón",
     "Caldo de miso con tofu y cebolleta",
-    "Fresas con vinagre balsámico y pimienta negra"
+    "Fresas con vinagre balsámico y pimienta negra",
+    "Infusión de cáscara de plátano con clavo y canela",
+    "Jugo de fresas con avena y aceite de oliva",
+    "Çılbır: huevos turcos sobre yogur con ajo",
+    "Tabulé libanés: ensalada de perejil con bulgur y limón",
+    "Shrikhand: yogur colado con azafrán y cardamomo"
   ],
   "lotes": [
     {
@@ -34,6 +41,10 @@
     {
       "fecha": "2026-12-25",
       "carpeta": "19tYvK38RC0lEhikJ6LxZAbVOoBoViNLp"
+    },
+    {
+      "fecha": "2026-12-26",
+      "carpeta": "160wvEehJyjkf4xR8PK8OA4CU-Kvz3iqn"
     }
   ]
 }

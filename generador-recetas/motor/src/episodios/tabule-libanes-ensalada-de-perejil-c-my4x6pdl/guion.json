@@ -1,0 +1,205 @@
+{
+ "titulo": "Tabulé libanés: ensalada de perejil con bulgur y limón",
+ "remate": "En el tabulé de verdad el bulgur es solo un adorno: lo que manda es un manojo entero de perejil, y el limón le pone la vitamina C.",
+ "redes": {
+  "titulo": "La ensalada libanesa donde el perejil es el protagonista",
+  "descripcion": "El tabulé no lleva lechuga y casi nada de bulgur: lo que manda es un manojo entero de perejil. Fresco, con limón y listo en minutos. Si lo quieres sin gluten, cambia el bulgur por quinoa cocida.",
+  "hashtags": "#tabule #recetasaludable #ensaladafresca #perejil #comidalibanesa #recetasfaciles #comidanatural #almuerzosano #vitaminac #cocinacasera"
+ },
+ "origen": "Líbano y Siria",
+ "caliente": false,
+ "plato": "ensalada",
+ "colorPlato": "#5FA83A",
+ "dato": "El perejil y el limón aportan vitamina C, que ayuda a tus defensas y a tu piel.",
+ "ingredientes": [
+  {
+   "nombre": "perejil",
+   "tipo": "bol"
+  },
+  {
+   "nombre": "bulgur",
+   "tipo": "bol"
+  },
+  {
+   "nombre": "tomate",
+   "tipo": "tomate"
+  },
+  {
+   "nombre": "cebolla",
+   "tipo": "cebolla"
+  },
+  {
+   "nombre": "limón",
+   "tipo": "limon"
+  },
+  {
+   "nombre": "aceite de oliva",
+   "tipo": "frasco"
+  }
+ ],
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "accion": "DR. Salud a cámara junto a un bol de tabulé muy verde sobre la encimera.",
+   "lineas": [
+    {
+     "id": "s01a",
+     "tipo": "gancho",
+     "txt": "Esta ensalada no lleva *lechuga*… y aun así es verde de punta a punta."
+    },
+    {
+     "id": "s01b",
+     "tipo": "dato",
+     "txt": "Y tus *defensas* y tu *piel* sacan algo de ella."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "INGREDIENTES",
+   "accion": "Salen de pie en la encimera el bol de perejil, el bol de bulgur, el tomate, la cebolla, el limón y el frasco de aceite, en dos tandas.",
+   "lineas": [
+    {
+     "id": "s02a",
+     "tipo": "ingredientes",
+     "txt": "Fíjate: aquí el *bulgur* es casi un adorno."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "PASO 1",
+   "accion": "Bol de vidrio con el bulgur; una jarra vierte agua dentro y sale el chip «10 MIN» con barra.",
+   "lineas": [
+    {
+     "id": "s03a",
+     "tipo": "paso",
+     "txt": "Remoja el *bulgur* en agua diez minutos."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "PASO 2",
+   "accion": "Tabla con un manojo enorme de perejil; el cuchillo pica y queda una montaña verde, con el chip «1 MANOJO GRANDE».",
+   "lineas": [
+    {
+     "id": "s04a",
+     "tipo": "paso",
+     "txt": "Pica muy fino un manojo *grande* de perejil."
+    },
+    {
+     "id": "s04b",
+     "tipo": "paso",
+     "txt": "Sí, el manojo *entero*."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "PASO 3",
+   "accion": "Tabla con tomate y cebolla; el cuchillo los corta y quedan cubitos rojos y blancos, con el chip «EN CUBITOS».",
+   "lineas": [
+    {
+     "id": "s05a",
+     "tipo": "paso",
+     "txt": "Corta el *tomate* y la cebolla en cubitos."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "PASO 4",
+   "accion": "Bol de vidrio grande: cae la montaña de perejil, luego el bulgur y los cubitos; casi todo se ve verde.",
+   "lineas": [
+    {
+     "id": "s06a",
+     "tipo": "paso",
+     "txt": "Mézclalo todo en el *bol*."
+    },
+    {
+     "id": "s06b",
+     "tipo": "paso",
+     "txt": "Mira cuánto *verde* hay."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "PASO 5",
+   "accion": "El mismo bol: cae un chorro de limón y otro de aceite, una pizca de sal, la ensalada brilla y sale el anillo de «listo».",
+   "lineas": [
+    {
+     "id": "s07a",
+     "tipo": "paso",
+     "txt": "Riega con *limón*, aceite y sal, y *listo*."
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "titulo": "BENEFICIO",
+   "organo": "defensas",
+   "nutriente": "vitamina C",
+   "efecto": "ayuda a tus defensas",
+   "alimento": "limon",
+   "lineas": [
+    {
+     "id": "s08a",
+     "tipo": "beneficio",
+     "txt": "Tus *defensas* trabajan todo el día sin que lo notes."
+    },
+    {
+     "id": "s08b",
+     "tipo": "beneficio",
+     "txt": "Y la *vitamina C* del limón contribuye a que funcionen normal."
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "titulo": "BENEFICIO",
+   "organo": "piel",
+   "nutriente": "vitamina C",
+   "efecto": "ayuda a formar colágeno",
+   "alimento": "limon",
+   "lineas": [
+    {
+     "id": "s09a",
+     "tipo": "beneficio",
+     "txt": "Mientras, tu *piel* se sostiene con colágeno."
+    },
+    {
+     "id": "s09b",
+     "tipo": "beneficio",
+     "txt": "Por eso la *vitamina C* del limón ayuda a formarlo."
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "titulo": "CIERRE",
+   "accion": "DR. Salud a cámara con el bol de tabulé terminado y brillante.",
+   "lineas": [
+    {
+     "id": "s10a",
+     "tipo": "cierre",
+     "txt": "En el Líbano lo saben: el bulgur adorna, el *perejil* manda."
+    },
+    {
+     "id": "s10b",
+     "tipo": "cta",
+     "txt": "*Guárdalo* para tu próximo almuerzo fresco."
+    },
+    {
+     "id": "s10c",
+     "tipo": "pregunta",
+     "txt": "¿Con bulgur o con *quinoa*? Te leo."
+    }
+   ]
+  }
+ ],
+ "cocina": "Comidas naturales",
+ "variante": "Bowls y ensaladas"
+}
