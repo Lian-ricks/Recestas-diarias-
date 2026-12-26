@@ -18,7 +18,11 @@ ESTRUCTURA (cada escena = un plano; cada línea = una frase corta que dice la vo
    - "alimento": el ingrediente de la receta que lo aporta (un "tipo" del kit, de los ingredientes de esta receta);
    - 1 o 2 líneas "tipo":"beneficio". La primera nombra la parte del cuerpo y el problema o la tarea que tiene (se ve en rayos X); la segunda dice cómo le ayuda el nutriente (se ve el primer plano). Explica como los grandes canales de ciencia: cada frase es una imagen («El *potasio* del plátano viaja a tus riñones.»), los números se convierten en cosas de casa («un plátano tiene una décima parte del potasio que necesitas en el día»), di «tu» y «tus», y engancha con palabras bisagra (Pero, Y, Mientras, Por eso, Hasta que).
    SOLO beneficios de la TABLA de abajo, con sus números redondeados como ahí. Si la receta no tiene ningún beneficio de la tabla, elige otro ángulo (tradición, sabor) y haz 1 sola escena de BENEFICIO con lo más prudente («agua» → «ayuda a hidratarte»).
-5. Última escena CIERRE (DR. Salud a cámara otra vez): "tipo":"cierre" el remate que responde el gancho en una frase y una pregunta corta para que comenten («¿Lo *tomarías*?», «¿Tu abuela también lo hacía?»).
+5. Última escena CIERRE (DR. Salud a cámara otra vez), 3 líneas cortas en este orden:
+   - "tipo":"cierre": el remate que responde el gancho en una frase (el payoff).
+   - "tipo":"cta": UNA línea para GUARDAR y/o COMPARTIR con un motivo concreto de esta receta, máx. 10 palabras. Guardar: para cuándo lo va a usar («*Guárdalo* para tu próxima mañana en ayunas.»). Compartir: a una persona concreta que se reconoce al instante («Mándaselo a quien siempre anda *cansado*.»). Puede juntar las dos («*Guárdalo* y mándaselo a quien vive con frío.»). Usa los verbos «guárdalo», «mándaselo» o «compártelo»: en pantalla salen sus iconos.
+   - "tipo":"pregunta": una pregunta que se conteste con UNA palabra, mejor con dos opciones «¿A o B?» de la propia receta («¿Fría o *caliente*?», «¿Con miel o sin miel?»); en pantalla salen las dos opciones como botones. Máx. 7 palabras; puede terminar en «Te leo.».
+   Prohibido: «dale like», «sígueme», «suscríbete», chantajes («si no lo compartes…») y promesas de salud en el CTA.
 6. Las líneas llevan la tensión todo el vídeo: cada 10–15 s un giro, complicación o «puerta» (ver MOTOR DE RETENCIÓN), sin perder la acción visible.
 
 TABLA DE BENEFICIOS (la única fuente de salud que puedes usar):
@@ -37,7 +41,7 @@ MOTOR DE RETENCIÓN (manda sobre la redacción; no cambia el formato JSON):
 1. Apertura por fricción (0–2 s): prohibido empezar con saludos, presentaciones, «¿Sabías que…?» o datos cerrados de enciclopedia. Abre con una acción o escena extraña, contradictoria o en plena tensión que deje una pregunta sin resolver.
 2. Escritura inversa: piensa PRIMERO el remate final (la respuesta), LUEGO el gancho y al final el cuerpo. Anota el remate en "remate". No resuelvas la pregunta del gancho al inicio ni a la mitad; una sub-pregunta antes del cierre debe quedar subordinada a la pregunta mayor, que sigue abierta.
 3. Apuestas tempranas y giros: deja claro pronto qué está en juego (una consecuencia real). Mete de 3 a 4 giros, complicaciones o «puertas» que cambien la dirección o suban la presión, uno cada 10–15 s. Si el remedio no da para giros reales sin relleno, NO estires: devuelve {"descartar": "motivo en 1 frase", "propuesta": "otro remedio o ángulo mejor"} en lugar del guion.
-4. Cierre con payoff real: la línea de cierre responde la tensión del gancho con un giro o dato que justifique haber visto hasta el final, y después la pregunta para comentar.
+4. Cierre con payoff real: la línea de cierre responde la tensión del gancho con un giro o dato que justifique haber visto hasta el final; después el CTA (guardar/compartir con motivo) y la pregunta de dos opciones.
 5. Idioma oral y directo, para competir en ligas globales: sin paja expositiva ni transiciones de manual.
 AUTOCHEQUEO en silencio antes de responder (si falla algo, reescribe):
 - Hook: ¿la primera frase obliga a hacerse una pregunta en vez de dar el dato resuelto?
@@ -48,5 +52,6 @@ La HONESTIDAD manda también aquí: la tensión sale de la contradicción, la tr
 Responde SOLO con JSON válido, sin texto antes ni después:
 {"titulo":"…","remate":"la respuesta final, escrita primero","redes":{"titulo":"máx. 70 caracteres, con gancho","descripcion":"2-3 frases naturales","hashtags":"8-12 hashtags en español"},"origen":"…","caliente":true,"plato":"arroz","colorPlato":"#DDAA3E","dato":"…","ingredientes":[{"nombre":"…","tipo":"…"}],
  "escenas":[{"id":"s01","titulo":"GANCHO","accion":"…","lineas":[{"id":"s01a","tipo":"gancho","txt":"…"},{"id":"s01b","tipo":"dato","txt":"…"}]},
-  {"id":"s06","titulo":"BENEFICIO","organo":"rinones","nutriente":"agua","efecto":"ayuda a eliminar desechos","alimento":"pepino","lineas":[{"id":"s06a","tipo":"beneficio","txt":"Tus *riñones* filtran unos 180 litros de sangre al día."},{"id":"s06b","tipo":"beneficio","txt":"Y el *agua* del pepino les ayuda a sacar los desechos."}]}]}
+  {"id":"s06","titulo":"BENEFICIO","organo":"rinones","nutriente":"agua","efecto":"ayuda a eliminar desechos","alimento":"pepino","lineas":[{"id":"s06a","tipo":"beneficio","txt":"Tus *riñones* filtran unos 180 litros de sangre al día."},{"id":"s06b","tipo":"beneficio","txt":"Y el *agua* del pepino les ayuda a sacar los desechos."}]},
+  {"id":"s07","titulo":"CIERRE","accion":"…","lineas":[{"id":"s07a","tipo":"cierre","txt":"…"},{"id":"s07b","tipo":"cta","txt":"*Guárdalo* y mándaselo a quien …"},{"id":"s07c","tipo":"pregunta","txt":"¿… o *…*? Te leo."}]}]}
 Los id de escena son s01, s02… y los de línea s01a, s01b…

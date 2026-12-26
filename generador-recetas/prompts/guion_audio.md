@@ -13,7 +13,11 @@ REGLAS:
 - BENEFICIO: si el texto dice en qué ayuda al cuerpo, esas frases van en escenas "titulo":"BENEFICIO" (1 por parte del cuerpo) con "organo", "nutriente", "efecto" y "alimento" (ver abajo). Además AÑADE después del texto original 1 o 2 escenas de BENEFICIO nuevas, con líneas nuevas marcadas "añadida":true, que expliquen con la TABLA en qué ayuda la receta y cómo mejora esa parte del cuerpo (cada frase es una imagen, números como cosas de casa, «tu» y «tus»). Las palabras del texto original no se cambian; las añadidas solo dicen lo que permite la TABLA.
   - "organo": corazon, rinones, higado, estomago, intestino, pulmones, cerebro, huesos, piel, ojos, garganta, sangre, musculo, defensas o energia;
   - "nutriente": de la tabla, máx. 14 caracteres; "efecto": máx. 34 caracteres con el verbo prudente de la tabla (aunque el texto original diga otra cosa, en pantalla solo sale lo de la tabla); "alimento": un "tipo" del kit de los ingredientes.
-- Última escena CIERRE ("tipo":"cierre"): DR. Salud a cámara. Si las últimas frases del texto original ya se usaron, el cierre es una línea añadida ("añadida":true) con una pregunta corta para que comenten («¿Lo *tomarías*?»).
+- Última escena CIERRE: DR. Salud a cámara. Si el texto original termina con su propio remate o llamada («comparte este video…»), esas frases van aquí tal cual. Después AÑADE ("añadida":true) lo que falte de esto, en este orden:
+  - "tipo":"cierre": un remate de 1 frase con la receta («Pasas y ajonjolí en un solo *vaso*.»), si el texto no lo trae;
+  - "tipo":"cta": UNA línea para GUARDAR y/o COMPARTIR con un motivo concreto, máx. 10 palabras («*Guárdalo* y mándaselo a quien siempre anda cansado.»). Usa «guárdalo», «mándaselo» o «compártelo» (salen sus iconos). Si el texto original ya pide compartir, no añadas otra;
+  - "tipo":"pregunta": una pregunta de dos opciones de la receta, máx. 7 palabras («¿Con pasas o con *dátiles*? Te leo.»); salen como botones.
+  Prohibido añadir «dale like», «sígueme», chantajes o promesas de salud.
 
 TABLA DE BENEFICIOS (la única fuente para lo que se añade y lo que sale en pantalla):
 {{beneficios}}

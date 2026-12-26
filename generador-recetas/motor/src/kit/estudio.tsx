@@ -4,6 +4,7 @@
 import React from "react";
 import { DR, DrSalud, PlastilinaFiltro, type Gesto } from "./doctor";
 import { GUION } from "./tiempo";
+import { CtaCierre } from "./cta";
 import { io, k, lerp, outC } from "./util";
 
 const MADERA = { tapa: "#B07C4F", tapaLuz: "#C89462", frente: "#7E5232", frenteSombra: "#5E3C24", veta: "#8E5F3A" };
@@ -155,6 +156,7 @@ export const EscenaDoctor: React.FC<{ t: number; s: number; e: number; modo: "ga
       {/* viñeta suave para dar profundidad */}
       <rect x={0} y={0} width={1080} height={1920} fill="url(#vineta)" />
       <defs><radialGradient id="vineta" cx="0.5" cy="0.45" r="0.75"><stop offset="0.6" stopColor="#000" stopOpacity="0" /><stop offset="1" stopColor="#2A1A0E" stopOpacity="0.35" /></radialGradient></defs>
+      {modo === "cierre" && <CtaCierre t={t} />}
       {void dur}{void DR}
     </svg>
   );
