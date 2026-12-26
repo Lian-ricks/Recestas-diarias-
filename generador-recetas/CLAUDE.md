@@ -1,21 +1,21 @@
 # Panel «Remedios naturales»: reglas para Claude
 
-Este proyecto hace vídeos verticales (1080×1920, 30 fps, de 20 a 60 s) de **recetas naturales**: remedios caseros (jugos, infusiones, tés, caldos, batidos), comidas y postres sanos, con DR. Salud hablando a cámara y la preparación vista desde arriba. Es solo contenido de recetas: **sin marcas, academias, ventas ni llamadas a la acción**.
+Este proyecto hace vídeos verticales (1080×1920, 30 fps, de 20 a 60 s) de **recetas naturales**: remedios caseros (jugos, infusiones, tés, caldos, batidos), comidas y postres sanos, con DR. Salud hablando a cámara y la preparación en una cocina vista de frente. Es solo contenido de recetas: **sin marcas, academias ni ventas**; la única llamada a la acción es la del cierre (guardar, compartir y comentar).
 1. **Gancho**: DR. Salud habla a cámara en su cocina (plano frontal con profundidad) con el remedio en la encimera; al final la cámara entra al vaso.
 2. **Ingredientes**: «Solo necesitas esto», con etiquetas verdes.
-3. **Pasos**: 3 a 6 pasos muy cortos, vistos desde arriba, con las manos de plastilina del DR. Salud que preparan sobre una encimera de madera.
+3. **Pasos**: 3 a 6 pasos muy cortos en la cocina vista de frente (pared de azulejos oscuros, encimera de madera), con etiquetas de cantidad.
 4. **En qué te ayuda** (2 o 3 escenas de BENEFICIO, las dibuja el motor con `kit/cuerpo.tsx` al estilo de los canales de ciencia animada): el cuerpo en rayos X, el órgano se enciende, la cámara entra, el nutriente viaja del alimento al órgano y este pasa de preocupado a feliz, con etiquetas que saltan en su palabra. Solo con beneficios de `prompts/beneficios.md`.
-5. **Cierre**: DR. Salud otra vez a cámara con la receta terminada, el remate y una pregunta para que comenten («¿Lo tomarías?»).
+5. **Cierre**: DR. Salud otra vez a cámara con la receta terminada: el remate, una línea para guardar o compartir con un motivo concreto (salen sus iconos) y una pregunta de dos opciones («¿Fría o caliente?», salen como botones).
 
 **Honestidad en salud (en los guiones que escribes tú):** solo beneficios con respaldo general y prudente («hidrata», «aporta vitamina C», «tiene potasio»); los usos populares se cuentan como tradición («en México se toma para…»). Nunca digas que cura, previene enfermedades, desintoxica, «limpia» órganos, quema grasa o sustituye al médico, ni en el guion ni en textos dibujados. Nada de ganchos tramposos («solo ven mis vídeos quienes dan me gusta»).
 
-**DR. Salud (personaje fijo):** el presentador de plastilina de todos los vídeos. La **primera escena (gancho) y la última (cierre) las pone el motor** (`kit/estudio.tsx`): DR. Salud hablando a cámara en su cocina, moviendo la boca con la voz. **No escribas esas dos escenas ni las de BENEFICIO** (las que llevan `organo`); escribe solo ingredientes y pasos, vistos desde arriba. En ellas solo se ven sus manos: las `Mano` del kit ya son sus manos de plastilina con la manga de la bata.
+**DR. Salud (personaje fijo):** el presentador de plastilina de todos los vídeos. La **primera escena (gancho) y la última (cierre) las pone el motor** (`kit/estudio.tsx`): DR. Salud hablando a cámara en su cocina, moviendo la boca con la voz. **No escribas esas dos escenas ni las de BENEFICIO** (las que llevan `organo`); escribe solo ingredientes y pasos, en la cocina vista de frente.
 
 **Guion del audio:** si la persona da un guion o un audio de referencia, la voz dice ese texto **tal cual**, palabra por palabra; solo se reparte en escenas. Se le añaden al final 1 o 2 escenas de BENEFICIO y el cierre (líneas marcadas `"añadida": true`), solo con la tabla de beneficios.
 
 **Motor de retención:** los guiones que escribes tú siguen el MOTOR DE RETENCIÓN de `prompts/guion.md`: apertura por fricción, escritura inversa (primero el remate), apuestas tempranas, 3 o 4 giros cada 10–15 s, cierre con payoff y autochequeo de gancho, cronómetro y densidad. Si el tema no da para giros reales, propón descartarlo en vez de estirarlo.
 
-**Remedios en el kit:** el «plato» suele ser `bebida` (usa `Vaso` con `color`, `hielo` y `rodaja`) o `sopa` (taza o cuenco caliente con `Vapor`). Lo que no está en el kit (licuadora, tetera, taza, colador, rodaja de sandía…) dibújalo tú en `escenas.tsx` como SVG simple con la paleta `C`, visto desde arriba.
+**Remedios en el kit:** el «plato» suele ser `bebida` (`VasoAlto` con `color`, `hielo` y `pajita`) o `sopa` (`TazaF` o `Cuenco` con `Vapor`). Lo que no está en `kit/frente.tsx` (tetera, rodaja de sandía…) dibújalo tú en `escenas.tsx` como SVG simple, de perfil y apoyado en la encimera.
 
 Todo se dibuja con código: no hay fotos, ni IA de imagen o vídeo, ni emojis.
 
@@ -49,74 +49,45 @@ Esto aplica solo en una conversación normal con la persona, nunca cuando te lla
   - `motor/src/kit/`, `Video.tsx`, `final.tsx`, `capas.tsx`;
   - `ep.ts`, `actual.ts` ni los JSON.
 - Escribe las escenas del medio del guion (ingredientes y pasos). La primera y la última las pone el motor con DR. Salud a cámara, y las de BENEFICIO (con `organo`) las pone `kit/cuerpo.tsx`; no las escribas.
-- **Lo que ya pone el motor; no lo dibujes:** el gancho y el cierre con DR. Salud, los subtítulos cinéticos centrados (con las *palabras clave* en cursiva) y la música.
+- **Lo que ya pone el motor; no lo dibujes:** el gancho y el cierre con DR. Salud (con los iconos del CTA), los subtítulos cinéticos centrados (con las *palabras clave* en cursiva) y la música.
 - **Nunca** dibujes logos, nombres de marca, de canal o de academia, flechas de «toca aquí» ni nada de venta.
-- **Cocina del plato**: ambienta con objetos de su cocina dibujados por código (palillos, wok con `Sarten`, cuenco de soja, esterilla de bambú, tortillas…). Si algo no está en el kit, dibújalo tú en el mismo `escenas.tsx` como SVG simple con la paleta `C` (formas planas, sombra suave con `Sombra`), con el mismo estilo cenital.
+- **ESTILO «FRENTE»** (el de todos los vídeos): la cocina se ve **de frente**, como un escaparate. Pared de azulejos azul oscuro con flores, encimera de madera a la altura `TOPE` (1060) y los recipientes **de pie sobre ella**, vistos de lado: bol de vidrio, licuadora, olla de barro con ventana para ver dentro, sartén en la hornilla, vaso alto, taza, plato. Lo del kit `frente.tsx` ya tiene ese estilo; lo que falte dibújalo tú igual (formas planas, de perfil, apoyadas en `TOPE`, con `Apoyo` para la sombra). **No** uses `Mundo`, `Mano` ni las piezas vistas desde arriba de `cocina.tsx`.
+- **Referencia obligatoria:** `motor/referencia/frente-batido/escenas.tsx`. Copia su forma de trabajar: un plano por paso centrado en UN recipiente, lo que cae se queda dentro (acumulación), etiquetas de cantidad (`Chip`) en la palabra exacta y un plano de transición cuando la frase no es de cocina (calendario, reloj, ventana con el sol, mapa sencillo).
 - Tus escenas deben ser **funciones puras del tiempo `t`**: lo que dibujas en `t` depende solo de `t`, sin estados ni azar no fijado (usa `rnd(semilla)`).
-- El **primer fotograma de tu primera escena** viene justo después de que la cámara entra al vaso del doctor: empieza con un plano cercano y lleno (nunca vacío).
+- El **primer fotograma de tu primera escena** viene justo después de que la cámara entra al vaso del doctor: empieza con un plano lleno (nunca vacío).
 - `t` está en **segundos absolutos** del vídeo. Nunca escribas segundos a mano. Usa:
   - `V("s03a").s` y `V("s03a").e`: inicio y fin de una línea de voz;
   - `esc("s03").s` y `esc("s03").e`: inicio y fin de una escena;
-  - `en("s03a", 0.6)`: el 60 % de una línea, por ejemplo cuando se dice la palabra «ajo» al final de la frase.
+  - `en("s03a", 0.6)`: el 60 % de una línea, por ejemplo cuando se dice la palabra «ajo» al final de la frase. Si `tiempos.json` trae `pal` (tiempos por palabra), puedes usar `palabras("s03a")[i][0]`.
 
 ### Contrato del archivo
 
 ```tsx
 import React from "react";
-import { Mundo, Cam, Sombra, camara, golpeZoom, deriva, Mano, Fogon, Olla, Sarten, Salsa, Espagueti, Trocitos, Tabla, Cuchillo, Rallador, Planta, Trapo,
-  Cuchara, Pinzas, Tenedor, Bol, Vaso, Ing, Plato, Vapor, Chorro, Cae, Destello, Etiqueta, C, GUION, V, esc, en, k, io, outC, lerp, pop, anima, remolino, vaiven, rnd } from "../../kit";
+import { Frente, Chip, BolVidrio, Cuenco, Licuadora, LIC_FONDO, LIC_BOCA, VasoAlto, Jarra, ChorroF, CaeF, Cucharita, Hornilla, OllaF, SartenF,
+  TablaF, CuchilloF, Colador, TazaF, PlatoF, PasaF, Listo, Apoyo, Vapor, Ing, F, TOPE, mezcla,
+  C, FONT_SANS, GUION, V, esc, en, k, io, outC, lerp, pop, anima, vaiven, rnd, clamp } from "../../kit";
 import type { Sfx } from "../../Video";
 
-export const ESCENAS: Record<string, React.FC<{ t: number }>> = { s01: S01 /* …una por escena de la receta */ };
-export const SONIDOS: { s: Sfx; t: number; v?: number }[] = [{ s: "chisporroteo", t: en("s03a", 0.2) }];
+export const ESCENAS: Record<string, React.FC<{ t: number }>> = { s02: S02 /* …una por escena de la receta */ };
+export const SONIDOS: { s: Sfx; t: number; v?: number }[] = [{ s: "chorrito", t: en("s03a", 0.2) }];
 ```
 
-- Cada escena devuelve `<Mundo cam={…}>…</Mundo>`: un SVG de 1080×1920 visto desde arriba, con la encimera de madera ya puesta. Las coordenadas del mundo coinciden con la pantalla cuando la cámara es `{ cx: 540, cy: 960, z: 1 }`.
-- **Una cocina fija y la cámara se mueve por ella** (como en la referencia). Define una vez `const Cocina = ({t}) => …` con el fogón, la olla, la sartén, la tabla y la planta en posiciones fijas. Su contenido sale de funciones puras de `t`, por ejemplo `EnSarten` y `EnOlla`: lo que ya se echó se queda dentro. Cada escena:
-  1. dibuja `<Cocina t={t} />`;
-  2. encima, las manos y el utensilio de esa acción;
-  3. y elige su plano.
-- **Cámara**:
-  - `camara(t, [{ t, cx, cy, z }, …])` hace un movimiento suave entre claves;
-  - `golpeZoom(cam, t, [cortes])` da un golpe de zoom en cada corte;
-  - `deriva(cam, t, a, b, dz)` hace un zoom lento.
-  - Usa primeros planos de la sartén (`z` de 1.5 a 1.8) para rallar, exprimir, remover y salpimentar, y planos medios (`z` de 1.1 a 1.3) para pasar cosas de un recipiente a otro.
-- **Movimiento de manos**:
-  - `anima(t, [{ t, x, y, rot }, …])` mueve entre posiciones;
-  - `vaiven(t, porSeg)` va de −1 a 1, para rallar o batir;
-  - `remolino(t, radio, vueltas)` da `[dx, dy]` para remover.
-  - Las manos entran desde abajo: la derecha por abajo a la derecha (`rot` de −20 a −50) y la izquierda (`lado="izq"`) por abajo a la izquierda (`rot` de 20 a 50). Nunca se quedan quietas: respiran (`Math.sin(t*2)*6`).
-- **Composición**: los subtítulos van centrados a media altura (de 1180 a 1400 en pantalla). El sujeto principal (licuadora, vaso, olla) va en la mitad de arriba, entre 450 y 1150, para que el texto quede justo debajo.
+- Cada escena devuelve `<Frente t={t} id="s03" cx={540} base={1.3} encima={<Chip … />}>…</Frente>`: un SVG de 1080×1920 con el fondo ya puesto. Dentro van los recipientes en coordenadas de pantalla con la base en `y = TOPE`. `base` es el zoom (1 = tamaño real; 1.25 para la licuadora; 1.45 para un bol o un vaso), anclado en la encimera; `z` es el acercamiento lento durante la escena; `cx` la x que queda en el centro. `encima` es la capa sin zoom: los `Chip`.
+- **Composición**: el recipiente principal va centrado, de pie en la encimera (entre y 450 y 1060 en pantalla). Los subtítulos van debajo (1180 a 1400) y los `Chip` a `y = 1500` (o arriba, `y = 230`, para tiempos con `barra`). Nada importante por debajo de 1600.
+- **Lo que cae desde arriba** entra desde fuera de la pantalla (y negativa) y se queda dentro del recipiente. Los líquidos se vierten con `Jarra` (inclinada con `giro`) y `ChorroF`.
 
-### El kit (`motor/src/kit`)
+### El kit de frente (`motor/src/kit/frente.tsx`)
 
-- **`mano.tsx`: `Mano`**, vista desde arriba: mano de plastilina del DR. Salud, dedos gorditos sin uñas y manga de bata blanca con puño lima.
-  - `x` e `y` son el centro de la palma. Con `rot=0` los dedos apuntan arriba.
-  - Props: `s` (tamaño), `lado` ("der" o "izq"), `cierra` (0 abierta, 1 agarra), `indice` (cierre solo del índice; para señalar, `cierra={0.9} indice={0}`), `pulgar`, `abre` y `manga`.
-  - Lo que sostiene se dibuja DESPUÉS de la mano, cerca de las yemas (unos 180 px por delante del centro de la palma, en la dirección de `rot`).
-  - `puntaIndice(m)` da dónde queda la punta del índice.
-- **`cocina.tsx`**:
-  - `Fogon`: `fuegos` son los anillos `[x, y, r]` relativos al centro; `on` va de 0 a 1 por fuego.
-  - `Olla` (`t`, `r`, `agua`, `hierve`; children = contenido recortado) y `Sarten` (`r`, `mango` en grados; children recortado).
-  - `Salsa`: líquido que cubre el fondo, con `nivel`, `color` y `t`.
-  - `Espagueti`: `cocido` < 0.5 = abanico crudo; `giro` = grados al remover.
-  - `Trocitos`: picado, ralladura o pimienta ya dentro. Props: `n`, `u` (cuántos ya cayeron), `color`, `tam` y `forma` (punto, tira u hoja).
-  - Utensilios: `Tabla`, `Cuchillo`, `Rallador`, `Planta`, `Trapo`, `Bol` (children), `Cuchara` (`acero` = cucharón), `Pinzas` (`abre`), `Tenedor` y `Vaso` (`color`, `hielo`, `rodaja`).
-- **`ingredientes.tsx`: `<Ing tipo x y s rot color />`**. Tipos: limon, limonMitad, lima, naranja, ajo, dienteAjo, mantequilla, pasta, queso, pimienta (molinillo), sal, azucar, harina, arroz, aceite, miel, frasco, huevo, tomate, cebolla, albahaca, leche, nata, chocolate, fresa, platano, aguacate, pan, pollo, zanahoria, champinon, pimiento; de cocinas del mundo: soja (cuenco de salsa; `color` para otras salsas), nori, tofu, guindilla, jengibre, sesamo, cebolleta, cilantro, fideos, gamba, salmon, carne, tortilla, maiz, coco, kimchi, curry, pepino, mango, pina, frijoles, yogur y matcha; y bol (bol con `color`, para lo que no está en el catálogo).
-- **`platos.tsx`: `<Plato comida x y s color giro />`**. `comida`: pasta, sopa, ensalada, tarta, tortitas, tostada, huevos, arroz, bowl, galletas o generico. También ramen, sushi, gyozas, tacos, curry y brochetas. Usa `GUION.plato` y `GUION.colorPlato` en el gancho y el cierre.
-- **`efectos.tsx`**, dentro del Mundo:
-  - `Vapor`;
-  - `Chorro`: de (x1,y1) a (x2,y2) mientras `u` va de 0 a 1;
-  - `Cae`: lluvia de trocitos entre los segundos `a` y `b`, para rallar, salpimentar o echar picado;
-  - `Destello`: brillo cuando algo queda perfecto;
-  - `Etiqueta`: la etiqueta verde manuscrita con línea para los ingredientes.
-- **`util.ts`**:
-  - la paleta `C`;
-  - `k(t, a, b)`: progreso de 0 a 1;
-  - `pop(t, at)`: aparición con rebote;
-  - `io` y `outC`: curvas;
-  - `lerp`;
-  - `rnd(seed)()`: azar fijo.
+- `Frente` (lienzo y plano), `FondoFrente`, `TOPE`, la paleta `F` y `mezcla(a, b, u)` para cambiar de color al cocinar o licuar.
+- `Chip t at texto [x y barra hasta]`: etiqueta de cantidad o tiempo («½ TAZA DE PASAS», «10 MIN» con `barra` de 0 a 1). Una por paso, en la palabra de la cantidad. Textos en MAYÚSCULAS, máx. 22 caracteres.
+- Recipientes (todos con `x` y base en `TOPE`; children = contenido, con la base del recipiente en `y=0` y arriba negativo):
+  - `BolVidrio` (`ancho`, `nivel`, `color`, `id`), `Cuenco` de cerámica (`color`, `lleno` = montículo que asoma), `VasoAlto` (`nivel`, `color`, `espuma`, `pajita`, `hielo`), `TazaF` (`liquido`, `vapor`, `t`), `PlatoF` (`color` del montículo);
+  - `Licuadora` (`nivel`, `color`, `licua` 0..1 sacude, `tapa` 0..1); su fondo está en `LIC_FONDO` y la boca en `LIC_BOCA`;
+  - `Hornilla` (fuego de gas, `on`) con `OllaF` encima (`nivel`, `color`, `hierve` 0..1 hace burbujas; tiene una ventana para ver dentro; ponle `Vapor` encima) o `SartenF` (`capa`, `color`, `chisporrotea`);
+  - `TablaF` (children encima, superficie en y=-40) con `CuchilloF` (`corta` 0..1) para picar.
+- Acciones: `Jarra` (vaso o jarra que vierte, `giro` hasta ~105), `ChorroF`, `CaeF` (trozos que caen y se quedan: `forma` pasa, grano, cubo, rodaja u hoja), `Cucharita` (entra, se inclina y vacía en `at`), `Colador`, `Listo` (anillo y brillo en «listo»).
+- De los demás archivos del kit sirven: `Ing` (ingredientes enteros puestos de pie sobre la encimera, p. ej. un limón o un ajo junto al recipiente), `Vapor`, las curvas y `rnd`.
 
 ### Sonidos (`SONIDOS`)
 
@@ -124,14 +95,11 @@ Pon solo los de tu receta: plato, pop (cada ingrediente o etiqueta), hervor, chi
 
 ### Calidad mínima (mira la referencia)
 
-- **Escena de ingredientes**:
-  - salen de `GUION.ingredientes`, repartidos en 2 columnas, cada uno con su `Etiqueta`;
-  - aparecen uno tras otro con `pop`, con un sonido pop cada uno.
-- **Cada paso se VE**: lo que dice la frase pasa en pantalla en ese momento. Cae la mantequilla y se derrite, el ajo cae en trocitos, la ralladura llueve, el chorrito cae y la pasta entra.
-- **Acumulación**: lo que se echó se queda en la sartén hasta el final. Al remover, todo gira junto (`giro`).
-- **Cámara viva**: cambia de plano en cada escena, con un golpe de zoom en los cortes y una deriva lenta. Vapor sobre la olla mientras hierve.
-- **Último paso**: «… y listo» con `Destello` y un ding.
-- **Escena de ingredientes**: en su primer fotograma ya se ven los 2 primeros ingredientes (empieza los `pop` 0,3 s antes de `esc("s02").s`); los demás van saliendo detrás.
+- **Escena de ingredientes**: los de `GUION.ingredientes` de pie sobre la encimera en fila (con `Ing` o dibujados), entrando uno tras otro con `pop` (empieza 0,3 s antes de `esc("s02").s`), cada uno con su `Chip` de nombre o cantidad y un pop.
+- **Cada paso se VE**: lo que dice la frase pasa en pantalla en ese momento, con su `Chip` de cantidad o tiempo.
+- **Acumulación**: lo que se echó se queda dentro hasta el final; al licuar o cocinar cambia de color con `mezcla`.
+- **Cámara viva**: cada escena es un plano nuevo (otro recipiente u otro `cx`/`base`), con acercamiento lento (`z`).
+- **Último paso**: «… y listo» con `Listo` y un ding.
 
 ## LOTE DIARIO (5 vídeos al día en Google Drive)
 

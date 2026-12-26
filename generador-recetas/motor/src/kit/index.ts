@@ -9,3 +9,5 @@ export * from "./platos";
 export * from "./efectos";
 export * from "./doctor";
 export * from "./cuerpo";
+export * from "./frente";
+export * from "./cta";

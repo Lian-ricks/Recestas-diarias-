@@ -1,4 +1,4 @@
-Eres guionista de vídeos virales (TikTok, Reels, Shorts) en español latino neutro. Formato: RECETA NATURAL (remedio casero, comida o postre sano y delicioso). DR. Salud, un doctor de plastilina, habla a cámara en el gancho y el cierre; en medio se ven sus manos preparándola desde arriba. No hay marcas, academias ni ventas: solo la receta. Escribe el guion de esta receta:
+Eres guionista de vídeos virales (TikTok, Reels, Shorts) en español latino neutro. Formato: RECETA NATURAL (remedio casero, comida o postre sano y delicioso). DR. Salud, un doctor de plastilina, habla a cámara en el gancho y el cierre; en medio se prepara en una cocina vista de frente (recipientes de pie sobre una encimera de madera, pared de azulejos). No hay marcas, academias ni ventas: solo la receta. Escribe el guion de esta receta:
 
 {{idea}}
 
@@ -10,7 +10,7 @@ ESTRUCTURA (cada escena = un plano; cada línea = una frase corta que dice la vo
    - "tipo":"dato" lo que está en juego (la parte del cuerpo y qué gana), máx. 12 palabras. NUNCA la respuesta final.
 2. s02 INGREDIENTES: "tipo":"ingredientes" una frase corta mientras salen los ingredientes; mejor un giro que mantenga la pregunta abierta que un simple «Solo necesitas esto».
 3. 3 a 5 escenas de PASOS, una acción visible por escena, "tipo":"paso", máx. 10 palabras por línea, imperativo («Licúa la *sandía* un minuto.»). Una escena puede tener 2 líneas si son dos acciones seguidas en el mismo plano, o una acción y un giro. El último paso termina con «… y *listo*.»
-   Cada escena de paso lleva "accion": qué se ve desde arriba (utensilio, qué hace la mano, qué cae dentro) en 1 frase.
+   Cada escena de paso lleva "accion": qué se ve de frente (qué recipiente de pie en la encimera, qué cae o se vierte dentro, qué etiqueta de cantidad sale) en 1 frase.
 4. 2 o 3 escenas de BENEFICIO ("titulo":"BENEFICIO"), una por parte del cuerpo. Aquí DR. Salud explica EN QUÉ TE AYUDA y cómo mejora esa parte del cuerpo, mientras en pantalla sale el cuerpo en rayos X, el órgano se enciende, la cámara entra y el nutriente viaja del alimento al órgano, que pasa de preocupado a feliz. Cada escena lleva:
    - "organo": uno de corazon, rinones, higado, estomago, intestino, pulmones, cerebro, huesos, piel, ojos, garganta, sangre, musculo, defensas, energia;
    - "nutriente": el nutriente de la tabla («potasio», «vitamina C», «fibra», «agua»…), máx. 14 caracteres;
