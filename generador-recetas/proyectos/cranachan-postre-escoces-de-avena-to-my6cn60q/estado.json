@@ -1,0 +1,61 @@
+{
+ "titulo": "Cranachan: postre escocés de avena tostada, frambuesas y miel",
+ "plato": "bowl",
+ "cocina": "Postres naturales",
+ "duracion": 50,
+ "idea": {
+  "titulo": "Cranachan: postre escocés de avena tostada, frambuesas y miel",
+  "origen": "Escocia, postre tradicional de la cosecha",
+  "cocina": "Intestino y defensas",
+  "rareza": 4,
+  "gancho": "En Escocia la avena del desayuno se tuesta y se vuelve postre de fiesta",
+  "dato": "La avena aporta fibra que ayuda al intestino, y las frambuesas aportan vitamina C para las defensas.",
+  "plato": "bowl",
+  "color": "#D94A6A",
+  "utensilios": [
+   "sartén",
+   "bol",
+   "vaso"
+  ],
+  "ingredientes": [
+   {
+    "nombre": "avena en hojuelas",
+    "tipo": "bol",
+    "color": "#D9C08A"
+   },
+   {
+    "nombre": "frambuesas",
+    "tipo": "bol",
+    "color": "#C8283F"
+   },
+   {
+    "nombre": "yogur natural espeso",
+    "tipo": "yogur"
+   },
+   {
+    "nombre": "miel",
+    "tipo": "miel"
+   }
+  ],
+  "pasos": [
+   "Tuesta la avena en la sartén hasta que dore.",
+   "Aplasta la mitad de las frambuesas.",
+   "Mezcla el yogur con una cucharada de miel.",
+   "Pon capas de yogur, frambuesas y avena en un vaso.",
+   "Corona con frambuesas enteras, y listo."
+  ],
+  "magia": "Las capas blanca, roja y dorada se ven a través del vaso",
+  "nota": "La receta original lleva nata y whisky; aquí va con yogur y sin alcohol. No dar miel a menores de 1 año."
+ },
+ "textoFijo": null,
+ "redes": {
+  "titulo": "En Escocia tuestan la avena del desayuno… y la vuelven postre",
+  "descripcion": "Es el cranachan, el postre escocés de la cosecha, en versión ligera con yogur y sin alcohol. Lleva avena tostada, frambuesas y miel en capas dentro de un vaso. No le des miel a menores de 1 año.",
+  "hashtags": "#postresano #recetasaludable #avena #frambuesas #postresinhorno #recetasfaciles #yogur #comidasana #postrecasero #escocia"
+ },
+ "creadoGuion": "2026-12-27T21:17:22.874Z",
+ "voz": "kokoro",
+ "duracionReal": 45.4,
+ "video": "video.mp4",
+ "creado": "2026-12-27T22:09:54.427Z"
+}

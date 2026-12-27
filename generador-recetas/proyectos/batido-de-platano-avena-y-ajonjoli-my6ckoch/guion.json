@@ -1,0 +1,227 @@
+{
+ "titulo": "Batido de plátano, avena y ajonjolí",
+ "origen": "Receta casera popular en Latinoamérica",
+ "plato": "bebida",
+ "colorPlato": "#E6D3A8",
+ "caliente": false,
+ "dato": "El ajonjolí, también llamado sésamo, aporta calcio, y el plátano aporta potasio.",
+ "ingredientes": [
+  {
+   "nombre": "Ajonjolí",
+   "tipo": "frasco",
+   "color": "#E8D8A6"
+  },
+  {
+   "nombre": "Plátano",
+   "tipo": "platano"
+  },
+  {
+   "nombre": "Avena",
+   "tipo": "bol",
+   "color": "#D8C095"
+  },
+  {
+   "nombre": "Leche vegetal",
+   "tipo": "leche"
+  }
+ ],
+ "redes": {
+  "titulo": "Plátano + ajonjolí: el batido que te recarga para el día",
+  "descripcion": "Un batido sencillo con plátano, avena, ajonjolí y leche vegetal, listo en un minuto. El ajonjolí aporta calcio y el plátano, potasio. Guárdalo para tu próximo desayuno.",
+  "hashtags": "#batidosaludable #recetasnaturales #platano #ajonjoli #sesamo #avena #desayunosaludable #remedioscaseros #recetasfaciles #comidasana"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "accion": "DR. Salud a cámara en su cocina, con el batido de plátano en un vaso alto sobre la encimera; al final la cámara entra al vaso.",
+   "lineas": [
+    {
+     "id": "s01a",
+     "tipo": "gancho",
+     "txt": "Pon semillas de *ajonjolí* en el *plátano*"
+    },
+    {
+     "id": "s01b",
+     "tipo": "dato",
+     "txt": "y acaba con dolores en las *rodillas*,"
+    },
+    {
+     "id": "s01c",
+     "tipo": "dato",
+     "txt": "la espalda, dolores musculares y el *cansancio*."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "INGREDIENTES",
+   "accion": "De pie sobre la encimera, grandes y entrando uno tras otro con pop: frasco de ajonjolí, plátano, bol de avena y cartón de leche vegetal. Chip final: LECHE VEGETAL.",
+   "lineas": [
+    {
+     "id": "s02a",
+     "tipo": "ingredientes",
+     "txt": "Remoja dos cucharadas de *ajonjolí*,"
+    },
+    {
+     "id": "s02b",
+     "tipo": "ingredientes",
+     "txt": "también conocido como *sésamo*,"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "PASO 1",
+   "accion": "Bol de vidrio con agua en la encimera; caen dos cucharadas de ajonjolí (CaeF grano) y se quedan en el fondo. Chip «2 CDAS DE AJONJOLÍ» y luego «1 HORA» con barra que se llena; plano de transición con un reloj que avanza una hora.",
+   "lineas": [
+    {
+     "id": "s03a",
+     "tipo": "paso",
+     "txt": "durante una *hora*."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "PASO 2",
+   "accion": "Licuadora de pie en la encimera; cae un plátano en rodajas (CaeF rodaja) y después el ajonjolí remojado con una Cucharita. Chip «1 PLÁTANO».",
+   "lineas": [
+    {
+     "id": "s04a",
+     "tipo": "paso",
+     "txt": "En la *licuadora*, agrega un *plátano*,"
+    },
+    {
+     "id": "s04b",
+     "tipo": "paso",
+     "txt": "semillas de *ajonjolí*,"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "PASO 3",
+   "accion": "Misma licuadora con otro plano (más cerca); caen dos cucharadas de avena (CaeF grano, color avena) y luego una Jarra vierte un vaso de leche vegetal con ChorroF y sube el nivel. Chips «2 CDAS DE AVENA» y «1 VASO DE LECHE».",
+   "lineas": [
+    {
+     "id": "s05a",
+     "tipo": "paso",
+     "txt": "dos cucharadas de *avena*"
+    },
+    {
+     "id": "s05b",
+     "tipo": "paso",
+     "txt": "y un vaso de *leche vegetal*."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "PASO 4",
+   "accion": "Licuadora con tapa puesta licuando (licua sube), el contenido cambia con mezcla hasta color crema de plátano; Chip «1 MIN» con barra. Al final el batido servido en VasoAlto con pajita y Listo con ding.",
+   "lineas": [
+    {
+     "id": "s06a",
+     "tipo": "paso",
+     "txt": "*Licúa* durante un *minuto*."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "BENEFICIO",
+   "organo": "huesos",
+   "nutriente": "calcio",
+   "efecto": "necesario para huesos normales",
+   "alimento": "frasco",
+   "lineas": [
+    {
+     "id": "s07a",
+     "tipo": "beneficio",
+     "txt": "Este batido es rico en *calcio*,"
+    },
+    {
+     "id": "s07b",
+     "tipo": "beneficio",
+     "txt": "ayuda a tratar y prevenir problemas en los *huesos*,"
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "titulo": "BENEFICIO",
+   "organo": "energia",
+   "nutriente": "magnesio",
+   "efecto": "ayuda a reducir el cansancio",
+   "alimento": "platano",
+   "lineas": [
+    {
+     "id": "s08a",
+     "tipo": "beneficio",
+     "txt": "el *cansancio*, los dolores corporales,"
+    },
+    {
+     "id": "s08b",
+     "tipo": "beneficio",
+     "txt": "la falta de *energía* y además puede nutrir el cuerpo."
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "titulo": "BENEFICIO",
+   "organo": "musculo",
+   "nutriente": "potasio",
+   "efecto": "contribuye al músculo normal",
+   "alimento": "platano",
+   "lineas": [
+    {
+     "id": "s09a",
+     "tipo": "beneficio",
+     "txt": "Y el *plátano* trae potasio para tus *músculos*.",
+     "añadida": true
+    },
+    {
+     "id": "s09b",
+     "tipo": "beneficio",
+     "txt": "Un plátano mediano te da una *décima parte* del potasio del día.",
+     "añadida": true
+    },
+    {
+     "id": "s09c",
+     "tipo": "beneficio",
+     "txt": "Eso contribuye a que tus músculos *funcionen* con normalidad.",
+     "añadida": true
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "titulo": "CIERRE",
+   "accion": "DR. Salud a cámara con el vaso de batido terminado en la encimera; salen los iconos de guardar y compartir y luego dos botones con las opciones.",
+   "lineas": [
+    {
+     "id": "s10a",
+     "tipo": "cierre",
+     "txt": "Plátano, avena y *ajonjolí* en un solo vaso.",
+     "añadida": true
+    },
+    {
+     "id": "s10b",
+     "tipo": "cta",
+     "txt": "*Guárdalo* y mándaselo a quien termina el día cansado.",
+     "añadida": true
+    },
+    {
+     "id": "s10c",
+     "tipo": "pregunta",
+     "txt": "¿Lo tomas frío o *tibio*? Te leo.",
+     "añadida": true
+    }
+   ]
+  }
+ ],
+ "cocina": "",
+ "variante": ""
+}

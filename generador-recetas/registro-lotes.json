@@ -6,7 +6,9 @@
     "12gYEPYsvir8-noU9mpPOMy_2dsX0QZbF",
     "1bKAaMCmzqyCpyeGbD8I4XODoT_E_KfPy",
     "1fpubWFFnMkUV-UWysSBNr3iCsGROAwm1",
-    "1YBT9l3HlhuFW5fWD62qY871E_fJYs3Rq"
+    "1YBT9l3HlhuFW5fWD62qY871E_fJYs3Rq",
+    "1JzxLAYsknrFkt_taVCPd6NsQvBwV_viw",
+    "1S9-emQVqf0G_dyZ8HWRWbhaRKQDmRefL"
   ],
   "titulos": [
     "Agua de limón, ajo y canela",
@@ -27,7 +29,12 @@
     "Jugo de fresas con avena y aceite de oliva",
     "Çılbır: huevos turcos sobre yogur con ajo",
     "Tabulé libanés: ensalada de perejil con bulgur y limón",
-    "Shrikhand: yogur colado con azafrán y cardamomo"
+    "Shrikhand: yogur colado con azafrán y cardamomo",
+    "Batido de plátano, avena y ajonjolí",
+    "Té de semilla de aguacate, canela y jamaica",
+    "Shakshuka verde: huevos en salsa de espinaca",
+    "Chłodnik: sopa fría rosa de remolacha y pepino",
+    "Cranachan: postre escocés de avena tostada, frambuesas y miel"
   ],
   "lotes": [
     {
@@ -45,6 +52,10 @@
     {
       "fecha": "2026-12-26",
       "carpeta": "160wvEehJyjkf4xR8PK8OA4CU-Kvz3iqn"
+    },
+    {
+      "fecha": "2026-12-27",
+      "carpeta": "12yyZ4o5BmCoeWQXvyObzeWPgXaAUfMQb"
     }
   ]
 }

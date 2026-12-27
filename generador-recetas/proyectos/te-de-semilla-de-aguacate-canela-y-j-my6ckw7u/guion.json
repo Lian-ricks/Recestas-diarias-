@@ -1,0 +1,200 @@
+{
+ "titulo": "Té de semilla de aguacate, canela y jamaica",
+ "origen": "Remedio casero popular en Latinoamérica",
+ "plato": "sopa",
+ "caliente": true,
+ "colorPlato": "#9E1E3C",
+ "dato": "La flor de jamaica tiñe el agua de rojo intenso en pocos minutos",
+ "ingredientes": [
+  {
+   "nombre": "Semilla de aguacate",
+   "tipo": "aguacate"
+  },
+  {
+   "nombre": "Agua",
+   "tipo": "bol",
+   "color": "#BFE3F2"
+  },
+  {
+   "nombre": "Rama de canela",
+   "tipo": "frasco",
+   "color": "#8B4A2B"
+  },
+  {
+   "nombre": "Flor de jamaica",
+   "tipo": "bol",
+   "color": "#8E1B3A"
+  }
+ ],
+ "redes": {
+  "titulo": "Té de semilla de aguacate, canela y jamaica: receta de la abuela",
+  "descripcion": "Una infusión casera y calientita con semilla de aguacate, canela y flor de jamaica. Así se prepara paso a paso en pocos minutos. Es una receta de tradición y no sustituye al médico.",
+  "hashtags": "#remedioscaseros #tecasero #infusion #jamaica #canela #aguacate #recetasnaturales #recetasdelaabuela #tenatural #recetasfaciles"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "accion": "DR. Salud a cámara en su cocina con la taza roja humeante en la encimera; al final la cámara entra en la taza",
+   "lineas": [
+    {
+     "id": "s01a",
+     "tipo": "gancho",
+     "txt": "Ponga una semilla de *aguacate* en agua hirviendo."
+    },
+    {
+     "id": "s01b",
+     "tipo": "dato",
+     "txt": "Las farmacias no quieren que usted sepa *esto*."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "INGREDIENTES",
+   "accion": "De pie sobre la encimera entran uno tras otro: el aguacate abierto con su semilla, un bol de agua, un frasco de canela en rama y un bol de flor de jamaica; chip con el último",
+   "lineas": [
+    {
+     "id": "s02a",
+     "tipo": "ingredientes",
+     "txt": "Ponga una semilla de aguacate *cortada* en agua *hirviendo*."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "CANELA",
+   "accion": "Olla de barro en la hornilla encendida con agua hirviendo y los trozos de semilla dentro (se ven por la ventana); desde arriba cae una rama de canela que se queda dentro; chip «1 RAMA DE CANELA»",
+   "lineas": [
+    {
+     "id": "s03a",
+     "tipo": "paso",
+     "txt": "Una rama de *canela*."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "HERVIR",
+   "accion": "Plano más cerca de la olla: burbujas fuertes, vapor arriba y el agua pasa de transparente a color ámbar con mezcla; chip «10 MIN» con barra que se llena",
+   "lineas": [
+    {
+     "id": "s04a",
+     "tipo": "paso",
+     "txt": "Deje hervir durante aproximadamente *10 minutos*."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "JAMAICA",
+   "accion": "Se apaga el fuego de la hornilla y paran las burbujas; luego cae desde arriba un puñado de flor de jamaica (hojas rojo oscuro) que se queda dentro y el agua empieza a teñirse de rojo; chip «UN POCO DE JAMAICA»",
+   "lineas": [
+    {
+     "id": "s05a",
+     "tipo": "paso",
+     "txt": "Después, *apague* el fuego"
+    },
+    {
+     "id": "s05b",
+     "tipo": "paso",
+     "txt": "y agregue un poco de flor de *jamaica*"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "REPOSAR",
+   "accion": "Olla en reposo con poco vapor; el líquido se vuelve rojo intenso con mezcla; reloj de transición a un lado; chip «5 MIN» con barra; al final se sirve en una taza humeante y sale Listo",
+   "lineas": [
+    {
+     "id": "s06a",
+     "tipo": "paso",
+     "txt": "y deje en *infusión* por 5 minutos."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "BENEFICIO",
+   "organo": "rinones",
+   "nutriente": "agua",
+   "efecto": "Ayuda a eliminar desechos",
+   "alimento": "bol",
+   "accion": "Cuerpo en rayos X, se encienden los riñones, el agua viaja desde la taza hasta ellos y pasan de preocupados a felices",
+   "lineas": [
+    {
+     "id": "s07a",
+     "tipo": "beneficio",
+     "txt": "Este té previene y trata la *infección urinaria*."
+    },
+    {
+     "id": "s07b",
+     "tipo": "beneficio",
+     "txt": "Mejora el *colesterol*, el azúcar alto"
+    },
+    {
+     "id": "s07c",
+     "tipo": "beneficio",
+     "txt": "y, además, *desinflama* el cuerpo."
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "titulo": "BENEFICIO",
+   "organo": "cerebro",
+   "nutriente": "agua",
+   "efecto": "Ayuda a la concentración normal",
+   "alimento": "bol",
+   "accion": "Cuerpo en rayos X, se enciende el cerebro, gotas de agua suben desde la taza y el cerebro pasa de cansado a feliz",
+   "lineas": [
+    {
+     "id": "s08a",
+     "tipo": "beneficio",
+     "txt": "Una taza de este té es, sobre todo, *agua* caliente.",
+     "añadida": true
+    },
+    {
+     "id": "s08b",
+     "tipo": "beneficio",
+     "txt": "Tu cuerpo es casi seis de cada *diez* vasos de agua.",
+     "añadida": true
+    },
+    {
+     "id": "s08c",
+     "tipo": "beneficio",
+     "txt": "Y beber agua ayuda a mantener tu *concentración* normal.",
+     "añadida": true
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "titulo": "CIERRE",
+   "accion": "DR. Salud a cámara con la taza de té rojo humeante en la encimera",
+   "lineas": [
+    {
+     "id": "s09a",
+     "tipo": "cierre",
+     "txt": "Aguacate, canela y jamaica en una sola *taza*.",
+     "añadida": true
+    },
+    {
+     "id": "s09b",
+     "tipo": "cta",
+     "txt": "*Guárdalo* para tu próxima tarde de té calientito.",
+     "añadida": true
+    },
+    {
+     "id": "s09c",
+     "tipo": "pregunta",
+     "txt": "¿Con miel o sin *miel*? Te leo.",
+     "añadida": true
+    }
+   ]
+  }
+ ],
+ "cocina": "",
+ "variante": ""
+}

@@ -1,0 +1,212 @@
+{
+ "titulo": "Chłodnik: sopa fría rosa de remolacha y pepino",
+ "remate": "Sí se come: en Polonia es la sopa del verano. El rosa no es colorante, es la remolacha tiñendo el yogur blanco, y el pepino la hace casi pura agua.",
+ "redes": {
+  "titulo": "Una sopa rosa chicle, helada y con yogur… ¿eso se come?",
+  "descripcion": "En Polonia y Lituania la toman helada en pleno verano. Remolacha, pepino, yogur y eneldo: el yogur blanco se vuelve rosa de golpe al remover. Se prepara en minutos y sin fuego.",
+  "hashtags": "#recetasnaturales #sopafria #remolacha #chlodnik #recetasfaciles #comidasana #cocinapolaca #pepino #yogur #recetasdeverano #comidasaludable"
+ },
+ "origen": "Polonia y Lituania",
+ "caliente": false,
+ "plato": "sopa",
+ "colorPlato": "#E0528F",
+ "dato": "La remolacha tiñe de rosa intenso el yogur blanco en segundos.",
+ "ingredientes": [
+  {
+   "nombre": "remolacha cocida",
+   "tipo": "bol"
+  },
+  {
+   "nombre": "pepino",
+   "tipo": "pepino"
+  },
+  {
+   "nombre": "yogur natural",
+   "tipo": "yogur"
+  },
+  {
+   "nombre": "ajo",
+   "tipo": "ajo"
+  },
+  {
+   "nombre": "eneldo",
+   "tipo": "bol"
+  },
+  {
+   "nombre": "limón",
+   "tipo": "limon"
+  }
+ ],
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "accion": "DR. Salud a cámara junto a un cuenco de sopa rosa chicle muy fría.",
+   "lineas": [
+    {
+     "id": "s01a",
+     "tipo": "gancho",
+     "txt": "Una sopa *rosa chicle*, helada… y con *yogur* dentro."
+    },
+    {
+     "id": "s01b",
+     "tipo": "dato",
+     "txt": "Tus *riñones* y tus *huesos* tienen algo que ganar."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "INGREDIENTES",
+   "accion": "Remolacha cocida, pepino, yogur, ajo, eneldo y limón aparecen de pie sobre la encimera en dos tandas.",
+   "lineas": [
+    {
+     "id": "s02a",
+     "tipo": "ingredientes",
+     "txt": "Ningún ingrediente es rosa… menos *uno*."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "PASO 1",
+   "accion": "Un bol de vidrio en la encimera; la remolacha rallada cae dentro y lo llena de morado; sale el chip «2 REMOLACHAS».",
+   "lineas": [
+    {
+     "id": "s03a",
+     "tipo": "paso",
+     "txt": "Ralla la *remolacha* cocida en el bol."
+    },
+    {
+     "id": "s03b",
+     "tipo": "paso",
+     "txt": "Ojo: tiñe hasta tu *orina*… y es normal.",
+     "tts": "Ojo: tiñe hasta tu orina… y es normal."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "PASO 2",
+   "accion": "Cubitos verdes de pepino caen en el bol sobre la remolacha; sale el chip «1 PEPINO».",
+   "lineas": [
+    {
+     "id": "s04a",
+     "tipo": "paso",
+     "txt": "Añade el *pepino* en cubitos."
+    },
+    {
+     "id": "s04b",
+     "tipo": "paso",
+     "txt": "Ahora viene lo *raro*."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "PASO 3",
+   "accion": "Un vaso vierte yogur blanco en el bol, que queda en capa blanca sobre lo morado, y cae el ajo picado; sale el chip «2 TAZAS DE YOGUR».",
+   "lineas": [
+    {
+     "id": "s05a",
+     "tipo": "paso",
+     "txt": "Echa el *yogur* blanco y el ajo picado."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "PASO 4",
+   "accion": "Medio limón exprime unas gotas en el bol y cae eneldo picado encima; sale el chip «MEDIO LIMÓN».",
+   "lineas": [
+    {
+     "id": "s06a",
+     "tipo": "paso",
+     "txt": "Exprime el *limón* y pon el eneldo."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "PASO 5",
+   "accion": "Una cuchara remueve en el bol y todo cambia de blanco a rosa chicle; luego un reloj marca una hora con el chip «1 HORA» y aparece el anillo de listo.",
+   "lineas": [
+    {
+     "id": "s07a",
+     "tipo": "paso",
+     "txt": "Remueve: el blanco se vuelve *rosa* de golpe."
+    },
+    {
+     "id": "s07b",
+     "tipo": "paso",
+     "txt": "Una hora en la nevera, y *listo*."
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "titulo": "BENEFICIO",
+   "organo": "rinones",
+   "nutriente": "agua",
+   "efecto": "ayuda a eliminar desechos",
+   "alimento": "pepino",
+   "lineas": [
+    {
+     "id": "s08a",
+     "tipo": "beneficio",
+     "txt": "Tus *riñones* filtran unos 180 litros de sangre al día.",
+     "tts": "Tus riñones filtran unos ciento ochenta litros de sangre al día."
+    },
+    {
+     "id": "s08b",
+     "tipo": "beneficio",
+     "txt": "Y el *agua* del pepino les ayuda a sacar desechos."
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "titulo": "BENEFICIO",
+   "organo": "huesos",
+   "nutriente": "calcio",
+   "efecto": "necesario para huesos normales",
+   "alimento": "yogur",
+   "lineas": [
+    {
+     "id": "s09a",
+     "tipo": "beneficio",
+     "txt": "Tus *huesos* se renuevan toda la vida."
+    },
+    {
+     "id": "s09b",
+     "tipo": "beneficio",
+     "txt": "Y el *calcio* del yogur es justo lo que necesitan."
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "titulo": "CIERRE",
+   "accion": "DR. Salud a cámara con el cuenco de sopa rosa helada terminada.",
+   "lineas": [
+    {
+     "id": "s10a",
+     "tipo": "cierre",
+     "txt": "¿Que si se come? En Polonia es la sopa del *verano*."
+    },
+    {
+     "id": "s10b",
+     "tipo": "cta",
+     "txt": "*Guárdalo* para el próximo día de calor."
+    },
+    {
+     "id": "s10c",
+     "tipo": "pregunta",
+     "txt": "¿Con ajo o sin *ajo*? Te leo."
+    }
+   ]
+  }
+ ],
+ "cocina": "Comidas naturales",
+ "variante": "Sopas y cremas"
+}

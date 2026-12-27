@@ -1,0 +1,198 @@
+{
+ "titulo": "Cranachan: postre escocés de avena tostada, frambuesas y miel",
+ "remate": "Al tostarla, la avena del desayuno se vuelve crujiente y sabe a nuez: eso la convierte en postre de fiesta.",
+ "redes": {
+  "titulo": "En Escocia tuestan la avena del desayuno… y la vuelven postre",
+  "descripcion": "Es el cranachan, el postre escocés de la cosecha, en versión ligera con yogur y sin alcohol. Lleva avena tostada, frambuesas y miel en capas dentro de un vaso. No le des miel a menores de 1 año.",
+  "hashtags": "#postresano #recetasaludable #avena #frambuesas #postresinhorno #recetasfaciles #yogur #comidasana #postrecasero #escocia"
+ },
+ "origen": "Escocia",
+ "caliente": false,
+ "plato": "bowl",
+ "colorPlato": "#D94A6A",
+ "dato": "La avena aporta fibra que ayuda al tránsito intestinal, y el yogur aporta calcio para los huesos.",
+ "ingredientes": [
+  {
+   "nombre": "avena en hojuelas",
+   "tipo": "bol"
+  },
+  {
+   "nombre": "frambuesas",
+   "tipo": "bol"
+  },
+  {
+   "nombre": "yogur natural espeso",
+   "tipo": "yogur"
+  },
+  {
+   "nombre": "miel",
+   "tipo": "miel"
+  }
+ ],
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "accion": "DR. Salud a cámara con el vaso de capas blanca, roja y dorada en la encimera.",
+   "lineas": [
+    {
+     "id": "s01a",
+     "tipo": "gancho",
+     "txt": "En Escocia tuestan la *avena* del desayuno… y la vuelven *postre* de fiesta."
+    },
+    {
+     "id": "s01b",
+     "tipo": "dato",
+     "txt": "Y tu *intestino* y tus *huesos* salen ganando."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "INGREDIENTES",
+   "accion": "Sobre la encimera salen el bol de avena, el bol de frambuesas, el yogur y el tarro de miel.",
+   "lineas": [
+    {
+     "id": "s02a",
+     "tipo": "ingredientes",
+     "txt": "Cuatro cosas… y el *secreto* está en la sartén."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "PASO 1",
+   "accion": "La avena cae en la sartén sobre la hornilla encendida y pasa de beige a dorado; sale el chip «3 MIN».",
+   "lineas": [
+    {
+     "id": "s03a",
+     "tipo": "paso",
+     "txt": "Tuesta la *avena* en la sartén hasta que dore."
+    },
+    {
+     "id": "s03b",
+     "tipo": "paso",
+     "txt": "Huele a *galleta*."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "PASO 2",
+   "accion": "En un bol de vidrio, la mitad de las frambuesas se aplasta en un puré rojo; sale el chip «½ DE LAS FRAMBUESAS».",
+   "lineas": [
+    {
+     "id": "s04a",
+     "tipo": "paso",
+     "txt": "Aplasta la *mitad* de las frambuesas."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "PASO 3",
+   "accion": "En un bol de vidrio con yogur blanco cae un hilo de miel y se mezcla; sale el chip «1 CUCHARADA DE MIEL».",
+   "lineas": [
+    {
+     "id": "s05a",
+     "tipo": "paso",
+     "txt": "Mezcla el *yogur* con una cucharada de *miel*."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "PASO 4",
+   "accion": "Dentro de un vaso alto caen capas de yogur, de puré de frambuesa y de avena dorada, y se ven a través del vidrio; sale el chip «3 CAPAS».",
+   "lineas": [
+    {
+     "id": "s06a",
+     "tipo": "paso",
+     "txt": "Pon capas de yogur, frambuesas y *avena* en un vaso."
+    },
+    {
+     "id": "s06b",
+     "tipo": "paso",
+     "txt": "Blanco, rojo y *dorado*, como la cosecha."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "PASO 5",
+   "accion": "Encima del vaso caen frambuesas enteras y aparece el anillo de listo.",
+   "lineas": [
+    {
+     "id": "s07a",
+     "tipo": "paso",
+     "txt": "Corona con frambuesas enteras, y *listo*."
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "titulo": "BENEFICIO",
+   "organo": "intestino",
+   "nutriente": "fibra",
+   "efecto": "ayuda al tránsito intestinal",
+   "alimento": "bol",
+   "lineas": [
+    {
+     "id": "s08a",
+     "tipo": "beneficio",
+     "txt": "Tu *intestino* necesita fibra para moverse a su ritmo."
+    },
+    {
+     "id": "s08b",
+     "tipo": "beneficio",
+     "txt": "Y unos 40 gramos de *avena* le dan 4 de *fibra*.",
+     "tts": "Y unos cuarenta gramos de avena le dan cuatro de fibra."
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "titulo": "BENEFICIO",
+   "organo": "huesos",
+   "nutriente": "calcio",
+   "efecto": "necesario para huesos normales",
+   "alimento": "yogur",
+   "lineas": [
+    {
+     "id": "s09a",
+     "tipo": "beneficio",
+     "txt": "Mientras, tus *huesos* piden calcio cada día."
+    },
+    {
+     "id": "s09b",
+     "tipo": "beneficio",
+     "txt": "Y el *calcio* del yogur es necesario para mantenerlos."
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "titulo": "CIERRE",
+   "accion": "DR. Salud a cámara con el vaso de cranachan terminado.",
+   "lineas": [
+    {
+     "id": "s10a",
+     "tipo": "cierre",
+     "txt": "Tostarla la vuelve *crujiente* y con sabor a nuez: eso es fiesta."
+    },
+    {
+     "id": "s10b",
+     "tipo": "cta",
+     "txt": "*Guárdalo* para tu próxima cena con invitados."
+    },
+    {
+     "id": "s10c",
+     "tipo": "pregunta",
+     "txt": "¿Con miel o sin *miel*? Te leo."
+    }
+   ]
+  }
+ ],
+ "cocina": "Postres naturales",
+ "variante": "Con avena"
+}

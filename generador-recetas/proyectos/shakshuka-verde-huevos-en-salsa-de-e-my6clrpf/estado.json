@@ -1,0 +1,69 @@
+{
+ "titulo": "Shakshuka verde: huevos en salsa de espinaca",
+ "plato": "huevos",
+ "cocina": "Comidas naturales",
+ "duracion": 50,
+ "idea": {
+  "titulo": "Shakshuka verde: huevos en salsa de espinaca",
+  "origen": "Variante moderna del shakshuka del norte de África e Israel",
+  "cocina": "Sangre y músculos",
+  "rareza": 3,
+  "gancho": "El shakshuka de siempre es rojo; este es verde intenso y los huevos se cuajan dentro de la salsa",
+  "dato": "El huevo aporta proteína para los músculos y la espinaca aporta hierro para la sangre.",
+  "plato": "huevos",
+  "color": "#4E8A3A",
+  "utensilios": [
+   "sarten",
+   "tabla"
+  ],
+  "ingredientes": [
+   {
+    "nombre": "espinaca",
+    "tipo": "bol",
+    "color": "#3F7D2E"
+   },
+   {
+    "nombre": "huevos",
+    "tipo": "bol",
+    "color": "#F2E6C8"
+   },
+   {
+    "nombre": "ajo",
+    "tipo": "ajo"
+   },
+   {
+    "nombre": "cebolla",
+    "tipo": "cebolla"
+   },
+   {
+    "nombre": "comino",
+    "tipo": "frasco",
+    "color": "#A0662B"
+   },
+   {
+    "nombre": "limón",
+    "tipo": "limon"
+   }
+  ],
+  "pasos": [
+   "Sofríe la cebolla y el ajo picados.",
+   "Añade la espinaca y deja que se ablande.",
+   "Echa una pizca de comino.",
+   "Abre huecos y casca los huevos.",
+   "Tapa 5 minutos, un chorrito de limón y listo."
+  ],
+  "magia": "La espinaca se encoge a la mitad y los huevos blancos se cuajan sobre el verde",
+  "nota": "Cocina bien el huevo si hay embarazo o niños pequeños."
+ },
+ "textoFijo": null,
+ "redes": {
+  "titulo": "Una montaña de espinaca cabe en una sartén… y desaparece",
+  "descripcion": "El shakshuka de siempre es rojo, pero este es verde intenso y los huevos se cuajan dentro de la salsa. Y el chorrito de limón del final tiene su motivo.",
+  "hashtags": "#shakshuka #recetasaludable #espinaca #huevos #desayunosano #comidasana #recetasfaciles #cocinacasera #hierro #recetasnaturales"
+ },
+ "creadoGuion": "2026-12-27T21:16:17.668Z",
+ "voz": "kokoro",
+ "duracionReal": 43,
+ "video": "video.mp4",
+ "creado": "2026-12-27T21:48:46.349Z"
+}

@@ -1,0 +1,69 @@
+{
+ "titulo": "Chłodnik: sopa fría rosa de remolacha y pepino",
+ "plato": "sopa",
+ "cocina": "Comidas naturales",
+ "duracion": 50,
+ "idea": {
+  "titulo": "Chłodnik: sopa fría rosa de remolacha y pepino",
+  "origen": "Polonia y Lituania",
+  "cocina": "Corazón y presión",
+  "rareza": 5,
+  "gancho": "Una sopa rosa chicle, fría y con yogur: «¿eso se come?»",
+  "dato": "La remolacha aporta potasio y folato, que ayudan al corazón y a la sangre.",
+  "plato": "sopa",
+  "color": "#E0528F",
+  "utensilios": [
+   "olla",
+   "licuadora",
+   "cuenco"
+  ],
+  "ingredientes": [
+   {
+    "nombre": "remolacha cocida",
+    "tipo": "bol",
+    "color": "#8E1F4A"
+   },
+   {
+    "nombre": "pepino",
+    "tipo": "pepino"
+   },
+   {
+    "nombre": "yogur natural",
+    "tipo": "yogur"
+   },
+   {
+    "nombre": "ajo",
+    "tipo": "ajo"
+   },
+   {
+    "nombre": "eneldo",
+    "tipo": "bol",
+    "color": "#6FA34A"
+   },
+   {
+    "nombre": "limón",
+    "tipo": "limon"
+   }
+  ],
+  "pasos": [
+   "Ralla la remolacha cocida en el bol.",
+   "Añade el pepino en cubitos.",
+   "Echa el yogur y el ajo picado.",
+   "Exprime el limón y pon el eneldo.",
+   "Remueve hasta que se ponga rosa, y listo."
+  ],
+  "magia": "Al remover, el yogur blanco se vuelve rosa intenso de golpe.",
+  "nota": "La remolacha puede teñir de rojo la orina; es normal. Con anticoagulantes, consulta antes de comer mucho ajo crudo."
+ },
+ "textoFijo": null,
+ "redes": {
+  "titulo": "Una sopa rosa chicle, helada y con yogur… ¿eso se come?",
+  "descripcion": "En Polonia y Lituania la toman helada en pleno verano. Remolacha, pepino, yogur y eneldo: el yogur blanco se vuelve rosa de golpe al remover. Se prepara en minutos y sin fuego.",
+  "hashtags": "#recetasnaturales #sopafria #remolacha #chlodnik #recetasfaciles #comidasana #cocinapolaca #pepino #yogur #recetasdeverano #comidasaludable"
+ },
+ "creadoGuion": "2026-12-27T21:16:56.125Z",
+ "voz": "kokoro",
+ "duracionReal": 42.7,
+ "video": "video.mp4",
+ "creado": "2026-12-27T21:59:56.741Z"
+}

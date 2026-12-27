@@ -1,0 +1,207 @@
+{
+ "titulo": "Shakshuka verde: huevos en salsa de espinaca",
+ "remate": "El limón no es decoración: su vitamina C ayuda a aprovechar el hierro de la espinaca, que solo cuesta absorber.",
+ "redes": {
+  "titulo": "Una montaña de espinaca cabe en una sartén… y desaparece",
+  "descripcion": "El shakshuka de siempre es rojo, pero este es verde intenso y los huevos se cuajan dentro de la salsa. Y el chorrito de limón del final tiene su motivo.",
+  "hashtags": "#shakshuka #recetasaludable #espinaca #huevos #desayunosano #comidasana #recetasfaciles #cocinacasera #hierro #recetasnaturales"
+ },
+ "origen": "Norte de África e Israel (variante moderna)",
+ "caliente": true,
+ "plato": "huevos",
+ "colorPlato": "#4E8A3A",
+ "dato": "El huevo aporta proteína para los músculos y la espinaca aporta hierro para la sangre.",
+ "ingredientes": [
+  {
+   "nombre": "espinaca",
+   "tipo": "bol"
+  },
+  {
+   "nombre": "huevos",
+   "tipo": "bol"
+  },
+  {
+   "nombre": "ajo",
+   "tipo": "ajo"
+  },
+  {
+   "nombre": "cebolla",
+   "tipo": "cebolla"
+  },
+  {
+   "nombre": "comino",
+   "tipo": "frasco"
+  },
+  {
+   "nombre": "limón",
+   "tipo": "limon"
+  }
+ ],
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "accion": "DR. Salud a cámara con la sartén de shakshuka verde terminada en la encimera.",
+   "lineas": [
+    {
+     "id": "s01a",
+     "tipo": "gancho",
+     "txt": "Una *montaña* de espinaca cabe en una sartén… y *desaparece*."
+    },
+    {
+     "id": "s01b",
+     "tipo": "dato",
+     "txt": "Y en juego están tu *sangre* y tus *músculos*."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "INGREDIENTES",
+   "accion": "Espinaca, huevos, ajo, cebolla, comino y limón entran de pie sobre la encimera en dos tandas.",
+   "lineas": [
+    {
+     "id": "s02a",
+     "tipo": "ingredientes",
+     "txt": "Seis cosas, pero el *truco* está en la *última*."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "PASO 1",
+   "accion": "Sartén en la hornilla encendida; la cebolla y el ajo picados caen dentro y chisporrotean, sale el chip «1 CEBOLLA Y 2 AJOS».",
+   "lineas": [
+    {
+     "id": "s03a",
+     "tipo": "paso",
+     "txt": "Sofríe la *cebolla* y el *ajo* picados."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "PASO 2",
+   "accion": "Una montaña de espinaca cae en la sartén y se va encogiendo a la mitad mientras pasa a verde intenso; chip «2 PUÑADOS DE ESPINACA».",
+   "lineas": [
+    {
+     "id": "s04a",
+     "tipo": "paso",
+     "txt": "Añade la *espinaca* y deja que se ablande."
+    },
+    {
+     "id": "s04b",
+     "tipo": "paso",
+     "txt": "Mira: se *encoge* a la mitad."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "PASO 3",
+   "accion": "Primer plano de la sartén: una cucharita vacía comino sobre la salsa verde; chip «1 PIZCA DE COMINO».",
+   "lineas": [
+    {
+     "id": "s05a",
+     "tipo": "paso",
+     "txt": "Una pizca de *comino*."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "PASO 4",
+   "accion": "Se abren huecos en la salsa verde y caen los huevos, que se quedan blancos sobre el verde; chip «4 HUEVOS».",
+   "lineas": [
+    {
+     "id": "s06a",
+     "tipo": "paso",
+     "txt": "Abre huecos y casca los *huevos*."
+    },
+    {
+     "id": "s06b",
+     "tipo": "paso",
+     "txt": "Que se cuajen *dentro* del verde."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "PASO 5",
+   "accion": "La sartén se tapa con chip de tiempo «5 MIN» con barra; se destapa con los huevos cuajados, cae un chorrito de limón y sale Listo.",
+   "lineas": [
+    {
+     "id": "s07a",
+     "tipo": "paso",
+     "txt": "Tapa *5 minutos*, un chorrito de limón y *listo*.",
+     "tts": "Tapa cinco minutos, un chorrito de limón y listo."
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "titulo": "BENEFICIO",
+   "organo": "musculo",
+   "nutriente": "proteína",
+   "efecto": "ayuda a mantener la masa muscular",
+   "alimento": "huevo",
+   "lineas": [
+    {
+     "id": "s08a",
+     "tipo": "beneficio",
+     "txt": "Tus *músculos* se desgastan cada día."
+    },
+    {
+     "id": "s08b",
+     "tipo": "beneficio",
+     "txt": "Y cada *huevo* trae unos 6 gramos de *proteína*.",
+     "tts": "Y cada huevo trae unos seis gramos de proteína."
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "titulo": "BENEFICIO",
+   "organo": "sangre",
+   "nutriente": "hierro",
+   "efecto": "ayuda a formar glóbulos rojos",
+   "alimento": "bol",
+   "lineas": [
+    {
+     "id": "s09a",
+     "tipo": "beneficio",
+     "txt": "Tu *sangre* necesita *hierro* para llevar oxígeno."
+    },
+    {
+     "id": "s09b",
+     "tipo": "beneficio",
+     "txt": "La espinaca lo trae… pero el de las verduras *cuesta* absorberlo."
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "titulo": "CIERRE",
+   "accion": "DR. Salud a cámara con la shakshuka verde humeante y medio limón al lado.",
+   "lineas": [
+    {
+     "id": "s10a",
+     "tipo": "cierre",
+     "txt": "Por eso el *limón* va al final: su vitamina C ayuda a absorber ese *hierro*."
+    },
+    {
+     "id": "s10b",
+     "tipo": "cta",
+     "txt": "*Guárdalo* y mándaselo a quien no come *verduras*."
+    },
+    {
+     "id": "s10c",
+     "tipo": "pregunta",
+     "txt": "¿Con pan o *sin pan*? Te leo."
+    }
+   ]
+  }
+ ],
+ "cocina": "Comidas naturales",
+ "variante": "Almuerzos rápidos"
+}
