@@ -1,0 +1,205 @@
+{
+ "titulo": "Changua: sopa de leche con huevo",
+ "remate": "El secreto está en el fondo: rompes la yema y el pan se bebe la sopa. Por eso el huevo cae entero en la leche.",
+ "redes": {
+  "titulo": "¿Huevo crudo en leche caliente? En Bogotá es desayuno",
+  "descripcion": "La changua es la sopa de leche con huevo, cebolla y cilantro que se toma por tradición en los Andes colombianos. Se hace en una sola olla y el pan del fondo es la mejor parte. Contiene leche, huevo y gluten; para embarazadas, niños pequeños y mayores, deja el huevo bien cuajado.",
+  "hashtags": "#changua #recetascolombianas #desayunocolombiano #comidacasera #sopadeleche #recetasconhuevo #desayunosaludable #recetasfaciles #cocinatradicional #Bogota #Boyaca"
+ },
+ "origen": "Colombia",
+ "caliente": true,
+ "plato": "sopa",
+ "colorPlato": "#F6EFD9",
+ "dato": "La leche aporta calcio, un mineral necesario para mantener los huesos normales.",
+ "ingredientes": [
+  {
+   "nombre": "leche",
+   "tipo": "leche"
+  },
+  {
+   "nombre": "huevos",
+   "tipo": "huevo"
+  },
+  {
+   "nombre": "cebolla larga",
+   "tipo": "cebolla"
+  },
+  {
+   "nombre": "cilantro",
+   "tipo": "cilantro"
+  },
+  {
+   "nombre": "pan tostado",
+   "tipo": "pan"
+  },
+  {
+   "nombre": "sal",
+   "tipo": "sal"
+  }
+ ],
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "accion": "DR. Salud habla a cámara en su cocina con un cuenco de changua humeante en la encimera.",
+   "lineas": [
+    {
+     "id": "s01a",
+     "tipo": "gancho",
+     "txt": "Un huevo *crudo* cae en leche caliente… y en Bogotá lo llaman *desayuno*."
+    },
+    {
+     "id": "s01b",
+     "tipo": "dato",
+     "txt": "Y tus *huesos* tienen algo que ganar."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "INGREDIENTES",
+   "accion": "Leche, huevos, cebolla larga y cilantro entran uno tras otro de pie sobre la encimera; al final entran el pan tostado y la sal.",
+   "lineas": [
+    {
+     "id": "s02a",
+     "tipo": "ingredientes",
+     "txt": "Leche, huevos, cebolla, cilantro… y un *pan* que guarda el *secreto*."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "PASO 1",
+   "accion": "Una jarra vierte leche y luego agua en la olla de barro sobre la hornilla encendida, con la etiqueta «1 TAZA DE LECHE» y después «1 TAZA DE AGUA»; la leche empieza a subir y a humear.",
+   "lineas": [
+    {
+     "id": "s03a",
+     "tipo": "paso",
+     "txt": "Calienta una taza de *leche* con una de agua."
+    },
+    {
+     "id": "s03b",
+     "tipo": "paso",
+     "txt": "Pero ojo: si hierve fuerte, se *derrama*."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "PASO 2",
+   "accion": "Caen rodajas de cebolla larga dentro de la olla y se quedan flotando en la leche; una cucharita echa la sal, con la etiqueta «1 PIZCA DE SAL».",
+   "lineas": [
+    {
+     "id": "s04a",
+     "tipo": "paso",
+     "txt": "Añade *cebolla* picada y una pizca de sal."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "PASO 3",
+   "accion": "Dos huevos se abren sobre la olla y caen enteros en la leche blanca, con las yemas doradas visibles por la ventana y la etiqueta «2 HUEVOS».",
+   "lineas": [
+    {
+     "id": "s05a",
+     "tipo": "paso",
+     "txt": "Casca dos *huevos* dentro."
+    },
+    {
+     "id": "s05b",
+     "tipo": "paso",
+     "txt": "Si rompes la *yema*, pierdes el final."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "PASO 4",
+   "accion": "Primer plano de la ventana de la olla a fuego suave: la clara se vuelve blanca alrededor de la yema, con la etiqueta «4 MIN» y su barra de tiempo.",
+   "lineas": [
+    {
+     "id": "s06a",
+     "tipo": "paso",
+     "txt": "Cocínalos *cuatro* minutos a fuego suave."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "PASO 5",
+   "accion": "Un cuenco de pie en la encimera con pan tostado en el fondo recibe la sopa y los huevos; encima caen hojas de cilantro, con la etiqueta «CILANTRO FRESCO» y el brillo de listo.",
+   "lineas": [
+    {
+     "id": "s07a",
+     "tipo": "paso",
+     "txt": "Sirve sobre el *pan*, corona con cilantro… y *listo*."
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "titulo": "BENEFICIO",
+   "organo": "huesos",
+   "nutriente": "calcio",
+   "efecto": "ayuda a mantener huesos normales",
+   "alimento": "leche",
+   "lineas": [
+    {
+     "id": "s08a",
+     "tipo": "beneficio",
+     "txt": "Tus *huesos* necesitan calcio todos los días."
+    },
+    {
+     "id": "s08b",
+     "tipo": "beneficio",
+     "txt": "El *calcio* de la leche ayuda a mantenerlos."
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "titulo": "BENEFICIO",
+   "organo": "musculo",
+   "nutriente": "proteína",
+   "efecto": "ayuda a mantener el músculo",
+   "alimento": "huevo",
+   "lineas": [
+    {
+     "id": "s09a",
+     "tipo": "beneficio",
+     "txt": "Pero tus *músculos* piden otra cosa: *proteína*."
+    },
+    {
+     "id": "s09b",
+     "tipo": "beneficio",
+     "txt": "Cada *huevo* les lleva unos seis gramos."
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "titulo": "CIERRE",
+   "accion": "DR. Salud otra vez a cámara con el cuenco de changua terminado, humeante y con cilantro.",
+   "lineas": [
+    {
+     "id": "s10a",
+     "tipo": "cierre",
+     "txt": "El secreto: rompes la *yema* y el pan se *bebe* la sopa."
+    },
+    {
+     "id": "s10b",
+     "tipo": "cta",
+     "txt": "*Guárdalo* para tu próximo desayuno con *frío*."
+    },
+    {
+     "id": "s10c",
+     "tipo": "pregunta",
+     "txt": "¿Con cilantro o *sin cilantro*?"
+    }
+   ]
+  }
+ ],
+ "cocina": "Comidas naturales",
+ "variante": "Cenas ligeras"
+}

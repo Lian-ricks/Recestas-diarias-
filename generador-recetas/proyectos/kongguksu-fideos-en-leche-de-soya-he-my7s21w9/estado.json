@@ -1,0 +1,66 @@
+{
+ "titulo": "Kongguksu: fideos en leche de soya helada",
+ "plato": "pasta",
+ "cocina": "Comidas naturales",
+ "duracion": 50,
+ "idea": {
+  "titulo": "Kongguksu: fideos en leche de soya helada",
+  "origen": "Corea del Sur, plato típico del verano",
+  "cocina": "Músculos y energía",
+  "rareza": 5,
+  "gancho": "Parece un tazón de leche con fideos y hielo, pero es una comida salada que en Corea esperan todo el verano",
+  "dato": "La soya aporta proteína completa, que ayuda a mantener tus músculos",
+  "plato": "pasta",
+  "color": "#F3E9CF",
+  "utensilios": [
+   "licuadora",
+   "olla",
+   "bol"
+  ],
+  "ingredientes": [
+   {
+    "nombre": "soya cocida",
+    "tipo": "bol",
+    "color": "#E3C98A"
+   },
+   {
+    "nombre": "fideos de trigo",
+    "tipo": "bol",
+    "color": "#F2E3BC"
+   },
+   {
+    "nombre": "pepino",
+    "tipo": "pepino"
+   },
+   {
+    "nombre": "ajonjolí",
+    "tipo": "frasco",
+    "color": "#E9D5A1"
+   },
+   {
+    "nombre": "sal",
+    "tipo": "sal"
+   }
+  ],
+  "pasos": [
+   "Licúa una taza de soya bien cocida con dos tazas de agua fría.",
+   "Agrega una cucharada de ajonjolí y licúa hasta que quede cremoso.",
+   "Cuece los fideos y enjuágalos con agua fría.",
+   "Sirve los fideos y vierte la crema helada.",
+   "Corona con pepino en tiras, hielo y una pizca de sal."
+  ],
+  "magia": "El chorro blanco y espeso cae sobre los fideos y los cubre, con los hielos flotando",
+  "nota": "La soya debe estar totalmente cocida, nunca cruda. Contiene soya, trigo y ajonjolí, alérgenos comunes."
+ },
+ "textoFijo": null,
+ "redes": {
+  "titulo": "Fideos con hielo, crema blanca… ¿y sal? Así se come en Corea",
+  "descripcion": "Parece un postre, pero es kongguksu: fideos en crema helada de soya, un clásico salado del verano coreano. Se hace con licuadora, olla y un bol. Usa la soya siempre bien cocida y ten en cuenta que lleva soya, trigo y ajonjolí, alérgenos comunes.",
+  "hashtags": "#kongguksu #comidacoreana #recetasaludable #recetasfaciles #soya #fideos #recetasdeverano #comidanatural #proteinavegetal #cocinacasera"
+ },
+ "creadoGuion": "2026-12-28T21:16:37.785Z",
+ "voz": "kokoro",
+ "duracionReal": 40.9,
+ "video": "video.mp4",
+ "creado": "2026-12-28T21:53:18.741Z"
+}

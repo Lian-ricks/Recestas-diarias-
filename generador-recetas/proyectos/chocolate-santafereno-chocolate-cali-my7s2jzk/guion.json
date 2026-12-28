@@ -1,0 +1,199 @@
+{
+ "titulo": "Chocolate santafereño: chocolate caliente con queso adentro",
+ "remate": "El queso va adentro porque el calor lo vuelve hilos y su toque de sal equilibra lo dulce: primero se bebe y luego se come con cuchara.",
+ "redes": {
+  "titulo": "¿Queso dentro del chocolate caliente? En Bogotá tiene todo el sentido",
+  "descripcion": "Así se prepara el chocolate santafereño, la merienda bogotana que se bebe y se come con cuchara. Leche, canela, chocolate de mesa y un queso que se derrite en hilos. Contiene lácteos; si cuidas el azúcar, elige un chocolate con más cacao.",
+  "hashtags": "#chocolatesantafereño #chocolatecaliente #chocolateconqueso #recetascolombianas #bogota #colombia #merienda #recetasfaciles #recetascaseras #cocinatradicional"
+ },
+ "origen": "Bogotá, Colombia",
+ "caliente": true,
+ "plato": "sopa",
+ "colorPlato": "#6B3E26",
+ "dato": "Huesos: la leche y el queso aportan calcio, el mineral que ayuda a mantenerlos fuertes.",
+ "ingredientes": [
+  {
+   "nombre": "leche",
+   "tipo": "leche"
+  },
+  {
+   "nombre": "chocolate de mesa",
+   "tipo": "bol",
+   "color": "#4A2618"
+  },
+  {
+   "nombre": "canela",
+   "tipo": "frasco",
+   "color": "#A65E2E"
+  },
+  {
+   "nombre": "queso fresco que funda",
+   "tipo": "queso"
+  }
+ ],
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "accion": "DR. Salud a cámara en su cocina, con una taza humeante de chocolate en la encimera y cubos de queso al lado.",
+   "lineas": [
+    {
+     "id": "s01a",
+     "tipo": "gancho",
+     "txt": "En Bogotá hunden *queso* en el chocolate caliente… a propósito."
+    },
+    {
+     "id": "s01b",
+     "tipo": "dato",
+     "txt": "Y tus *huesos* tienen algo que ganar en esa taza."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "INGREDIENTES",
+   "accion": "Sobre la encimera entran uno tras otro, grandes y de pie, la leche, el chocolate de mesa, la canela y el queso, que entra al final.",
+   "lineas": [
+    {
+     "id": "s02a",
+     "tipo": "ingredientes",
+     "txt": "Son cuatro ingredientes, y uno parece un *error*."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "PASO 1",
+   "accion": "Olla de barro en la hornilla encendida: una jarra vierte la leche, cae una rama de canela y sale la etiqueta «2 TAZAS DE LECHE».",
+   "lineas": [
+    {
+     "id": "s03a",
+     "tipo": "paso",
+     "txt": "Calienta dos tazas de *leche* con canela."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "PASO 2",
+   "accion": "Trozos de chocolate caen en la olla, la leche pasa de blanca a marrón y sale la etiqueta «60 G DE CHOCOLATE».",
+   "lineas": [
+    {
+     "id": "s04a",
+     "tipo": "paso",
+     "txt": "Agrega sesenta gramos de *chocolate* de mesa."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "PASO 3",
+   "accion": "Un batidor gira dentro de la olla, el chocolate se arremolina y sube una capa de espuma, con la etiqueta «HASTA HACER ESPUMA».",
+   "lineas": [
+    {
+     "id": "s05a",
+     "tipo": "paso",
+     "txt": "Bate fuerte hasta que haga *espuma*."
+    },
+    {
+     "id": "s05b",
+     "tipo": "paso",
+     "txt": "Pero todavía falta lo más *raro*."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "PASO 4",
+   "accion": "Una taza vacía de pie en la encimera: caen cubos de queso, se quedan en el fondo y sale la etiqueta «CUBOS DE QUESO».",
+   "lineas": [
+    {
+     "id": "s06a",
+     "tipo": "paso",
+     "txt": "Pon cubos de *queso* en la taza vacía."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "PASO 5",
+   "accion": "Una jarra vierte el chocolate humeante sobre el queso hasta llenar la taza; sale la etiqueta «1 MIN» con barra y al final el brillo de listo.",
+   "lineas": [
+    {
+     "id": "s07a",
+     "tipo": "paso",
+     "txt": "Sirve el chocolate encima… y no lo *toques*."
+    },
+    {
+     "id": "s07b",
+     "tipo": "paso",
+     "txt": "Espera un minuto… y *listo*."
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "titulo": "BENEFICIO",
+   "organo": "huesos",
+   "nutriente": "calcio",
+   "efecto": "ayuda a mantener tus huesos",
+   "alimento": "leche",
+   "lineas": [
+    {
+     "id": "s08a",
+     "tipo": "beneficio",
+     "txt": "Mientras tanto, tus *huesos* te sostienen todo el día."
+    },
+    {
+     "id": "s08b",
+     "tipo": "beneficio",
+     "txt": "Y el *calcio* de la leche y el queso ayuda a mantenerlos fuertes."
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "titulo": "BENEFICIO",
+   "organo": "musculo",
+   "nutriente": "proteína",
+   "efecto": "ayuda a mantener el músculo",
+   "alimento": "queso",
+   "lineas": [
+    {
+     "id": "s09a",
+     "tipo": "beneficio",
+     "txt": "Pero tus *músculos* también piden su parte."
+    },
+    {
+     "id": "s09b",
+     "tipo": "beneficio",
+     "txt": "La *proteína* del queso ayuda a mantenerlos."
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "titulo": "CIERRE",
+   "accion": "DR. Salud a cámara con la taza terminada: la cuchara sube del chocolate con el queso derretido haciendo hilos.",
+   "lineas": [
+    {
+     "id": "s10a",
+     "tipo": "cierre",
+     "txt": "¿Y por qué adentro? El calor lo vuelve *hilos*, y su sal equilibra lo *dulce*."
+    },
+    {
+     "id": "s10b",
+     "tipo": "cta",
+     "txt": "*Guárdalo* para tu próxima tarde de *lluvia*."
+    },
+    {
+     "id": "s10c",
+     "tipo": "pregunta",
+     "txt": "¿Con queso o *sin queso*?"
+    }
+   ]
+  }
+ ],
+ "cocina": "Postres naturales",
+ "variante": "Con cacao"
+}

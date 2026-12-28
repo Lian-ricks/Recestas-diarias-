@@ -1,0 +1,61 @@
+{
+ "titulo": "Chocolate santafereño: chocolate caliente con queso adentro",
+ "plato": "sopa",
+ "cocina": "Postres naturales",
+ "duracion": 50,
+ "idea": {
+  "titulo": "Chocolate santafereño: chocolate caliente con queso adentro",
+  "origen": "Bogotá, Colombia",
+  "cocina": "Huesos: calcio",
+  "rareza": 5,
+  "gancho": "¿Queso dentro del chocolate caliente? En Bogotá es la merienda de toda la vida, y el queso se come con cuchara.",
+  "dato": "Huesos: la leche y el queso aportan calcio, el mineral que ayuda a mantenerlos fuertes.",
+  "plato": "sopa",
+  "color": "#6B3E26",
+  "utensilios": [
+   "olla",
+   "taza"
+  ],
+  "ingredientes": [
+   {
+    "nombre": "leche",
+    "tipo": "leche"
+   },
+   {
+    "nombre": "chocolate de mesa",
+    "tipo": "bol",
+    "color": "#4A2618"
+   },
+   {
+    "nombre": "canela",
+    "tipo": "frasco",
+    "color": "#A65E2E"
+   },
+   {
+    "nombre": "queso fresco que funda",
+    "tipo": "bol",
+    "color": "#FFF3D6"
+   }
+  ],
+  "pasos": [
+   "Calienta 2 tazas de leche con canela.",
+   "Agrega 60 gramos de chocolate de mesa.",
+   "Bate fuerte hasta que haga espuma.",
+   "Pon cubos de queso en la taza.",
+   "Sirve el chocolate encima y espera 1 minuto."
+  ],
+  "magia": "La cuchara sube del chocolate con el queso derretido haciendo hilos.",
+  "nota": "Contiene lácteos. Muchos chocolates de mesa ya traen azúcar: elige uno con más cacao si cuidas el azúcar."
+ },
+ "textoFijo": null,
+ "redes": {
+  "titulo": "¿Queso dentro del chocolate caliente? En Bogotá tiene todo el sentido",
+  "descripcion": "Así se prepara el chocolate santafereño, la merienda bogotana que se bebe y se come con cuchara. Leche, canela, chocolate de mesa y un queso que se derrite en hilos. Contiene lácteos; si cuidas el azúcar, elige un chocolate con más cacao.",
+  "hashtags": "#chocolatesantafereño #chocolatecaliente #chocolateconqueso #recetascolombianas #bogota #colombia #merienda #recetasfaciles #recetascaseras #cocinatradicional"
+ },
+ "creadoGuion": "2026-12-28T21:17:01.235Z",
+ "voz": "kokoro",
+ "duracionReal": 44.4,
+ "video": "video.mp4",
+ "creado": "2026-12-28T22:02:07.916Z"
+}

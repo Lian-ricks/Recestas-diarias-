@@ -8,7 +8,9 @@
     "1fpubWFFnMkUV-UWysSBNr3iCsGROAwm1",
     "1YBT9l3HlhuFW5fWD62qY871E_fJYs3Rq",
     "1JzxLAYsknrFkt_taVCPd6NsQvBwV_viw",
-    "1S9-emQVqf0G_dyZ8HWRWbhaRKQDmRefL"
+    "1S9-emQVqf0G_dyZ8HWRWbhaRKQDmRefL",
+    "1BroIHq8tSnH4pz1uHEaY0cBvEdvKBJJ9",
+    "18qXeWcwbWFglch2lCHpalmH6o6XgSnrt"
   ],
   "titulos": [
     "Agua de limón, ajo y canela",
@@ -34,7 +36,12 @@
     "Té de semilla de aguacate, canela y jamaica",
     "Shakshuka verde: huevos en salsa de espinaca",
     "Chłodnik: sopa fría rosa de remolacha y pepino",
-    "Cranachan: postre escocés de avena tostada, frambuesas y miel"
+    "Cranachan: postre escocés de avena tostada, frambuesas y miel",
+    "Batido de manzana verde, avena y chía",
+    "Infusión de cebolla morada, jengibre y limón",
+    "Changua: sopa de leche con huevo",
+    "Kongguksu: fideos en leche de soya helada",
+    "Chocolate santafereño: chocolate caliente con queso adentro"
   ],
   "lotes": [
     {
@@ -56,6 +63,10 @@
     {
       "fecha": "2026-12-27",
       "carpeta": "12yyZ4o5BmCoeWQXvyObzeWPgXaAUfMQb"
+    },
+    {
+      "fecha": "2026-12-28",
+      "carpeta": "1QZ6a89wfhS097p-xDis6hlbdyRWeK4mQ"
     }
   ]
 }

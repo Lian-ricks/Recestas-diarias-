@@ -1,0 +1,296 @@
+{
+ "titulo": "Batido de manzana verde, avena y chía",
+ "origen": "Batido casero popular en Latinoamérica",
+ "plato": "bebida",
+ "colorPlato": "#C9D59A",
+ "caliente": false,
+ "dato": "La avena aporta betaglucanos, una fibra que ayuda a mantener el colesterol normal.",
+ "ingredientes": [
+  {
+   "nombre": "Manzana verde",
+   "tipo": "bol",
+   "color": "#8CBF3F"
+  },
+  {
+   "nombre": "Plátano",
+   "tipo": "platano"
+  },
+  {
+   "nombre": "Avena",
+   "tipo": "bol",
+   "color": "#E3CFA4"
+  },
+  {
+   "nombre": "Chía",
+   "tipo": "bol",
+   "color": "#4A4540"
+  },
+  {
+   "nombre": "Leche vegetal",
+   "tipo": "leche"
+  },
+  {
+   "nombre": "Agua",
+   "tipo": "frasco",
+   "color": "#BFE3F2"
+  }
+ ],
+ "redes": {
+  "titulo": "Batido de manzana verde, avena y chía en 1 minuto",
+  "descripcion": "Manzana verde, plátano, avena remojada y chía en un batido cremoso y fácil de preparar. La avena aporta fibra y el plátano, potasio. Guárdalo para tu desayuno y cuéntame desde qué ciudad nos ves.",
+  "hashtags": "#batidonatural #manzanaverde #chia #avena #platano #desayunosaludable #recetasfaciles #recetasnaturales #batidoscaseros #comidasana"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "accion": "DR. Salud habla a cámara en su cocina con el batido verde claro en la encimera; al final la cámara entra al vaso.",
+   "lineas": [
+    {
+     "id": "s01a",
+     "tipo": "gancho",
+     "txt": "Coloca *chía* en la *manzana verde*,"
+    },
+    {
+     "id": "s01b",
+     "tipo": "dato",
+     "txt": "un *secreto* que las farmacias no quieren que sepas."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "INGREDIENTES",
+   "accion": "Los ingredientes entran grandes, de pie sobre la encimera, en dos tandas: primero manzana verde, plátano y avena; después chía, leche vegetal y agua. Etiqueta con el nombre del último que entra.",
+   "lineas": [
+    {
+     "id": "s02a",
+     "tipo": "ingredientes",
+     "txt": "En un recipiente coloca 3 cucharadas de *avena*"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "REMOJO",
+   "accion": "Bol de vidrio de pie en la encimera con la avena dentro; una jarra vierte agua hasta cubrirla y la avena se hincha. Etiqueta «10 MIN» con barra que avanza.",
+   "lineas": [
+    {
+     "id": "s03a",
+     "tipo": "paso",
+     "txt": "en remojo en *agua* por *10 minutos*."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "FRUTA",
+   "accion": "Licuadora abierta de frente: caen trozos de manzana verde y luego rodajas de plátano, y se quedan en el fondo. Etiquetas «1 MANZANA VERDE» y «1 PLÁTANO», cada una en su palabra.",
+   "lineas": [
+    {
+     "id": "s04a",
+     "tipo": "paso",
+     "txt": "Luego, pon en la licuadora una *manzana verde*, un *plátano*,"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "AVENA, CHÍA Y LECHE",
+   "accion": "La misma licuadora más de cerca, con la fruta dentro: cae la avena hidratada, una cucharita vacía la chía y una jarra vierte la leche vegetal. Etiquetas «1 CUCHARADA DE CHÍA» y «1 VASO DE LECHE».",
+   "lineas": [
+    {
+     "id": "s05a",
+     "tipo": "paso",
+     "txt": "la avena hidratada y una cucharada de *chía*"
+    },
+    {
+     "id": "s05b",
+     "tipo": "paso",
+     "txt": "con un vaso de *leche vegetal*."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "LICUAR",
+   "accion": "Licuadora con la tapa puesta: se sacude y la mezcla pasa de trozos separados a un verde claro cremoso. Etiqueta «1 MIN» con barra que avanza.",
+   "lineas": [
+    {
+     "id": "s06a",
+     "tipo": "paso",
+     "txt": "Vamos a *licuar* por un *minuto*,"
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "SERVIR",
+   "accion": "Vaso alto de pie en la encimera: una jarra vierte el batido verde claro hasta llenarlo, caen unas semillas de chía encima y entra la pajita. Anillo y brillo de listo. Sin iconos de redes.",
+   "lineas": [
+    {
+     "id": "s07a",
+     "tipo": "paso",
+     "txt": "solo están recibiendo nuestros *videos*"
+    },
+    {
+     "id": "s07b",
+     "tipo": "paso",
+     "txt": "las personas que dan me gusta, *comentan* y *comparten*."
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "titulo": "BENEFICIO",
+   "accion": "Cuerpo en rayos X: se enciende el intestino, la fibra viaja desde la avena y el intestino pasa de preocupado a feliz.",
+   "organo": "intestino",
+   "nutriente": "fibra",
+   "efecto": "ayuda al tránsito normal",
+   "alimento": "bol",
+   "lineas": [
+    {
+     "id": "s08a",
+     "tipo": "dato",
+     "txt": "Este batido mejora mucho la *digestión*,"
+    },
+    {
+     "id": "s08b",
+     "tipo": "dato",
+     "txt": "combate dolores en el *cuerpo*,"
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "titulo": "BENEFICIO",
+   "accion": "Cuerpo en rayos X: se enciende la piel, el agua viaja hasta ella y la piel pasa de seca a hidratada y feliz.",
+   "organo": "piel",
+   "nutriente": "agua",
+   "efecto": "ayuda a mantener la piel hidratada",
+   "alimento": "frasco",
+   "lineas": [
+    {
+     "id": "s09a",
+     "tipo": "dato",
+     "txt": "mejora la *piel*, mejora el *cabello*,"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "titulo": "BENEFICIO",
+   "accion": "Cuerpo en rayos X: la energía está apagada, el magnesio viaja desde el plátano y la enciende.",
+   "organo": "energia",
+   "nutriente": "magnesio",
+   "efecto": "ayuda a reducir el cansancio",
+   "alimento": "platano",
+   "lineas": [
+    {
+     "id": "s10a",
+     "tipo": "dato",
+     "txt": "combate el *cansancio* y la falta de *energía*,"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "titulo": "BENEFICIO",
+   "accion": "Cuerpo en rayos X: se enciende el corazón, la fibra de avena viaja hasta él y el corazón pasa de preocupado a feliz.",
+   "organo": "corazon",
+   "nutriente": "fibra de avena",
+   "efecto": "ayuda al colesterol normal",
+   "alimento": "bol",
+   "lineas": [
+    {
+     "id": "s11a",
+     "tipo": "dato",
+     "txt": "ayuda con el *colesterol* y aporta *proteínas*."
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "titulo": "BENEFICIO",
+   "accion": "Cuerpo en rayos X: se enciende el músculo; el potasio viaja desde el plátano y el músculo pasa de preocupado a feliz.",
+   "organo": "musculo",
+   "nutriente": "potasio",
+   "efecto": "contribuye a músculos normales",
+   "alimento": "platano",
+   "lineas": [
+    {
+     "id": "s12a",
+     "tipo": "dato",
+     "txt": "Si tu potasio del día fueran *diez vasos*, un plátano llena casi *uno*.",
+     "añadida": true
+    },
+    {
+     "id": "s12b",
+     "tipo": "dato",
+     "txt": "Y ese *potasio* contribuye a que tus *músculos* funcionen normal.",
+     "añadida": true
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "titulo": "BENEFICIO",
+   "accion": "Cuerpo en rayos X: se enciende la sangre; la fibra de la avena llega como un freno suave y el azúcar sube más despacio.",
+   "organo": "sangre",
+   "nutriente": "fibra",
+   "efecto": "ayuda a que el azúcar suba lento",
+   "alimento": "bol",
+   "lineas": [
+    {
+     "id": "s13a",
+     "tipo": "dato",
+     "txt": "La *fibra* de la avena es como un *freno* suave:",
+     "añadida": true
+    },
+    {
+     "id": "s13b",
+     "tipo": "dato",
+     "txt": "ayuda a que el azúcar en tu sangre suba más *despacio*.",
+     "añadida": true
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "titulo": "CIERRE",
+   "accion": "DR. Salud a cámara en su cocina con el batido terminado en la encimera; salen el icono de guardar y los dos botones de la pregunta.",
+   "lineas": [
+    {
+     "id": "s14a",
+     "tipo": "cierre",
+     "txt": "Dime aquí abajo el nombre de la *ciudad*"
+    },
+    {
+     "id": "s14b",
+     "tipo": "cierre",
+     "txt": "desde donde estás viendo este *video*."
+    },
+    {
+     "id": "s14c",
+     "tipo": "cierre",
+     "txt": "Manzana verde, avena y chía en un solo *vaso*.",
+     "añadida": true
+    },
+    {
+     "id": "s14d",
+     "tipo": "cta",
+     "txt": "*Guárdalo* para tu desayuno de *mañana*.",
+     "añadida": true
+    },
+    {
+     "id": "s14e",
+     "tipo": "pregunta",
+     "txt": "¿Con plátano o con *mango*? Te leo.",
+     "añadida": true
+    }
+   ]
+  }
+ ],
+ "cocina": "",
+ "variante": ""
+}

@@ -1,0 +1,199 @@
+{
+ "titulo": "Kongguksu: fideos en leche de soya helada",
+ "remate": "Por eso la sal: no es postre, es el almuerzo helado del verano coreano, una crema de soya con fideos.",
+ "redes": {
+  "titulo": "Fideos con hielo, crema blanca… ¿y sal? Así se come en Corea",
+  "descripcion": "Parece un postre, pero es kongguksu: fideos en crema helada de soya, un clásico salado del verano coreano. Se hace con licuadora, olla y un bol. Usa la soya siempre bien cocida y ten en cuenta que lleva soya, trigo y ajonjolí, alérgenos comunes.",
+  "hashtags": "#kongguksu #comidacoreana #recetasaludable #recetasfaciles #soya #fideos #recetasdeverano #comidanatural #proteinavegetal #cocinacasera"
+ },
+ "origen": "Corea del Sur",
+ "caliente": false,
+ "plato": "pasta",
+ "colorPlato": "#F3E9CF",
+ "dato": "En Corea del Sur, el kongguksu es un plato salado típico del verano que se sirve helado",
+ "ingredientes": [
+  {
+   "nombre": "soya cocida",
+   "tipo": "bol",
+   "color": "#E3C98A"
+  },
+  {
+   "nombre": "fideos de trigo",
+   "tipo": "bol",
+   "color": "#F2E3BC"
+  },
+  {
+   "nombre": "pepino",
+   "tipo": "pepino"
+  },
+  {
+   "nombre": "ajonjolí",
+   "tipo": "frasco",
+   "color": "#E9D5A1"
+  },
+  {
+   "nombre": "sal",
+   "tipo": "sal"
+  }
+ ],
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "accion": "DR. Salud a cámara en su cocina, con el bol de fideos en crema blanca y hielos sobre la encimera",
+   "lineas": [
+    {
+     "id": "s01a",
+     "tipo": "gancho",
+     "txt": "Fideos, *hielo* y algo que parece leche… ¿y le echan *sal*?"
+    },
+    {
+     "id": "s01b",
+     "tipo": "dato",
+     "txt": "Y tus *músculos* salen ganando, sin carne."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "INGREDIENTES",
+   "accion": "Sobre la encimera entran uno tras otro la soya cocida, los fideos, el pepino, el ajonjolí y la sal, en dos tandas",
+   "lineas": [
+    {
+     "id": "s02a",
+     "tipo": "ingredientes",
+     "txt": "Parece postre, pero no lleva *azúcar*."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "PASO 1",
+   "accion": "La licuadora de pie en la encimera: caen los granos de soya cocida y una jarra vierte el agua fría; etiquetas «1 TAZA DE SOYA COCIDA» y «2 TAZAS DE AGUA FRÍA»",
+   "lineas": [
+    {
+     "id": "s03a",
+     "tipo": "paso",
+     "txt": "Licúa una taza de *soya* con dos de agua fría."
+    },
+    {
+     "id": "s03b",
+     "tipo": "paso",
+     "txt": "Pero *cruda* nunca: siempre bien cocida."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "PASO 2",
+   "accion": "Una cucharita vacía el ajonjolí en la licuadora con la soya, que gira hasta volverse una crema blanca y espesa; etiqueta «1 CDA DE AJONJOLÍ»",
+   "lineas": [
+    {
+     "id": "s04a",
+     "tipo": "paso",
+     "txt": "Suma una cucharada de *ajonjolí* y licúa más."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "PASO 3",
+   "accion": "La olla hierve en la hornilla con los fideos dentro; luego los fideos pasan a un colador y les cae un chorro de agua fría; etiqueta «AGUA FRÍA»",
+   "lineas": [
+    {
+     "id": "s05a",
+     "tipo": "paso",
+     "txt": "Cuece los *fideos*… y dales un baño *helado*."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "PASO 4",
+   "accion": "Un bol de vidrio con los fideos dentro: desde la jarra cae el chorro blanco y espeso que los va cubriendo; etiqueta «CREMA HELADA»",
+   "lineas": [
+    {
+     "id": "s06a",
+     "tipo": "paso",
+     "txt": "Sirve y vierte la *crema* helada encima."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "PASO 5",
+   "accion": "Sobre el mismo bol caen las tiras de pepino, los cubos de hielo que quedan flotando y una pizca de sal; etiqueta «1 PIZCA DE SAL» y brillo final",
+   "lineas": [
+    {
+     "id": "s07a",
+     "tipo": "paso",
+     "txt": "Corona con pepino, *hielo*, una pizca de sal… y *listo*."
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "titulo": "BENEFICIO",
+   "organo": "musculo",
+   "nutriente": "proteína",
+   "efecto": "ayuda a mantener los músculos",
+   "alimento": "bol",
+   "lineas": [
+    {
+     "id": "s08a",
+     "tipo": "beneficio",
+     "txt": "Tus *músculos* se reparan todos los días."
+    },
+    {
+     "id": "s08b",
+     "tipo": "beneficio",
+     "txt": "La *proteína* de la soya ayuda a mantenerlos."
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "titulo": "BENEFICIO",
+   "organo": "huesos",
+   "nutriente": "calcio",
+   "efecto": "ayuda a mantener huesos normales",
+   "alimento": "frasco",
+   "lineas": [
+    {
+     "id": "s09a",
+     "tipo": "beneficio",
+     "txt": "Y tus *huesos* piden calcio a diario."
+    },
+    {
+     "id": "s09b",
+     "tipo": "beneficio",
+     "txt": "El *ajonjolí* lo aporta y ayuda a mantenerlos."
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "titulo": "CIERRE",
+   "accion": "DR. Salud a cámara con el bol helado de kongguksu terminado, con pepino y hielos flotando",
+   "lineas": [
+    {
+     "id": "s10a",
+     "tipo": "cierre",
+     "txt": "Por eso la sal: no es postre, es el *almuerzo* helado del verano coreano."
+    },
+    {
+     "id": "s10b",
+     "tipo": "cta",
+     "txt": "*Guárdalo* para el próximo día de *calor*."
+    },
+    {
+     "id": "s10c",
+     "tipo": "pregunta",
+     "txt": "¿Con sal o con *azúcar*? Te leo."
+    }
+   ]
+  }
+ ],
+ "cocina": "Comidas naturales",
+ "variante": "Con legumbres"
+}

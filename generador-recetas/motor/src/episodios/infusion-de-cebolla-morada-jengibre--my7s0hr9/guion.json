@@ -1,0 +1,241 @@
+{
+ "titulo": "Infusión de cebolla morada, jengibre y limón",
+ "origen": "Remedio casero de la tradición popular",
+ "plato": "sopa",
+ "caliente": true,
+ "colorPlato": "#C9688A",
+ "dato": "Medio limón aporta unos 15-20 mg de vitamina C",
+ "ingredientes": [
+  {
+   "nombre": "Cebolla morada",
+   "tipo": "cebolla"
+  },
+  {
+   "nombre": "Jengibre",
+   "tipo": "jengibre"
+  },
+  {
+   "nombre": "Limón",
+   "tipo": "limon"
+  },
+  {
+   "nombre": "Agua",
+   "tipo": "frasco",
+   "color": "#BFE3F2"
+  }
+ ],
+ "redes": {
+  "titulo": "Cebolla morada en agua hirviendo: la infusión de la abuela",
+  "descripcion": "Tres rodajas de cebolla morada, un poco de jengibre y medio limón en una taza calientita. Una infusión de tradición, lista en unos 10 minutos. Es una costumbre casera y no reemplaza la consulta ni el tratamiento médico.",
+  "hashtags": "#CebollaMorada #Infusion #RemediosCaseros #RecetasNaturales #Jengibre #Limon #RemediosDeLaAbuela #BebidaCaliente #RecetaFacil #CocinaCasera"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "accion": "DR. Salud habla a cámara en su cocina con la taza de infusión de cebolla morada en la encimera; al final la cámara entra a la taza.",
+   "lineas": [
+    {
+     "id": "s01a",
+     "tipo": "gancho",
+     "txt": "Coloca *cebolla morada* en agua hirviendo,"
+    },
+    {
+     "id": "s01b",
+     "tipo": "dato",
+     "txt": "una práctica antigua que vale *oro*."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "INGREDIENTES",
+   "accion": "Cebolla morada, jengibre, limón y agua, grandes y de pie sobre la encimera, entran uno tras otro. Al decir «tres rodajas» sale la etiqueta «3 RODAJAS» y al decir «jengibre» la etiqueta «UN POCO DE JENGIBRE».",
+   "lineas": [
+    {
+     "id": "s02a",
+     "tipo": "ingredientes",
+     "txt": "Pon *tres rodajas* de cebolla en el agua"
+    },
+    {
+     "id": "s02b",
+     "tipo": "ingredientes",
+     "txt": "con un poco de *jengibre*"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "HERVIR",
+   "accion": "Olla de barro con ventana sobre la hornilla encendida, con las tres rodajas de cebolla morada y el jengibre ya dentro del agua. Empieza a burbujear, sube el vapor y el agua se tiñe de rosa. Etiqueta «10 MIN» con barra.",
+   "lineas": [
+    {
+     "id": "s03a",
+     "tipo": "paso",
+     "txt": "y deja hervir durante *10 minutos*."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "ESPERA",
+   "accion": "Plano de transición: un reloj de cocina de pie en la encimera avanza 10 minutos junto a la olla que sigue hirviendo con vapor; el agua pasa de rosa claro a rosa intenso. Sin iconos ni etiquetas de redes.",
+   "lineas": [
+    {
+     "id": "s04a",
+     "tipo": "paso",
+     "txt": "Solo están recibiendo nuestros *videos*"
+    },
+    {
+     "id": "s04b",
+     "tipo": "paso",
+     "txt": "las personas que dan me gusta, *comentan* y comparten."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "COLAR",
+   "accion": "Taza de pie en la encimera con un colador encima. Una jarra inclinada vierte la infusión rosa; la cebolla y el jengibre se quedan en el colador y la taza se llena. Etiqueta «CUELA».",
+   "lineas": [
+    {
+     "id": "s05a",
+     "tipo": "paso",
+     "txt": "Después de 10 minutos, *cuela*"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "LIMÓN",
+   "accion": "Plano cercano de la taza llena y con vapor. Medio limón se exprime desde arriba, el jugo cae dentro y la infusión se vuelve de un rosa más vivo. Etiqueta «½ LIMÓN», anillo de listo y ding.",
+   "lineas": [
+    {
+     "id": "s06a",
+     "tipo": "paso",
+     "txt": "y añade el jugo de *medio limón*."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "BENEFICIO",
+   "organo": "garganta",
+   "nutriente": "limón",
+   "efecto": "por tradición, calma la garganta",
+   "alimento": "limon",
+   "accion": "Cuerpo en rayos X: se enciende la garganta, el limón viaja de la taza hasta ella y pasa de preocupada a feliz.",
+   "lineas": [
+    {
+     "id": "s07a",
+     "tipo": "dato",
+     "txt": "Esto reduce el azúcar alta,"
+    },
+    {
+     "id": "s07b",
+     "tipo": "dato",
+     "txt": "desinflama la *garganta*,"
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "titulo": "BENEFICIO",
+   "organo": "pulmones",
+   "nutriente": "agua tibia",
+   "efecto": "por tradición, da alivio",
+   "alimento": "limon",
+   "accion": "Cuerpo en rayos X: se encienden los pulmones, el líquido tibio baja desde la taza y los pulmones pasan de preocupados a felices.",
+   "lineas": [
+    {
+     "id": "s08a",
+     "tipo": "dato",
+     "txt": "expulsa la flema de los *pulmones*,"
+    },
+    {
+     "id": "s08b",
+     "tipo": "dato",
+     "txt": "calma la tos y además mejora la *respiración*."
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "titulo": "BENEFICIO",
+   "organo": "defensas",
+   "nutriente": "vitamina C",
+   "efecto": "contribuye a defensas normales",
+   "alimento": "limon",
+   "accion": "Cuerpo en rayos X: se encienden las defensas, la vitamina C sale del medio limón, junto a un cuarto de naranja, y viaja hasta ellas, que se ponen felices.",
+   "lineas": [
+    {
+     "id": "s09a",
+     "tipo": "dato",
+     "añadida": true,
+     "txt": "Medio limón te da *vitamina C*, como un cuarto de naranja,"
+    },
+    {
+     "id": "s09b",
+     "tipo": "dato",
+     "añadida": true,
+     "txt": "y ella contribuye al trabajo normal de tus *defensas*."
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "titulo": "BENEFICIO",
+   "organo": "estomago",
+   "nutriente": "jengibre",
+   "efecto": "tradición: estómago revuelto",
+   "alimento": "jengibre",
+   "accion": "Cuerpo en rayos X: se enciende el estómago revuelto, el jengibre baja desde la taza y el estómago pasa de preocupado a tranquilo.",
+   "lineas": [
+    {
+     "id": "s10a",
+     "tipo": "dato",
+     "añadida": true,
+     "txt": "Y el *jengibre*, por tradición, se toma para el estómago revuelto."
+    },
+    {
+     "id": "s10b",
+     "tipo": "dato",
+     "añadida": true,
+     "txt": "Es costumbre de la *abuela*, no un tratamiento médico."
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "titulo": "CIERRE",
+   "accion": "DR. Salud a cámara en su cocina con la taza de infusión rosa humeante; salen los iconos de guardar y compartir y los botones con las dos opciones.",
+   "lineas": [
+    {
+     "id": "s11a",
+     "tipo": "cierre",
+     "txt": "Dime aquí abajo si usas *cebolla morada* y cómo la utilizas."
+    },
+    {
+     "id": "s11b",
+     "tipo": "cierre",
+     "añadida": true,
+     "txt": "Cebolla, jengibre y limón en una sola *taza*."
+    },
+    {
+     "id": "s11c",
+     "tipo": "cta",
+     "añadida": true,
+     "txt": "*Guárdalo* y mándaselo a quien siempre tiene cebolla en casa."
+    },
+    {
+     "id": "s11d",
+     "tipo": "pregunta",
+     "añadida": true,
+     "txt": "¿Con limón o con *miel*? Te leo."
+    }
+   ]
+  }
+ ],
+ "cocina": "",
+ "variante": ""
+}

@@ -1,0 +1,68 @@
+{
+ "titulo": "Changua: sopa de leche con huevo",
+ "plato": "sopa",
+ "cocina": "Comidas naturales",
+ "duracion": 50,
+ "idea": {
+  "titulo": "Changua: sopa de leche con huevo",
+  "origen": "Colombia (Bogotá y Boyacá, zona andina)",
+  "cocina": "Huesos",
+  "rareza": 5,
+  "gancho": "¿Sopa de leche con huevo y cilantro? En los Andes colombianos es un clásico de toda la vida.",
+  "dato": "La leche aporta calcio, un mineral que forma parte de tus huesos.",
+  "plato": "sopa",
+  "color": "#F6EFD9",
+  "utensilios": [
+   "olla",
+   "cuenco"
+  ],
+  "ingredientes": [
+   {
+    "nombre": "leche",
+    "tipo": "leche"
+   },
+   {
+    "nombre": "huevos",
+    "tipo": "bol",
+    "color": "#F2B63C"
+   },
+   {
+    "nombre": "cebolla larga",
+    "tipo": "cebolla"
+   },
+   {
+    "nombre": "cilantro",
+    "tipo": "cilantro"
+   },
+   {
+    "nombre": "pan tostado",
+    "tipo": "bol",
+    "color": "#C98B4A"
+   },
+   {
+    "nombre": "sal",
+    "tipo": "sal"
+   }
+  ],
+  "pasos": [
+   "Calienta una taza de leche con una de agua.",
+   "Añade la cebolla picada y una pizca de sal.",
+   "Casca dos huevos dentro, sin romper la yema.",
+   "Cocina a fuego suave 4 minutos, hasta que cuajen.",
+   "Sirve sobre el pan y corona con cilantro."
+  ],
+  "magia": "El huevo cae entero en la leche blanca y la clara cuaja alrededor de la yema dorada.",
+  "nota": "En Colombia se toma sobre todo en el desayuno, pero también sirve como cena ligera. Contiene leche, huevo y gluten. Con intolerancia a la lactosa, usa leche sin lactosa. Embarazadas, niños pequeños y mayores: huevo bien cuajado."
+ },
+ "textoFijo": null,
+ "redes": {
+  "titulo": "¿Huevo crudo en leche caliente? En Bogotá es desayuno",
+  "descripcion": "La changua es la sopa de leche con huevo, cebolla y cilantro que se toma por tradición en los Andes colombianos. Se hace en una sola olla y el pan del fondo es la mejor parte. Contiene leche, huevo y gluten; para embarazadas, niños pequeños y mayores, deja el huevo bien cuajado.",
+  "hashtags": "#changua #recetascolombianas #desayunocolombiano #comidacasera #sopadeleche #recetasconhuevo #desayunosaludable #recetasfaciles #cocinatradicional #Bogota #Boyaca"
+ },
+ "creadoGuion": "2026-12-28T21:16:16.853Z",
+ "voz": "kokoro",
+ "duracionReal": 43.8,
+ "video": "video.mp4",
+ "creado": "2026-12-28T21:44:41.088Z"
+}
