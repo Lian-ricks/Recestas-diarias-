@@ -2,7 +2,7 @@
 // luz de color por paso, subtítulos arriba. Todo es función pura de t y cada momento sale de la palabra que se dice (W).
 import React from "react";
 import {
-  Chip, BolVidrio, Cuenco, Licuadora, LIC_FONDO, VasoAlto, Jarra, ChorroF, CaeF, Cucharita, TablaF, Listo, F, TOPE, mezcla,
+  Chip, BolVidrio, Cuenco, Licuadora, LIC_FONDO, VasoAlto, Jarra, ChorroF, CaeF, Cucharita, TablaF, TazaF, Listo, F, TOPE, mezcla,
   C, FONT_SANS, V, esc, k, io, outC, lerp, pop, rnd, clamp, vaiven,
 } from "../../kit";
 import { W, cae, salto, Apoyado, Cam, Destellos, Halo } from "../../formato/base";
@@ -10,7 +10,7 @@ import type { Sfx } from "../../Video";
 
 const SESAMO = "#E8D8A6", SESAMO_OSC = "#C9B57A", AVENA = "#D8C095", LECHE = "#F2EADB", BATIDO = "#E6D3A8";
 const PLATANO = "#F4D03F", PLATANO_OSC = "#D9AE22", PULPA = "#F6EBC4", CANELA = "#8A4B22";
-const CY = 1255; // altura de las etiquetas (el plano baja DY: en pantalla quedan a ~1525, debajo de los objetos)
+const CY = 190; // altura de las etiquetas: el plano baja DY, así que en pantalla quedan a ~460, en la pared de color justo encima de los azulejos
 
 export const COLORES: Record<string, string> = {
   s01: "#1F8A7A", s02: "#6A3FC9", s03: "#2E7BD6", s04: "#D2456B", s05: "#2FA05A",
@@ -71,9 +71,9 @@ const Azucarera: React.FC<{ x: number }> = ({ x }) => (
   </g>
 );
 /** rodaja de plátano vista de frente */
-const Rodaja: React.FC<{ x: number; y: number; r?: number; rot?: number }> = ({ x, y, r = 30, rot = 0 }) => (
+const Rodaja: React.FC<{ x: number; y: number; r?: number; rot?: number; pelada?: boolean }> = ({ x, y, r = 30, rot = 0, pelada = true }) => (
   <g transform={`translate(${x} ${y}) rotate(${rot})`}>
-    <ellipse rx={r} ry={r * 0.82} fill={PLATANO_OSC} />
+    <ellipse rx={r} ry={r * 0.82} fill={pelada ? "#E4D49C" : PLATANO_OSC} />
     <ellipse rx={r * 0.88} ry={r * 0.72} fill={PULPA} />
     {[0, 1, 2].map((i) => <circle key={i} cx={Math.cos(i * 2.1) * r * 0.2} cy={Math.sin(i * 2.1) * r * 0.18} r={2.6} fill="#9A7A3A" />)}
   </g>
@@ -102,7 +102,7 @@ const Burbujas: React.FC<{ t: number; x: number; y: number; ancho: number; alto:
 const G1 = { pla: W("s01a", "plátano"), ave: W("s01a", "avena"), ajo: W("s01a", "ajonjolí"), gota: W("s01a", "gota"), azu: W("s01a", "azúcar"), dulce: W("s01b", "dulce"), pla2: W("s01b", "plátano") };
 const G2 = { s: esc("s02").s, cdas: W("s02a", "cucharadas"), dos: W("s02a", "dos"), ajo: W("s02a", "ajonjolí"), una: W("s02a", "una"), e: esc("s02").e };
 const G3 = { s: esc("s03").s, abl: W("s03a", "ablanda"), lic: W("s03a", "licúa"), mej: W("s03a", "mejor"), e: esc("s03").e };
-const G4 = { s: esc("s04").s, corta: W("s04a", "corta"), pla: W("s04a", "plátano"), mad: W("s04a", "maduro"), pin: W("s04a", "pintas"), dul: W("s04a", "dulce"), e: esc("s04").e };
+const G4 = { s: esc("s04").s, pla: W("s04a", "plátano"), mad: W("s04a", "maduro"), pin: W("s04a", "pintas"), dul: W("s04a", "dulce"), pel: W("s04b", "pélalo"), cor: W("s04b", "córtalo"), rod: W("s04b", "rodajas"), fin: V("s04b").e, e: esc("s04").e };
 const G5 = { s: esc("s05").s, pla: W("s05a", "plátano"), ajo: W("s05a", "ajonjolí"), dos: W("s05a", "dos"), ave: W("s05a", "avena") };
 const G6 = { s: esc("s06").s, vaso: W("s06a", "vaso"), vaca: W("s06a", "vaca"), veg: W("s06a", "vegetal") };
 const G7 = { s: esc("s07").s, lic: W("s07a", "licúa"), min: W("s07a", "minuto"), cre: W("s07a", "cremoso"), e: esc("s07").e };
@@ -195,10 +195,11 @@ const S03: React.FC<{ t: number }> = ({ t }) => {
   );
 };
 
-// s04 · el plátano maduro se corta en rodajas sobre la tabla
+// s04 · el plátano maduro (le salen las pintas), se pela (la cáscara sale volando) y se corta en rodajas
 const CORTES = 6;
-const xCorte = (j: number) => 150 - j * 52; // en coordenadas del plátano (antes de escalar)
-const tCorte = (j: number) => lerp(G4.corta + 0.15, G4.dul - 0.1, j / (CORTES - 1));
+const xCorte = (j: number) => 140 - j * 50; // en coordenadas del plátano (antes de escalar)
+const DT = (G4.fin - 0.1 - (G4.cor + 0.1)) / (CORTES - 1);
+const tCorte = (j: number) => G4.cor + 0.1 + j * DT;
 const yPlat = (x: number) => -16 - 100 * Math.pow(x / 200, 2);
 const Pintas: React.FC<{ t: number }> = ({ t }) => {
   const R = rnd(44);
@@ -211,15 +212,24 @@ const Pintas: React.FC<{ t: number }> = ({ t }) => {
     </g>
   );
 };
+/** el plátano ya pelado (más fino que con cáscara) */
+const Pulpa: React.FC = () => (
+  <g>
+    <path d="M-180 -100 Q-160 -36 -40 -32 Q90 -32 160 -118 L170 -112 Q112 -6 -40 -6 Q-172 -10 -192 -92 Z" fill={PULPA} stroke="#E4D49C" strokeWidth={4} />
+    <path d="M-160 -80 Q-110 -26 -40 -22 Q70 -22 140 -98" stroke="#EFE0B0" strokeWidth={5} fill="none" />
+  </g>
+);
 const S04: React.FC<{ t: number }> = ({ t }) => {
+  const pela = io(k(t, G4.pel, G4.pel + 0.6));
   const hechos = Array.from({ length: CORTES }, (_, j) => t >= tCorte(j)).filter(Boolean).length;
   const limite = hechos > 0 ? xCorte(hechos - 1) : 260;
-  // el cuchillo va al siguiente corte y baja en su momento
+  // el cuchillo baja en cada corte y pasa al siguiente entre medias
   const sig = Math.min(hechos, CORTES - 1), tc = tCorte(sig);
-  const baja = hechos >= CORTES ? 0 : Math.max(0, 1 - Math.abs(t - tc) / 0.22);
-  const kx = hechos >= CORTES ? xCorte(CORTES - 1) : lerp(hechos > 0 ? xCorte(hechos - 1) : xCorte(0) + 40, xCorte(sig), io(k(t, tc - 0.45, tc - 0.2)));
-  const ky = lerp(-200, yPlat(kx) + 18, baja);
-  const sale = io(k(t, tCorte(CORTES - 1) + 0.25, tCorte(CORTES - 1) + 0.6));
+  const baja = hechos >= CORTES ? 0 : Math.max(0, 1 - Math.abs(t - tc) / (DT * 0.45));
+  const kx = hechos >= CORTES ? xCorte(CORTES - 1) : lerp(hechos > 0 ? xCorte(hechos - 1) : xCorte(0) + 40, xCorte(sig), io(k(t, tc - DT * 0.9, tc - DT * 0.35)));
+  const entra = io(k(t, G4.cor - 0.45, G4.cor));
+  const ky = lerp(-200, yPlat(kx) + 14, baja) - (1 - entra) * 600;
+  const sale = io(k(t, tCorte(CORTES - 1) + 0.15, tCorte(CORTES - 1) + 0.5));
   return (
     <g>
       <Cam cx={540} s={1.6 * (1 + 0.04 * io(k(t, G4.s, G4.e)))}>
@@ -227,25 +237,32 @@ const S04: React.FC<{ t: number }> = ({ t }) => {
         <TablaF x={540} ancho={640}>
           <g transform="scale(1.3)">
             <defs><clipPath id="resto4"><rect x={-300} y={-300} width={300 + limite} height={400} /></clipPath></defs>
-            <g clipPath="url(#resto4)"><Platano1 /><Pintas t={t} /></g>
+            {pela > 0 && <g clipPath="url(#resto4)"><Pulpa /></g>}
+            {pela < 1 && (
+              <g transform={`translate(${-pela * 700} ${-Math.sin(Math.PI * pela) * 280 + pela * 120}) rotate(${-pela * 60} 0 -60)`}>
+                <Platano1 /><Pintas t={t} />
+              </g>
+            )}
             {Array.from({ length: CORTES }, (_, j) => {
               const u = outC(k(t, tCorte(j), tCorte(j) + 0.3));
               if (u <= 0) return null;
-              const x = (xCorte(j) + (j ? xCorte(j - 1) : 186)) / 2 + 12 * u;
-              return <Rodaja key={j} x={x} y={lerp(yPlat(x) + 10, -4, u)} r={22} rot={(1 - u) * 80} />;
+              const x = (xCorte(j) + (j ? xCorte(j - 1) : 176)) / 2 + 12 * u;
+              return <Rodaja key={j} x={x} y={lerp(yPlat(x) + 10, -4, u)} r={22} rot={(1 - u) * 80} pelada />;
             })}
-            {sale < 1 && (
+            {entra > 0 && sale < 1 && (
               <g transform={`translate(${kx + sale * 300} ${ky - sale * 300}) rotate(14)`}>
                 <path d="M0 0 L-8 -150 L58 -150 L58 -40 Q40 -8 0 0 Z" fill={F.aceroLuz} stroke={F.aceroOsc} strokeWidth={3} />
                 <rect x={-12} y={-250} width={70} height={104} rx={14} fill="#3B2A20" />
                 {[-225, -195, -165].map((yy) => <circle key={yy} cx={23} cy={yy} r={5} fill="#C9CED5" />)}
               </g>
             )}
-            <Destellos t={t} at={G4.dul} x={20} y={-40} r={120} n={7} color="#FFF3B0" seed={12} />
+            <Destellos t={t} at={G4.dul} x={0} y={-60} r={140} n={7} color="#FFF3B0" seed={12} />
+            <Destellos t={t} at={G4.pel + 0.3} x={0} y={-50} r={150} n={6} seed={13} />
           </g>
         </TablaF>
       </Cam>
-      <Chip t={t} at={G4.pla} texto="1 PLÁTANO MADURO" y={CY} />
+      <Chip t={t} at={G4.pla} texto="1 PLÁTANO MADURO" y={CY} hasta={G4.rod - 0.05} />
+      <Chip t={t} at={G4.rod} texto="EN RODAJAS" y={CY} />
     </g>
   );
 };
@@ -286,7 +303,7 @@ const S05: React.FC<{ t: number }> = ({ t }) => {
   const lic = cae(t, G5.s - 0.2, 1100);
   return (
     <g>
-      <Cam cx={580} s={1.32 * (1 + 0.05 * io(k(t, G5.s, esc("s05").e)))}>
+      <Cam cx={580} s={1.22 * (1 + 0.05 * io(k(t, G5.s, esc("s05").e)))}>
         <Halo x={580} y={TOPE - 330} r={430} id="h5" color="#D8FFD0" />
         {lic.vis && <Apoyado x={580} m={lic}><LicuadoraBatido t={t} id="l5" /></Apoyado>}
         <Cucharita t={t} at={G5.ajo + 0.05} x={650} y={TOPE - 640} color={mezcla(SESAMO, "#F7EFD6", 0.45)} />
@@ -306,7 +323,7 @@ const S06: React.FC<{ t: number }> = ({ t }) => {
   const vaso = io(k(t, G6.vaso - 0.35, G6.vaso)) * (1 - io(k(t, G6.vaso + 1.2, G6.vaso + 1.5)));
   return (
     <g>
-      <Cam cx={lerp(580, 610, abre)} s={lerp(1.36, 1.08, abre)}>
+      <Cam cx={lerp(580, 610, abre)} s={lerp(1.26, 1.05, abre)}>
         <Halo x={580} y={TOPE - 330} r={430} id="h6" color="#D6E4FF" />
         <LicuadoraBatido t={t} id="l6" />
         {vaso > 0 && <Jarra x={lerp(1300, 860, vaso)} y={400} giro={105 * vaso} nivel={1 - k(t, G6.vaso + 0.2, G6.vaso + 1.15)} color={LECHE} ancho={130} alto={180} />}
@@ -327,7 +344,7 @@ const S07: React.FC<{ t: number }> = ({ t }) => {
   const brillo = k(t, G7.cre + 0.1, G7.cre + 0.8);
   return (
     <g>
-      <Cam cx={lerp(610, 580, cerca)} s={lerp(1.08, 1.34, cerca) + 0.015 * licua * vaiven(t, 9)}>
+      <Cam cx={lerp(610, 580, cerca)} s={lerp(1.05, 1.24, cerca) + 0.015 * licua * vaiven(t, 9)}>
         <Halo x={580} y={TOPE - 330} r={430} id="h7" color="#EBD6FF" />
         <LicuadoraBatido t={t} id="l7" licua={licua} tapa={tapa} />
         {brillo > 0 && brillo < 1 && (
@@ -448,7 +465,7 @@ const S10: React.FC<{ t: number }> = ({ t }) => {
   const hiel = k(t, G10.fri, G10.fri + 2), vap = k(t, G10.tib, G10.tib + 2);
   return (
     <g>
-      <Cam cx={540} s={1.3 * (1 + 0.03 * k(t, G10.s, esc("s10").e))}>
+      <Cam cx={540} s={1.12 * (1 + 0.03 * k(t, G10.s, esc("s10").e))}>
         <path d={`M440 0 L640 0 L${540 + 260} ${TOPE - 20} L${540 - 260} ${TOPE - 20} Z`} fill="#FFFFFF" opacity={0.12} />
         <Halo x={540} y={TOPE - 260} r={420} id="h10" color="#FFE0EE" />
         <g transform={`translate(0 ${(1 - sube) * 60})`} opacity={sube}>
@@ -459,17 +476,18 @@ const S10: React.FC<{ t: number }> = ({ t }) => {
           <VasoAlto x={540} y={TOPE - 56} alto={440} nivel={0.86} color={BATIDO} pajita hielo id="v10" />
         </g>
         {hiel > 0 && hiel < 1 && <Destellos t={t} at={G10.fri} x={330} y={TOPE - 360} r={110} n={7} color="#DFF4FF" seed={41} />}
-        {vap > 0 && [0, 1, 2].map((i) => {
-          const u = ((t / 1.6 + i / 3) % 1 + 1) % 1;
-          return <path key={i} d={`M${700 + i * 26} ${TOPE - 420 - u * 160} q-18 -36 0 -72 t0 -72`} stroke="#fff" strokeWidth={14 * (1 - u * 0.6)} strokeLinecap="round" fill="none" opacity={clamp(vap * 3) * Math.sin(u * Math.PI) * 0.6} />;
-        })}
+        {vap > 0 && (
+          <g transform={`translate(880 ${TOPE}) scale(${pop(t, G10.tib, 0.35)}) translate(-880 ${-TOPE})`}>
+            <TazaF x={880} ancho={150} liquido={BATIDO} vapor={clamp(vap * 3)} t={t} />
+          </g>
+        )}
       </Cam>
       {v > 0 && v < 1 && <g transform={`translate(${ax} ${ay}) rotate(${dir})`}><Avion s={1.1} /></g>}
       {boton > 0.01 && (
-        <g transform={`translate(540 ${CY + 10}) scale(${boton * late})`} opacity={clamp(boton)}>
+        <g transform={`translate(540 ${CY - 20}) scale(${boton * late})`} opacity={clamp(boton)}>
           <circle r={88} fill="rgba(20,20,22,.82)" stroke={C.verde} strokeWidth={6} />
           <g transform="translate(-2 4) scale(0.95)"><Avion /></g>
-          <text y={150} textAnchor="middle" fontFamily={FONT_SANS} fontWeight={700} fontSize={44} fill="#fff" stroke={C.tinta} strokeWidth={8} paintOrder="stroke" letterSpacing={1}>COMPÁRTELO</text>
+          <text y={135} textAnchor="middle" fontFamily={FONT_SANS} fontWeight={700} fontSize={44} fill="#fff" stroke={C.tinta} strokeWidth={8} paintOrder="stroke" letterSpacing={1}>COMPÁRTELO</text>
         </g>
       )}
       <Pildora t={t} at={G10.fri} x={300} y={CY + 10} texto="FRÍO" fondo="#BFE3F7" />
@@ -486,7 +504,7 @@ export const SONIDOS: { s: Sfx; t: number; v?: number }[] = [
   { s: "plato", t: G1.gota - 0.25 + 0.42, v: 0.5 }, { s: "sello", t: G1.azu, v: 0.6 }, { s: "whoosh", t: G1.azu + 0.55, v: 0.4 }, { s: "dings", t: G1.dulce, v: 0.5 },
   { s: "plato", t: G2.s + 0.22, v: 0.5 }, { s: "pop", t: G2.dos, v: 0.6 }, { s: "rallar", t: G2.cdas + 0.05, v: 0.4 }, { s: "rallar", t: G2.ajo + 0.05, v: 0.4 },
   { s: "tic", t: G2.una, v: 0.6 }, { s: "tic", t: G2.una + 0.5, v: 0.5 }, { s: "pop", t: G3.abl, v: 0.6 }, { s: "ding", t: G3.mej, v: 0.4 },
-  ...Array.from({ length: CORTES }, (_, j) => ({ s: "corte" as Sfx, t: tCorte(j), v: 0.6 })), { s: "pop", t: G4.pla, v: 0.6 }, { s: "dings", t: G4.dul, v: 0.4 },
+  ...Array.from({ length: CORTES }, (_, j) => ({ s: "corte" as Sfx, t: tCorte(j), v: 0.6 })), { s: "pop", t: G4.pla, v: 0.6 }, { s: "dings", t: G4.dul, v: 0.4 }, { s: "whoosh", t: G4.pel, v: 0.5 }, { s: "pop", t: G4.rod, v: 0.5 },
   { s: "plato", t: G5.s + 0.22, v: 0.5 }, { s: "pop", t: G5.pla, v: 0.6 }, { s: "rallar", t: G5.ajo + 0.05, v: 0.4 }, { s: "rallar", t: G5.dos + 0.05, v: 0.4 }, { s: "rallar", t: G5.ave + 0.05, v: 0.4 },
   { s: "pop", t: G6.vaso, v: 0.6 }, { s: "chorrito", t: G6.vaso + 0.2, v: 0.9 }, { s: "pop", t: G6.vaca, v: 0.5 }, { s: "pop", t: G6.veg, v: 0.5 },
   { s: "click", t: G7.s + 0.15, v: 0.8 }, { s: "molinillo", t: G7.lic, v: 1 }, { s: "ding", t: G7.cre + 0.1, v: 0.5 },

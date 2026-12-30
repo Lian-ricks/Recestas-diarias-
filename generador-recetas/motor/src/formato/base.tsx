@@ -1,5 +1,6 @@
 // FORMATO B (sin presentador): un objeto protagonista por paso sobre nuestra encimera de madera, la pared de azulejos
-// teñida con una luz de color distinta en cada paso, subtítulos ARRIBA palabra a palabra (la que se dice, resaltada),
+// teñida con una luz de color distinta en cada paso, subtítulos sobre la madera palabra a palabra (la que se dice, resaltada),
+// las etiquetas arriba, en la pared de color justo encima de los azulejos,
 // cortes con barrido entre pasos y un final que vuelve al primer plano (bucle).
 import React from "react";
 import { C, FONT_SANS, clamp, io, k, lerp, outC, rnd } from "../kit/util";

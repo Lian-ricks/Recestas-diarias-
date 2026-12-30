@@ -81,7 +81,7 @@ export const FormatoB: React.FC = () => {
           <Plano id={e.id} t={t} fid="b0" />
         )}
       </svg>
-      <SubsArriba t={t} />
+      <SubsArriba t={t} y={1450} />
       {completo && <Audio src={staticFile(completo)} />}
       <Audio src={staticFile("sfx/musica.wav")} loop volume={(q) => NIVEL.musica * (habla(q / FPS) ? 0.85 : 1.3) * Math.min(1, (TOTAL - q) / 20)} />
       {sonidos.map((s, j) => (

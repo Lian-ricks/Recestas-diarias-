@@ -1,9 +1,9 @@
 # Formato B (sin presentador)
 
 Copia el formato de los reels de recetas ilustradas: un objeto protagonista por paso, apoyado SOBRE la mesa de madera
-(en perspectiva), la pared de azulejos teñida con una luz de color distinta en cada paso, subtítulos ARRIBA palabra
+(en perspectiva), la pared de azulejos teñida con una luz de color distinta en cada paso, subtítulos sobre la madera (a ~1450) palabra
 a palabra (la que se dice va en una píldora verde), barridos con desenfoque entre pasos y un final que vuelve al
-primer plano para que el vídeo se repita en bucle.
+primer plano para que el vídeo se repita en bucle. Las etiquetas van arriba, en la pared de color justo encima de los azulejos (CY = 190 dentro del plano).
 
 - Composición `Formato` (`src/FormatoB.tsx`); utilidades en `src/formato/base.tsx`: `W(id, "palabra")` (segundo en que se
   dice), `cae` (cae y rebota), `salto` (saltito de énfasis), `Apoyado`, `Cam`, `Destellos`, `Halo`, `DY`.
