@@ -52,14 +52,14 @@ const AORTA: [number, number][] = [[255, 1100], [262, 950], [275, 800], [300, 64
 // agua por la sangre a los riñones y de ahí, por los uréteres, a la vejiga (izquierdo y derecho)
 const RENAL_I: [number, number][] = [[556, 760], [556, 900], [552, 960], [520, 990], [488, 1002], [482, 1030], [494, 1060], [508, 1120], [522, 1180], [532, 1222]];
 const RENAL_D: [number, number][] = [[556, 760], [556, 900], [560, 960], [580, 990], [598, 1002], [602, 1030], [590, 1060], [574, 1120], [560, 1180], [548, 1222]];
-const linea = (pts: [number, number][]) => "M" + pts.map(([x, y]) => `${x.toFixed(1)} ${y.toFixed(1)}`).join(" L");
-const punto = (pts: [number, number][], u: number): [number, number] => {
+export const linea = (pts: [number, number][]) => "M" + pts.map(([x, y]) => `${x.toFixed(1)} ${y.toFixed(1)}`).join(" L");
+export const punto = (pts: [number, number][], u: number): [number, number] => {
   const f = clamp(u) * (pts.length - 1), i = Math.min(pts.length - 2, Math.floor(f)), r = f - i;
   return [lerp(pts[i][0], pts[i + 1][0], r), lerp(pts[i][1], pts[i + 1][1], r)];
 };
 
 /** partículas que recorren un camino: aparecen escalonadas desde `at` y siguen en bucle */
-const Flujo: React.FC<{ t: number; at: number; pts: [number, number][]; color: string; n?: number; vel?: number; r?: number; seed?: number }> = ({ t, at, pts, color, n = 16, vel = 0.45, r = 7, seed = 1 }) => {
+export const Flujo: React.FC<{ t: number; at: number; pts: [number, number][]; color: string; n?: number; vel?: number; r?: number; seed?: number }> = ({ t, at, pts, color, n = 16, vel = 0.45, r = 7, seed = 1 }) => {
   if (t < at) return null;
   const R = rnd(seed);
   return (
@@ -74,7 +74,7 @@ const Flujo: React.FC<{ t: number; at: number; pts: [number, number][]; color: s
   );
 };
 
-const Brillo: React.FC<{ id: string; children: React.ReactNode; u: number; color: string }> = ({ id, children, u, color }) =>
+export const Brillo: React.FC<{ id: string; children: React.ReactNode; u: number; color: string }> = ({ id, children, u, color }) =>
   u <= 0.01 ? null : (
     <g opacity={u} filter={`url(#${id})`}>
       <defs><filter id={id} x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation={14} /></filter></defs>

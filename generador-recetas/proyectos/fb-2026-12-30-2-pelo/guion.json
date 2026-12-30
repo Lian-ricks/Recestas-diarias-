@@ -1,0 +1,95 @@
+{
+ "titulo": "Leche de almendras con semillas de calabaza",
+ "formato": "B",
+ "tipoLote": "Remedio",
+ "redes": {
+  "titulo": "La leche casera que ayuda a tu pelo y tus uñas",
+  "hashtags": "#cabello #uñas #lechedealmendras #remedioscaseros #recetasnaturales"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "lineas": [
+    {
+     "id": "s01a",
+     "txt": "Tu *pelo* y tus *uñas* también se alimentan de lo que comes."
+    },
+    {
+     "id": "s01b",
+     "txt": "Esta leche de *almendras* con semillas de *calabaza* les da lo que necesitan."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "REMOJO",
+   "lineas": [
+    {
+     "id": "s02a",
+     "txt": "Remoja media taza de *almendras* toda la *noche*."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "SEMILLAS",
+   "lineas": [
+    {
+     "id": "s03a",
+     "txt": "Escúrrelas y ponlas en la licuadora con dos cucharadas de semillas de *calabaza*."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "LICUAR",
+   "lineas": [
+    {
+     "id": "s04a",
+     "txt": "Agrega dos vasos de *agua* y una pizca de *canela*, y licúa un *minuto*."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "COLAR",
+   "lineas": [
+    {
+     "id": "s05a",
+     "txt": "Cuélala con una *tela* y exprímela bien."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "EN TU CUERPO",
+   "lineas": [
+    {
+     "id": "s06a",
+     "txt": "El *zinc* de las semillas de calabaza contribuye a mantener tu *cabello* y tus *uñas* normales."
+    },
+    {
+     "id": "s06b",
+     "txt": "Y la *biotina* de las almendras también ayuda a tu *pelo*."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "CIERRE",
+   "lineas": [
+    {
+     "id": "s07a",
+     "txt": "Guárdala para hacerla esta *semana*.",
+     "tipo": "cta"
+    },
+    {
+     "id": "s07b",
+     "txt": "¿La tomas *fría* o *tibia*?",
+     "tipo": "pregunta"
+    }
+   ]
+  }
+ ]
+}
