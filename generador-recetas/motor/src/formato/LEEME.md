@@ -19,3 +19,12 @@ Hacer un vídeo:
 3. Copia `guion.json` y `tiempos.json` a `motor/src/episodios/<id>/`, apunta `src/ep.ts` y `src/actual.ts` a `<id>`.
 4. Fotos: `node motor/_formato.mjs fotos <carpeta> 0 1 2 …`  ·  vídeo: `node motor/_formato.mjs video <salida.mp4>`
 5. Volumen a −14 LUFS con `herramientas/master.py` (igual que el servidor).
+
+## «En qué te ayuda» dentro del cuerpo (`src/formato/anatomia.tsx`)
+
+Como las partes finales de los reels de salud: cuerpo translúcido en rayos X, esqueleto tenue y órganos con volumen
+(estómago, intestinos, hígado, corazón con aorta, riñones). `camara(t, claves)` mueve la cámara de órgano en órgano,
+`activo` enciende cada sistema y `dig`/`cor` hacen viajar el nutriente por el tubo digestivo o por la sangre.
+La voz nombra cada órgano y dice POR QUÉ le ayuda, solo con beneficios de `prompts/beneficios.md`
+(«la fibra ayuda a que tu intestino funcione con normalidad»); la cámara entra al órgano en la palabra que lo nombra.
+Nada de «limpia», «desintoxica» ni «elimina enfermedades». Ejemplo: escena s08 de `episodios/formato-b-batido`.

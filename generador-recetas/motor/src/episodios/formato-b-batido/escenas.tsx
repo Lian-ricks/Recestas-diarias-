@@ -5,7 +5,8 @@ import {
   Chip, BolVidrio, Cuenco, Licuadora, LIC_FONDO, VasoAlto, Jarra, ChorroF, CaeF, Cucharita, TablaF, TazaF, Colador, Listo, F, TOPE, mezcla,
   C, FONT_SANS, V, esc, k, io, outC, lerp, pop, rnd, clamp, vaiven,
 } from "../../kit";
-import { W, cae, salto, Apoyado, Cam, Destellos, Halo } from "../../formato/base";
+import { W, cae, salto, Apoyado, Cam, Destellos, Halo, DY } from "../../formato/base";
+import { Anatomia, camara } from "../../formato/anatomia";
 import type { Sfx } from "../../Video";
 
 const SESAMO = "#E8D8A6", SESAMO_OSC = "#C9B57A", AVENA = "#D8C095", LECHE = "#F2EADB", BATIDO = "#E6D3A8";
@@ -106,7 +107,7 @@ const G4 = { s: esc("s04").s, pla: W("s04a", "plátano"), mad: W("s04a", "maduro
 const G5 = { s: esc("s05").s, pla: W("s05a", "plátano"), ajo: W("s05a", "ajonjolí"), esc: W("s05a", "escurrido"), dos: W("s05a", "dos"), ave: W("s05a", "avena") };
 const G6 = { s: esc("s06").s, vaso: W("s06a", "vaso"), vaca: W("s06a", "vaca"), veg: W("s06a", "vegetal") };
 const G7 = { s: esc("s07").s, lic: W("s07a", "licúa"), min: W("s07a", "minuto"), cre: W("s07a", "cremoso"), e: esc("s07").e };
-const G8 = { s: esc("s08").s, ave: W("s08a", "avena"), fib: W("s08a", "fibra"), lle: W("s08a", "lleno"), pla: W("s08a", "plátano"), pot: W("s08a", "potasio") };
+const G8 = { s: esc("s08").s, ave: W("s08a", "avena"), int: W("s08a", "intestino"), b: V("s08b").s, pot: W("s08b", "potasio"), pre: W("s08b", "presión"), cor: W("s08b", "corazón"), e: esc("s08").e };
 const G9 = { s: esc("s09").s, fri: W("s09a", "frío"), piz: W("s09a", "pizca"), can: W("s09a", "canela"), fin: V("s09a").e };
 const G10 = { s: esc("s10").s, man: W("s10a", "mándaselo"), ami: W("s10a", "amigo"), des: W("s10a", "desayunar"), preg: V("s10b").s, fri: W("s10b", "frío"), tib: W("s10b", "tibio") };
 
@@ -391,35 +392,26 @@ const S07: React.FC<{ t: number }> = ({ t }) => {
   );
 };
 
-// s08 · lo que aporta: la fibra de la avena y el potasio del plátano viajan al vaso
-const Viaje: React.FC<{ t: number; at: number; x0: number; y0: number; x1: number; y1: number; color: string; seed: number }> = ({ t, at, x0, y0, x1, y1, color, seed }) => {
-  const R = rnd(seed);
-  return (
-    <g>
-      {Array.from({ length: 14 }, (_, i) => {
-        const a = at + i * 0.06 + R() * 0.05, u = io(k(t, a, a + 0.7));
-        if (u <= 0 || u >= 1) return null;
-        const x = lerp(x0, x1, u), y = lerp(y0, y1, u) - Math.sin(Math.PI * u) * (160 + 60 * R());
-        return <circle key={i} cx={x} cy={y} r={9 + 6 * Math.sin(Math.PI * u)} fill={color} stroke="#fff" strokeWidth={3} opacity={0.95} />;
-      })}
-    </g>
-  );
-};
+// s08 · lo que aporta, dentro del cuerpo (formato/anatomia.tsx)
 const S08: React.FC<{ t: number }> = ({ t }) => {
-  const lleno = salto(t, G8.lle, 50);
+  // el cuerpo en rayos X: en «intestino» la cámara entra al aparato digestivo (la fibra de la avena lo recorre);
+  // en «presión» sube al corazón (el potasio llega por la sangre) y en «corazón» se ilumina
+  const foco = camara(t, [
+    [G8.s - 0.1, { z: 0.92, fx: 540, fy: 960 }], [G8.int - 0.55, { z: 1.0, fx: 540, fy: 950 }], [G8.int + 0.1, { z: 2.3, fx: 545, fy: 1000 }],
+    [G8.pot, { z: 2.4, fx: 545, fy: 1010 }], [G8.pre + 0.1, { z: 2.9, fx: 568, fy: 680 }], [G8.e + 0.3, { z: 3.1, fx: 568, fy: 676 }],
+  ]);
+  const dig = io(k(t, G8.int - 0.4, G8.int + 0.1)) * (1 - io(k(t, G8.pot, G8.pre)));
+  const cor = io(k(t, G8.pot + 0.1, G8.pre)) * (1 + 0.25 * Math.sin(Math.PI * k(t, G8.cor, G8.cor + 0.6)));
   return (
     <g>
-      <Cam cx={540} s={1.28 * (1 + 0.04 * io(k(t, G8.s, esc("s08").e)))}>
-        <Halo x={540} y={TOPE - 220} r={380} id="h8" color="#FFE2C2" u={0.6 + 0.4 * Math.sin(Math.PI * k(t, G8.lle, G8.lle + 0.6))} />
-        <Apoyado x={250} m={salto(t, G8.ave)}><CuencoAvena x={250} ancho={210} /></Apoyado>
-        <Apoyado x={835} m={salto(t, G8.pla)}><RacimoPlatano x={835} s={0.42} /></Apoyado>
-        <Apoyado x={540} m={lleno}><VasoAlto x={540} alto={440} nivel={0.9} color={BATIDO} pajita id="v8" /></Apoyado>
-        <Viaje t={t} at={G8.fib} x0={250} y0={TOPE - 120} x1={540} y1={TOPE - 300} color={AVENA} seed={2} />
-        <Viaje t={t} at={G8.pot} x0={835} y0={TOPE - 70} x1={540} y1={TOPE - 300} color={PLATANO} seed={5} />
-        <Destellos t={t} at={G8.lle} x={540} y={TOPE - 250} r={220} n={8} seed={21} />
-      </Cam>
-      <Chip t={t} at={G8.fib} texto="FIBRA" x={270} y={CY} />
-      <Chip t={t} at={G8.pot} texto="POTASIO" x={810} y={CY} />
+      <g transform={`translate(0 ${-DY})`}>
+        <Anatomia t={t} foco={foco} activo={{ digestivo: dig, corazon: Math.min(1, cor) }} dig={{ at: G8.ave, color: AVENA }} cor={{ at: G8.pot, color: PLATANO }} />
+      </g>
+      <Chip t={t} at={G8.ave} texto="FIBRA DE AVENA" y={CY} hasta={G8.pot - 0.05} />
+      <Chip t={t} at={G8.int} texto="INTESTINO" y={CY + 105} hasta={G8.pot - 0.05} />
+      <Chip t={t} at={G8.pot} texto="POTASIO" y={CY} />
+      <Chip t={t} at={G8.pre} texto="PRESIÓN NORMAL" y={CY + 105} hasta={G8.cor - 0.05} />
+      <Chip t={t} at={G8.cor} texto="CORAZÓN" y={CY + 105} />
     </g>
   );
 };
@@ -539,7 +531,7 @@ export const SONIDOS: { s: Sfx; t: number; v?: number }[] = [
   { s: "plato", t: G5.s + 0.22, v: 0.5 }, { s: "pop", t: G5.pla, v: 0.6 }, { s: "chorrito", t: G5.ajo, v: 0.35 }, { s: "rallar", t: G5.esc + 0.3, v: 0.4 }, { s: "rallar", t: G5.dos + 0.05, v: 0.4 }, { s: "rallar", t: G5.ave + 0.05, v: 0.4 },
   { s: "pop", t: G6.vaso, v: 0.6 }, { s: "chorrito", t: G6.vaso + 0.2, v: 0.9 }, { s: "pop", t: G6.vaca, v: 0.5 }, { s: "pop", t: G6.veg, v: 0.5 },
   { s: "click", t: G7.s + 0.15, v: 0.8 }, { s: "molinillo", t: G7.lic, v: 1 }, { s: "ding", t: G7.cre + 0.1, v: 0.5 },
-  { s: "pop", t: G8.fib, v: 0.6 }, { s: "logro", t: G8.lle, v: 0.4 }, { s: "pop", t: G8.pot, v: 0.6 },
+  { s: "pop", t: G8.ave, v: 0.6 }, { s: "whoosh", t: G8.int - 0.5, v: 0.4 }, { s: "pop", t: G8.int, v: 0.5 }, { s: "whoosh", t: G8.pot, v: 0.4 }, { s: "pop", t: G8.pot, v: 0.6 }, { s: "pop", t: G8.pre, v: 0.5 }, { s: "toque", t: G8.cor, v: 0.6 },
   { s: "plato", t: G9.s + 0.2, v: 0.5 }, { s: "chorrito", t: G9.s + 0.1, v: 0.8 }, { s: "toque", t: G9.fri + 0.3, v: 0.7 }, { s: "pop", t: G9.piz, v: 0.5 }, { s: "ding", t: G9.fin - 0.05, v: 0.6 },
   { s: "whoosh", t: G10.man, v: 0.5 }, { s: "pop", t: G10.man, v: 0.5 }, { s: "pop", t: G10.fri, v: 0.6 }, { s: "pop", t: G10.tib, v: 0.6 },
 ];

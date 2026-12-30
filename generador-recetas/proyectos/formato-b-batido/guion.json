@@ -109,11 +109,15 @@
   },
   {
    "id": "s08",
-   "titulo": "APORTA",
+   "titulo": "EN TU CUERPO",
    "lineas": [
     {
      "id": "s08a",
-     "txt": "La avena tiene *fibra*, que te deja lleno, y el plátano trae *potasio*."
+     "txt": "La fibra de la *avena* ayuda a que tu *intestino* funcione con normalidad."
+    },
+    {
+     "id": "s08b",
+     "txt": "Y el *potasio* del plátano ayuda a mantener la *presión* normal, para que tu *corazón* trabaje tranquilo."
     }
    ]
   },
