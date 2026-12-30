@@ -3,3 +3,4 @@ voz/modelo/
 __pycache__/
 descargas/
 proyectos/**/*.mp4
+proyectos/*/revision/

@@ -101,22 +101,30 @@ Pon solo los de tu receta: plato, pop (cada ingrediente o etiqueta), hervor, chi
 - **Cámara viva**: cada escena es un plano nuevo (otro recipiente u otro `cx`/`base`), con acercamiento lento (`z`).
 - **Último paso**: «… y listo» con `Listo` y un ding.
 
-## LOTE DIARIO (5 vídeos al día en Google Drive)
+## LOTE DIARIO (5 vídeos al día en FORMATO B, en Google Drive)
 
-Cuando te pidan «el lote diario» (lo lanza una tarea programada cada noche), haz esto. Sin preguntas: es automático.
+Cuando te pidan «el lote diario» (lo lanza una tarea programada cada día), haz esto sin preguntas. Desde el 30-12-2026 TODOS los vídeos son
+**Formato B** (el estilo nuevo, sin presentador: luz de color por paso, objetos sobre la mesa, subtítulos sobre la madera, etiquetas arriba y
+la parte «en tu cuerpo» con anatomía en rayos X). Guía completa: `motor/src/formato/LEEME.md`. Referencias que copiar:
+`motor/src/episodios/formato-b-sandia/escenas.tsx` y `formato-b-batido/escenas.tsx`. Ya no se usa `herramientas/video.mjs` ni DR. Salud.
 
-1. **Preparar**: en `generador-recetas/`, si falta `node_modules`, `voz/modelo` o el modelo de Whisper, instala como en «instalar». Arranca el panel en segundo plano (el motor usa solo el Chromium de `/opt/pw-browsers`): `node servidor.mjs &` y espera a «listo».
-2. **Fecha**: la de República Dominicana, `TZ=America/Santo_Domingo date +%F` (AAAA-MM-DD). Si `registro-lotes.json` ya tiene un lote con esa fecha, no hagas otro (son 5 vídeos al día, no más): termina diciendo que el de hoy ya estaba hecho.
-3. **Drive**: hay dos carpetas «Remedios Caseros», una dentro de la otra:
-   - **Salida** (la de fuera, id `1vz0bRAM1gwkF4XJFIJifyE02-2qpDR0d`): aquí van las subcarpetas con fecha y `registro-lotes.json`.
-   - **Material** (la de dentro, id `1ffGlkf90awG1nCwjtJJwzT6i0HVUN_nY`): los reels de referencia, en pares `….720p.mp4` (imagen) y `….audio.mp4` (voz). No escribas nada aquí.
-   El registro está en el repositorio: `generador-recetas/registro-lotes.json`, con `audiosUsados` (ids de Drive), `titulos` (recetas ya hechas) y `lotes`. Hay una copia en la carpeta de salida de Drive, pero el conector no puede editar su contenido: manda la del repositorio.
-4. **Vídeos 1 y 2 · remedios**: busca en la carpeta de material con `parentId = '1ffGlkf90awG1nCwjtJJwzT6i0HVUN_nY' and title contains 'audio'` 2 audios que no estén en `audiosUsados`, descárgalos (el conector los guarda en archivos) y ejecuta `node herramientas/video.mjs audio <archivo>` con cada uno. La voz dice su texto tal cual y se le añade la parte «en qué te ayuda». Si ya no quedan audios sin usar, haz esos remedios con `idea "Remedios de la abuela"` (u otra categoría de remedios) y dilo en el resumen.
-5. **Vídeos 3 y 4 · comidas**: 2 veces `EVITAR="<titulos separados por | >" node herramientas/video.mjs idea "Comidas naturales" "<variante>"`, con 2 variantes distintas, rotando (Desayunos, Almuerzos rápidos, Cenas ligeras, Con legumbres, Bowls y ensaladas, Sopas y cremas).
-6. **Vídeo 5 · postre**: igual con `"Postres naturales"` (Sin azúcar añadida, Con fruta, Sin horno, Con avena, Con cacao, Helados naturales).
-   Cada comando imprime en su última línea un JSON con `id`, `titulo`, `video` (ruta del MP4 de 1080×1920) y `redes` (`titulo`, `descripcion`, `hashtags`). Si uno falla, reinténtalo una vez; si vuelve a fallar, sigue con los demás y dilo en el resumen.
-7. **Revisar subtítulos antes de subir**: de cada vídeo saca una tira con dos fotogramas por segundo de la zona de subtítulos (`ffmpeg -i video.mp4 -vf "fps=2,crop=1080:420:0:1100,scale=360:-1,tile=4x30" -frames:v 1 tira.jpg`) y mírala. Cada trozo debe leerse limpio: sin restos de la frase anterior debajo, sin letras cortadas, sin palabras que no estén en el guion y sin tapar etiquetas. Si un vídeo falla, vuelve a renderizarlo con `node motor/_rerender.mjs <id>` (conserva escenas y voz) y revisa otra vez; si sigue mal, no lo subas y dilo en el resumen.
-8. **Subir**: crea (o reutiliza si ya existe) la subcarpeta con la fecha dentro de la carpeta de salida. El conector solo acepta archivos de hasta ~7 MB: comprime antes cada vídeo con `herramientas/para_drive.sh <video.mp4> <video_drive.mp4>` (sigue en 1080×1920) y sube el `video_drive.mp4` con `create_file` (`base64Content` = referencia `sha256:<hash>:<ruta>`, `contentMimeType: video/mp4`, `disableConversionToGoogleType: true`), con el nombre `1 - Remedio - <titulo>.mp4`, `2 - Remedio - …`, `3 - Comida - …`, `4 - Comida - …`, `5 - Postre - …`.
-9. **Hoja para redes**: en la misma subcarpeta crea la hoja «Publicaciones <fecha>» con `create_file` (`textContent` en CSV, `contentMimeType: text/csv`; se convierte en Hoja de cálculo de Google). Columnas: `N.º, Tipo, Archivo, Título, Descripción, Hashtags`. Si `redes` falta, escríbelos tú: título de máx. 70 caracteres con gancho, descripción de 2-3 frases naturales y 8-12 hashtags en español.
-10. **Registro**: añade los ids de los audios usados, los 5 títulos y el lote (fecha e id de la carpeta) a `generador-recetas/registro-lotes.json` y haz commit. En Drive, manda a la papelera la copia vieja (`trash_file`, busca `title = 'registro-lotes.json'` en la carpeta de salida) y sube la nueva con `create_file`.
-11. **Resumen**: termina con los 5 títulos, el enlace de la subcarpeta y cualquier fallo.
+1. **Fecha**: la de República Dominicana, `TZ=America/Santo_Domingo date +%F`. Si `registro-lotes.json` ya tiene un lote con esa fecha, termina diciendo que el de hoy ya estaba hecho.
+2. **Los 5 del día** (sin repetir `titulos` del registro), uno de cada:
+   1. **Comida** natural (desayuno, almuerzo o cena sana);
+   2. **Remedio para el cuerpo**, rotando la parte cada día: pelo, uñas, piel, ojos, huesos y dientes, músculos, corazón, intestino, riñones, defensas, cerebro y concentración, energía, garganta, estómago, sueño;
+   3. **Bebida** (jugo, agua fresca, batido, infusión, té);
+   4. **Postre** natural;
+   5. **Otro remedio para el cuerpo** con OTRA parte distinta del 2.
+   Elige con la tabla `prompts/beneficios.md`: cada receta tiene que tener ingredientes que de verdad aporten el nutriente de la parte que se nombra.
+3. **Por cada vídeo** (`<id>` = `fb-<fecha>-<n>-<palabra>`):
+   1. Escribe `proyectos/<id>/guion.json` como el de `formato-b-sandia` (gancho con dato real, 4–6 pasos muy cortos, la escena «EN TU CUERPO» con 2 líneas que nombran cada órgano o parte y dicen POR QUÉ le ayuda, servir y cierre con «guárdala/compártelo» + pregunta de dos opciones). Entre 35 y 55 s. Honestidad de la tabla: nunca «cura, limpia, desintoxica, elimina enfermedades, hace crecer el pelo».
+   2. `herramientas/formato_b.sh <id> voz` (voz clonada `mi_voz`; repite sola las líneas mal leídas).
+   3. Escribe `motor/src/episodios/<id>/escenas.tsx` (ingredientes dibujados de perfil, un protagonista por paso, cada cosa pasa en la palabra que se dice con `W`, etiquetas `Chip` a `CY=190`, `COLORES`, `CORTE_SECO`, `SONIDOS`). La parte del cuerpo con `formato/anatomia.tsx`; si la parte no existe todavía (pelo, uñas, piel, ojos, huesos…), dibújala allí como un primer plano nuevo con el mismo estilo (fondo azul oscuro, translúcido, brillo y partículas que llegan) y documéntala en el LEEME.
+   4. **Verifica siempre**: `herramientas/formato_b.sh <id> fotos <t…>` con un tiempo por paso y mira la hoja: objetos grandes y dentro de la pantalla, nada tapado por las etiquetas o los subtítulos, cada acción en su palabra. Corrige y repite.
+   5. `herramientas/formato_b.sh <id> video` y mira `revision/hoja.jpg` y `revision/tira.jpg` (subtítulos limpios, sin restos ni letras cortadas). Si algo falla, corrige y vuelve a renderizar.
+4. **Drive** (carpeta de salida «Remedios Caseros», id `1vz0bRAM1gwkF4XJFIJifyE02-2qpDR0d`; no escribas en la de material):
+   1. crea (o reutiliza) la subcarpeta con la fecha;
+   2. comprime cada vídeo con `herramientas/para_drive.sh <video.mp4> <video_drive.mp4>` y súbelo con `create_file` (`base64Content` = `sha256:<hash>:<ruta>`, `contentMimeType: video/mp4`, `disableConversionToGoogleType: true`), con el nombre `1 - Comida - <título>.mp4`, `2 - Remedio - …`, `3 - Bebida - …`, `4 - Postre - …`, `5 - Remedio - …`;
+   3. crea en la misma subcarpeta la nota «Títulos y hashtags <fecha>» (`create_file` con `textContent`, `contentMimeType: text/plain`): por cada vídeo, su número y título de redes (máx. 70 caracteres, con gancho) y debajo exactamente **5 hashtags** en español.
+5. **Registro**: añade los 5 títulos y el lote (fecha e id de la carpeta) a `registro-lotes.json`; haz commit de `proyectos/<id>`, `motor/src/episodios/<id>`, `motor/public/ep/<id>` y lo que cambies del kit, y push a la rama de trabajo. En Drive manda a la papelera la copia vieja de `registro-lotes.json` y sube la nueva.
+6. **Resumen**: los 5 títulos, el enlace de la subcarpeta y cualquier fallo.

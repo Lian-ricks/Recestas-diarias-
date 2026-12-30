@@ -39,7 +39,18 @@ Cada fila: organo (id del motor) · nutriente · qué hace (frase permitida) · 
 - energia · hierro, magnesio, vitamina C · ayudan a reducir el cansancio y la fatiga · frijoles, cacao, naranja
 - energia · carbohidratos · dan energía; los de la fruta y la avena vienen con fibra · avena, plátano, mango, arroz
 
-PROHIBIDO aunque sea popular: «cura», «previene el cáncer», «desintoxica», «limpia el hígado o los riñones», «quema grasa», «baja de peso», «sustituye al médico», «elimina toxinas», números de enfermedad.
+- pelo · zinc · contribuye a mantener el cabello normal · frijoles, carne, sésamo, semillas de calabaza, avena
+- pelo · biotina · contribuye a mantener el cabello normal · huevo, maní, almendras, aguacate
+- pelo · selenio · contribuye a mantener el cabello normal · nuez de Brasil, huevo, pescado
+- unas · zinc · contribuye a mantener las uñas normales · frijoles, carne, sésamo, semillas de calabaza
+- unas · selenio · contribuye a mantener las uñas normales · nuez de Brasil, huevo, pescado
+- piel · zinc · contribuye a mantener la piel normal · frijoles, carne, sésamo, semillas de calabaza
+- piel · biotina · contribuye a mantener la piel normal · huevo, maní, almendras
+- dientes · calcio · es necesario para mantener los dientes normales · leche, yogur, queso, sésamo
+- huesos · vitamina D · contribuye a mantener los huesos normales (el sol y el pescado azul) · salmón, sardina, huevo
+- sueno · tradición · la manzanilla y la leche tibia se toman por tradición antes de dormir (decirlo como tradición) · manzanilla, leche
+
+PROHIBIDO aunque sea popular: «hace crecer el pelo», «quita las canas», «uñas irrompibles», «borra arrugas», «cura», «previene el cáncer», «desintoxica», «limpia el hígado o los riñones», «quema grasa», «baja de peso», «sustituye al médico», «elimina toxinas», números de enfermedad.
 
 NÚMEROS QUE SE PUEDEN DECIR (redondeados como en las fuentes, para convertirlos en objetos):
 - un plátano mediano: unos 420 mg de potasio (≈ una décima parte de lo que necesitas al día)
