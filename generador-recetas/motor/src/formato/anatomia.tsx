@@ -49,6 +49,9 @@ const DELGADO: [number, number][] = (() => {
 const ESOFAGO: [number, number][] = Array.from({ length: 16 }, (_, i) => [550 + 8 * Math.sin(i * 0.4), lerp(470, 790, i / 15)]);
 const RECORRIDO_DIG: [number, number][] = [...ESOFAGO, [590, 840], [612, 900], [600, 960], [470, 1000], ...DELGADO];
 const AORTA: [number, number][] = [[255, 1100], [262, 950], [275, 800], [300, 640], [360, 585], [440, 600], [500, 640], [535, 680], [560, 715]];
+// agua por la sangre a los riñones y de ahí, por los uréteres, a la vejiga (izquierdo y derecho)
+const RENAL_I: [number, number][] = [[556, 760], [556, 900], [552, 960], [520, 990], [488, 1002], [482, 1030], [494, 1060], [508, 1120], [522, 1180], [532, 1222]];
+const RENAL_D: [number, number][] = [[556, 760], [556, 900], [560, 960], [580, 990], [598, 1002], [602, 1030], [590, 1060], [574, 1120], [560, 1180], [548, 1222]];
 const linea = (pts: [number, number][]) => "M" + pts.map(([x, y]) => `${x.toFixed(1)} ${y.toFixed(1)}`).join(" L");
 const punto = (pts: [number, number][], u: number): [number, number] => {
   const f = clamp(u) * (pts.length - 1), i = Math.min(pts.length - 2, Math.floor(f)), r = f - i;
@@ -79,10 +82,27 @@ const Brillo: React.FC<{ id: string; children: React.ReactNode; u: number; color
     </g>
   );
 
+const Rinones: React.FC<{ t: number; u: number }> = ({ t, u }) => (
+  <g>
+    <Brillo id={`brRin${u > 0 ? "A" : "B"}`} u={u} color="#FF9A8A"><path d={RINON} transform="translate(470 1010) scale(0.42) rotate(10)" /><path d={RINON} transform="translate(610 1010) scale(-0.42 0.42) rotate(10)" /></Brillo>
+    {/* arterias renales y uréteres */}
+    <path d="M556 960 L500 1000 M556 960 L590 1000" stroke="#C8343C" strokeWidth={7} fill="none" strokeLinecap="round" />
+    <path d={linea(RENAL_I.slice(5))} stroke="#E8C9A0" strokeWidth={7} fill="none" strokeLinecap="round" />
+    <path d={linea(RENAL_D.slice(5))} stroke="#E8C9A0" strokeWidth={7} fill="none" strokeLinecap="round" />
+    <path d={RINON} transform="translate(470 1010) scale(0.42) rotate(10)" fill="url(#anRin)" />
+    <path d={RINON} transform="translate(610 1010) scale(-0.42 0.42) rotate(10)" fill="url(#anRin)" />
+    {[470, 610].map((x, i) => <ellipse key={x} cx={x - (i ? -10 : 10)} cy={990} rx={9} ry={16} fill="#FFFFFF" opacity={0.25} />)}
+    {/* vejiga */}
+    <path d="M512 1215 Q540 1200 568 1215 Q584 1245 562 1268 Q540 1280 518 1268 Q496 1245 512 1215Z" fill="#E7B48A" opacity={0.9} />
+    <path d={`M520 1222 Q540 1214 560 1222`} stroke="#FFF2D8" strokeWidth={4} fill="none" opacity={0.6 + 0.3 * Math.sin(t * 3)} />
+  </g>
+);
+
 export type Activo = { digestivo?: number; corazon?: number; rinones?: number; higado?: number };
+type Flujo_ = { at: number; color: string };
 
 /** el cuerpo en rayos X con los órganos. `activo` 0..1 enciende cada sistema; `dig` y `cor` = momento en que empieza su flujo */
-export const Anatomia: React.FC<{ t: number; foco: Foco; activo: Activo; dig?: { at: number; color: string }; cor?: { at: number; color: string }; aparece?: number }> = ({ t, foco, activo, dig, cor, aparece = 1 }) => {
+export const Anatomia: React.FC<{ t: number; foco: Foco; activo: Activo; dig?: Flujo_; cor?: Flujo_; rin?: Flujo_; aparece?: number }> = ({ t, foco, activo, dig, cor, rin, aparece = 1 }) => {
   const late = Math.pow(Math.max(0, Math.sin(t * Math.PI * 2 * 1.2)), 6);
   const ac = activo.corazon ?? 0, ad = activo.digestivo ?? 0, ar = activo.rinones ?? 0, ah = activo.higado ?? 0;
   const tenue = (u: number) => 0.5 + 0.5 * u;
@@ -133,12 +153,8 @@ export const Anatomia: React.FC<{ t: number; foco: Foco; activo: Activo; dig?: {
           <path d={PULMON} transform="translate(495 700) scale(0.62)" fill="#9FD4FF" />
           <path d={PULMON} transform="translate(585 700) scale(-0.62 0.62)" fill="#9FD4FF" />
         </g>
-        {/* riñones (detrás) */}
-        <g opacity={tenue(ar)}>
-          <Brillo id="brRin" u={ar} color="#FF9A8A"><path d={RINON} transform="translate(470 1010) scale(0.42) rotate(10)" /><path d={RINON} transform="translate(610 1010) scale(-0.42 0.42) rotate(10)" /></Brillo>
-          <path d={RINON} transform="translate(470 1010) scale(0.42) rotate(10)" fill="url(#anRin)" opacity={0.85} />
-          <path d={RINON} transform="translate(610 1010) scale(-0.42 0.42) rotate(10)" fill="url(#anRin)" opacity={0.85} />
-        </g>
+        {/* riñones (detrás, tenues) */}
+        <g opacity={0.5 * (1 - ar)}><Rinones t={t} u={0} /></g>
         {/* hígado */}
         <g opacity={tenue(Math.max(ah, ad * 0.6))}>
           <Brillo id="brHig" u={ah} color="#FF9A7A"><path d={HIGADO} transform="translate(485 870) scale(0.52) rotate(-8)" /></Brillo>
@@ -146,7 +162,7 @@ export const Anatomia: React.FC<{ t: number; foco: Foco; activo: Activo; dig?: {
           <path d="M420 850 Q470 835 530 845" stroke="#F0A08A" strokeWidth={5} fill="none" opacity={0.5} strokeLinecap="round" />
         </g>
         {/* aparato digestivo: esófago, estómago, intestino grueso y delgado */}
-        <g opacity={tenue(ad)}>
+        <g opacity={tenue(ad) * (1 - 0.8 * ar)}>
           <Brillo id="brDig" u={ad} color="#FFB09A">
             <path d={ESTOMAGO} transform="translate(612 905) scale(0.55) rotate(8)" />
             <path d={linea(DELGADO)} fill="none" strokeWidth={40} />
@@ -165,6 +181,8 @@ export const Anatomia: React.FC<{ t: number; foco: Foco; activo: Activo; dig?: {
           <path d={linea(DELGADO.map(([x, y]) => [x - 2, y - 5] as [number, number]))} stroke="#F7C2B6" strokeWidth={7} fill="none" strokeLinejoin="round" strokeLinecap="round" opacity={0.7} />
           {dig && <Flujo t={t} at={dig.at} pts={RECORRIDO_DIG} color={dig.color} n={22} vel={0.32} r={7} seed={3} />}
         </g>
+        {/* riñones delante cuando se nombran, con uréteres, vejiga y el agua que los recorre */}
+        {ar > 0.01 && <g opacity={ar}><Rinones t={t} u={ar} />{rin && <><Flujo t={t} at={rin.at} pts={RENAL_I} color={rin.color} n={10} vel={0.42} r={7} seed={11} /><Flujo t={t} at={rin.at + 0.2} pts={RENAL_D} color={rin.color} n={10} vel={0.42} r={7} seed={12} /></>}</g>}
         {/* corazón con aorta y vena cava; late */}
         <g opacity={tenue(ac)}>
           <Brillo id="brCor" u={ac * (0.7 + 0.3 * late)} color="#FF6A6A"><path d={CORAZON} transform={`translate(565 725) scale(${0.42 * (1 + 0.07 * late)}) rotate(-18)`} /></Brillo>

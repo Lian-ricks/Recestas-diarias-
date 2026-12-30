@@ -1,0 +1,14 @@
+{"titulo": "Agua fresca de sandía, pepino y limón", "formato": "B", "plato": "bebida", "colorPlato": "#F07A84",
+ "ingredientes": [{"nombre": "Sandía", "tipo": "sandia"}, {"nombre": "Pepino", "tipo": "pepino"}, {"nombre": "Limón", "tipo": "limon"}, {"nombre": "Menta", "tipo": "hoja"}],
+ "redes": {"titulo": "Sandía + pepino: el agua fresca que te hidrata de verdad", "descripcion": "Dos tazas de sandía, medio pepino pelado, el jugo de un limón y agua fría: treinta segundos en la licuadora y listo. El agua de la sandía y el pepino ayuda a tus riñones, y su potasio, a la presión normal. Guárdala para el próximo día de calor.", "hashtags": "#aguafresca #sandia #pepino #limon #bebidasnaturales #recetasnaturales #hidratacion #recetasfaciles #verano #comidasana"},
+ "escenas": [
+  {"id": "s01", "titulo": "GANCHO", "lineas": [{"id": "s01a", "txt": "¿Sabías que más del noventa por ciento de la *sandía* es *agua*?"}, {"id": "s01b", "txt": "Con ella, un *pepino* y un *limón* haces un agua fresca que te *hidrata* de verdad."}]},
+  {"id": "s02", "titulo": "SANDÍA", "lineas": [{"id": "s02a", "txt": "Corta dos tazas de *sandía* en cubos, sin la cáscara verde."}]},
+  {"id": "s03", "titulo": "PEPINO", "lineas": [{"id": "s03a", "txt": "Pela medio *pepino* y córtalo en *rodajas*."}]},
+  {"id": "s04", "titulo": "LICUADORA", "lineas": [{"id": "s04a", "txt": "Todo a la *licuadora*, con el jugo de un *limón*."}]},
+  {"id": "s05", "titulo": "LICUAR", "lineas": [{"id": "s05a", "txt": "Agrega un vaso de *agua* fría y licúa *treinta* segundos."}]},
+  {"id": "s06", "titulo": "COLAR", "lineas": [{"id": "s06a", "txt": "Cuélala si la quieres más *ligera*."}]},
+  {"id": "s07", "titulo": "EN TU CUERPO", "lineas": [{"id": "s07a", "txt": "El agua de la sandía y el pepino ayuda a tus *riñones* a eliminar *desechos* por la orina."}, {"id": "s07b", "txt": "Y su *potasio* ayuda a mantener la *presión* normal, que cuida a tu *corazón*."}]},
+  {"id": "s08", "titulo": "SERVIR", "lineas": [{"id": "s08a", "txt": "Sírvela con *hielo* y unas hojas de *menta*."}]},
+  {"id": "s09", "titulo": "CIERRE", "lineas": [{"id": "s09a", "tipo": "cta", "txt": "Guárdala para el próximo día de *calor*."}, {"id": "s09b", "tipo": "pregunta", "txt": "¿La prefieres con *menta* o con *jengibre*?"}]}
+ ]}
