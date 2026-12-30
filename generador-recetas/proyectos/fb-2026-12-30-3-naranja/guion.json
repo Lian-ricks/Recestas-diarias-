@@ -1,0 +1,95 @@
+{
+ "titulo": "Jugo de naranja con zanahoria",
+ "formato": "B",
+ "tipoLote": "Bebida",
+ "redes": {
+  "titulo": "Naranja + zanahoria: el jugo que ayuda a tus ojos y tu piel",
+  "hashtags": "#jugonatural #naranja #zanahoria #bebidasnaturales #vitaminac"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "lineas": [
+    {
+     "id": "s01a",
+     "txt": "Una sola *naranja* trae casi toda la *vitamina* C que necesitas en el día."
+    },
+    {
+     "id": "s01b",
+     "txt": "Júntala con *zanahoria* y verás."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "NARANJAS",
+   "lineas": [
+    {
+     "id": "s02a",
+     "txt": "Exprime dos *naranjas* y cuela las *semillas*."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "ZANAHORIA",
+   "lineas": [
+    {
+     "id": "s03a",
+     "txt": "Pela una *zanahoria* y córtala en *trocitos*."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "LICUAR",
+   "lineas": [
+    {
+     "id": "s04a",
+     "txt": "Licúa la zanahoria con el *jugo* y medio vaso de *agua*."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "SERVIR",
+   "lineas": [
+    {
+     "id": "s05a",
+     "txt": "Sírvelo enseguida, con *hielo*."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "EN TU CUERPO",
+   "lineas": [
+    {
+     "id": "s06a",
+     "txt": "La vitamina *A* de la zanahoria contribuye a mantener la *visión* normal de tus *ojos*."
+    },
+    {
+     "id": "s06b",
+     "txt": "Y la vitamina *C* de la naranja ayuda a formar *colágeno* para tu *piel*."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "CIERRE",
+   "lineas": [
+    {
+     "id": "s07a",
+     "txt": "Mándaselo a quien siempre dice que no le gusta la *zanahoria*.",
+     "tipo": "cta"
+    },
+    {
+     "id": "s07b",
+     "txt": "¿Lo tomas *colado* o con *pulpa*?",
+     "tipo": "pregunta"
+    }
+   ]
+  }
+ ]
+}
