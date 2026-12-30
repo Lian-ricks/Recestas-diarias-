@@ -1,0 +1,95 @@
+{
+ "titulo": "Yogur con fresas y ajonjolí tostado",
+ "formato": "B",
+ "tipoLote": "Postre",
+ "redes": {
+  "titulo": "El postre de yogur que también cuida tus huesos",
+  "hashtags": "#postresaludable #yogur #fresas #postrefacil #sinhorno"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "lineas": [
+    {
+     "id": "s01a",
+     "txt": "Un postre que no lleva *horno* ni *azúcar* y además cuida tus *huesos*."
+    },
+    {
+     "id": "s01b",
+     "txt": "Solo yogur, *fresas* y *ajonjolí*."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "TOSTAR",
+   "lineas": [
+    {
+     "id": "s02a",
+     "txt": "Tuesta dos cucharadas de *ajonjolí* en una sartén, sin *aceite*, hasta que se dore."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "FRESAS",
+   "lineas": [
+    {
+     "id": "s03a",
+     "txt": "Lava las *fresas*, quítales las *hojas* y pártelas a la *mitad*."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "CAPAS",
+   "lineas": [
+    {
+     "id": "s04a",
+     "txt": "En un vaso, una capa de *yogur*, otra de *fresas*, y repite."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "REMATE",
+   "lineas": [
+    {
+     "id": "s05a",
+     "txt": "Arriba, el ajonjolí *tostado* y un hilo de *miel*."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "EN TU CUERPO",
+   "lineas": [
+    {
+     "id": "s06a",
+     "txt": "El *calcio* del yogur y del ajonjolí es necesario para mantener tus *huesos* normales."
+    },
+    {
+     "id": "s06b",
+     "txt": "Y también tus *dientes*."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "CIERRE",
+   "lineas": [
+    {
+     "id": "s07a",
+     "txt": "Guárdalo para el próximo *antojo*.",
+     "tipo": "cta"
+    },
+    {
+     "id": "s07b",
+     "txt": "¿Lo prefieres con *fresas* o con *mango*?",
+     "tipo": "pregunta"
+    }
+   ]
+  }
+ ]
+}
