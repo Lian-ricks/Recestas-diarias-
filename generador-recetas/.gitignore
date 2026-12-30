@@ -4,3 +4,5 @@ __pycache__/
 descargas/
 proyectos/**/*.mp4
 proyectos/*/revision/
+proyectos/*/voz_clon/
+proyectos/*/video_drive.mp4
