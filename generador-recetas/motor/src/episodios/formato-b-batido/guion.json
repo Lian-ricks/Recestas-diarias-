@@ -1,0 +1,15 @@
+{"titulo": "Batido de plátano, avena y ajonjolí", "formato": "B", "plato": "bebida", "colorPlato": "#E6D3A8",
+ "ingredientes": [{"nombre": "Plátano", "tipo": "platano"}, {"nombre": "Avena", "tipo": "bol", "color": "#D8C095"}, {"nombre": "Ajonjolí", "tipo": "frasco", "color": "#E8D8A6"}, {"nombre": "Leche", "tipo": "leche"}],
+ "redes": {"titulo": "El batido que endulza el plátano, no el azúcar", "descripcion": "Plátano maduro, avena, ajonjolí remojado y un vaso de leche: un minuto en la licuadora y listo. La avena aporta fibra y el plátano, potasio. Mándaselo a quien sale sin desayunar.", "hashtags": "#batidosaludable #recetasnaturales #platano #avena #ajonjoli #desayunosaludable #sinazucar #recetasfaciles #comidasana"},
+ "escenas": [
+  {"id": "s01", "titulo": "GANCHO", "lineas": [{"id": "s01a", "txt": "¿Sabías que con un *plátano*, *avena* y *ajonjolí* haces un desayuno sin una gota de *azúcar*?"}, {"id": "s01b", "txt": "Lo dulce lo pone el *plátano*."}]},
+  {"id": "s02", "titulo": "REMOJO", "lineas": [{"id": "s02a", "txt": "Remoja dos cucharadas de *ajonjolí* en agua, una *hora*."}]},
+  {"id": "s03", "titulo": "POR QUÉ", "lineas": [{"id": "s03a", "txt": "Se *ablanda* y se licúa mucho mejor."}]},
+  {"id": "s04", "titulo": "CORTAR", "lineas": [{"id": "s04a", "txt": "Corta un plátano bien *maduro*: entre más pintas tenga, más *dulce*."}]},
+  {"id": "s05", "titulo": "LICUADORA", "lineas": [{"id": "s05a", "txt": "A la *licuadora*: el plátano, el ajonjolí escurrido y dos cucharadas de *avena*."}]},
+  {"id": "s06", "titulo": "LECHE", "lineas": [{"id": "s06a", "txt": "Un vaso de *leche*, de vaca o vegetal."}]},
+  {"id": "s07", "titulo": "LICUAR", "lineas": [{"id": "s07a", "txt": "Licúa un *minuto*, hasta que quede *cremoso*."}]},
+  {"id": "s08", "titulo": "APORTA", "lineas": [{"id": "s08a", "txt": "La avena tiene *fibra*, que te deja lleno, y el plátano trae *potasio*."}]},
+  {"id": "s09", "titulo": "SERVIR", "lineas": [{"id": "s09a", "txt": "Sírvelo frío, con una pizca de *canela*."}]},
+  {"id": "s10", "titulo": "CIERRE", "lineas": [{"id": "s10a", "tipo": "cta", "txt": "Mándaselo a ese amigo que sale de casa *sin desayunar*."}, {"id": "s10b", "tipo": "pregunta", "txt": "¿Lo tomarías *frío* o *tibio*?"}]}
+ ]}
