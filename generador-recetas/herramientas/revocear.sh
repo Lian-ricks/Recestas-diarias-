@@ -5,7 +5,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 ID="$1"; [ -n "$ID" ] && [ -d "proyectos/$ID" ] || { echo "no existe proyectos/$ID"; exit 1; }
 P="proyectos/$ID"; V="motor/public/ep/$ID/voz"
-/opt/qwentts/bin/python voz/narrar_clon.py "$P/guion.json" "$P/voz_clon"
+/opt/qwentts/bin/python voz/narrar_clon.py "$P/guion.json" "$P/voz_clon" --reanudar
 mkdir -p "$V.nueva"
 python3 voz/alinear.py "$P/guion.json" "$P/voz_clon" "$V.nueva" "$P/tiempos.json" "ep/$ID/voz"
 rm -rf "$V"; mv "$V.nueva" "$V"

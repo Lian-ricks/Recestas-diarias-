@@ -2,7 +2,7 @@
 
 Uso:  /opt/qwentts/bin/python voz/narrar_clon.py <guion.json> <carpeta_salida> [voz/clonadas/mi_voz] [--solo s01a,s03a]
 Cada línea se comprueba con Whisper: si no dice el texto del guion (o va demasiado rápida), se repite con otra semilla.
-Con --solo rehace solo esas líneas (guarda cada línea en <carpeta_salida>/lineas/).
+Con --reanudar sigue donde se quedó (usa las líneas ya guardadas). Con --solo rehace solo esas líneas (guarda cada línea en <carpeta_salida>/lineas/).
 Escribe <carpeta_salida>/s01.wav, s02.wav… (una por escena, cada línea leída tal cual) para voz/alinear.py.
 Instala el motor con:  bash herramientas/voz_clon_setup.sh
 """
@@ -11,7 +11,8 @@ import numpy as np, soundfile as sf, torch
 from num2words import num2words
 from qwen_tts import Qwen3TTSModel
 
-args = [a for a in sys.argv[1:] if not a.startswith("--solo")]
+reanudar = "--reanudar" in sys.argv  # reutiliza las líneas ya grabadas en <salida>/lineas (tras un reinicio)
+args = [a for a in sys.argv[1:] if not a.startswith("--solo") and a != "--reanudar"]
 solo = None
 for i, a in enumerate(sys.argv):
     if a == "--solo": solo = set(sys.argv[i + 1].split(","))
@@ -59,7 +60,7 @@ for e in guion["escenas"]:
     for l in e["lineas"]:
         n += 1
         f = os.path.join(out, "lineas", l["id"] + ".wav")
-        if solo is not None and l["id"] not in solo and os.path.exists(f):
+        if os.path.exists(f) and ((solo is not None and l["id"] not in solo) or (solo is None and reanudar)):
             a, sr = sf.read(f, dtype="float32")
         else:
             texto, mejor = limpio(l["txt"]), None
