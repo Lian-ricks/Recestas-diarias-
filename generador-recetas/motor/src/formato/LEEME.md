@@ -28,3 +28,11 @@ Como las partes finales de los reels de salud: cuerpo translúcido en rayos X, e
 La voz nombra cada órgano y dice POR QUÉ le ayuda, solo con beneficios de `prompts/beneficios.md`
 («la fibra ayuda a que tu intestino funcione con normalidad»); la cámara entra al órgano en la palabra que lo nombra.
 Nada de «limpia», «desintoxica» ni «elimina enfermedades». Ejemplo: escena s08 de `episodios/formato-b-batido`.
+
+## Primeros planos de partes del cuerpo (`formato/partes.tsx`)
+
+Para remedios de una parte que no está en la anatomía: `Pelo`, `Piel`, `Unas`, `Ojo` (prop `iris`), `Hueso` y `Dientes`.
+Todos con `{ t, u, at, color, z, o }`: `u` = encendido 0..1 (brillo y salud), `at` = segundo en que empiezan a llegar las
+partículas del nutriente, `color` de las partículas, `z` zoom extra y `o` opacidad (para fundir de uno a otro).
+Se dibujan en coordenadas de pantalla dentro de `<g transform={`translate(0 ${-DY})`}>` y dejan libre la franja de los
+subtítulos. Ejemplos: `episodios/fb-2026-12-30-2-pelo` (pelo → uñas → pelo), `-3-naranja` (ojo → piel), `-4-yogur` (hueso → dientes).

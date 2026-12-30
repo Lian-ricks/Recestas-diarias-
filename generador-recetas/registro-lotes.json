@@ -41,7 +41,12 @@
     "Infusión de cebolla morada, jengibre y limón",
     "Changua: sopa de leche con huevo",
     "Kongguksu: fideos en leche de soya helada",
-    "Chocolate santafereño: chocolate caliente con queso adentro"
+    "Chocolate santafereño: chocolate caliente con queso adentro",
+    "Bowl de frijoles negros con aguacate y tomate",
+    "Leche de almendras con semillas de calabaza",
+    "Jugo de naranja con zanahoria",
+    "Yogur con fresas y ajonjolí tostado",
+    "Té de jengibre, limón y miel"
   ],
   "lotes": [
     {
@@ -67,6 +72,10 @@
     {
       "fecha": "2026-12-28",
       "carpeta": "1QZ6a89wfhS097p-xDis6hlbdyRWeK4mQ"
+    },
+    {
+      "fecha": "2026-12-30",
+      "carpeta": "1fbVnp1FeqCyNx5PPwLhoX8oUThE37HWD"
     }
   ]
 }

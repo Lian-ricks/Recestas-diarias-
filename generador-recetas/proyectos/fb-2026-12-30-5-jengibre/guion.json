@@ -1,0 +1,95 @@
+{
+ "titulo": "Té de jengibre, limón y miel",
+ "formato": "B",
+ "tipoLote": "Remedio",
+ "redes": {
+  "titulo": "El té de la abuela para la garganta y el estómago",
+  "hashtags": "#tedejengibre #remedioscaseros #jengibre #infusiones #recetasdelaabuela"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "lineas": [
+    {
+     "id": "s01a",
+     "txt": "El té que te hacía la *abuela* cuando te dolía la *garganta*."
+    },
+    {
+     "id": "s01b",
+     "txt": "Jengibre, *limón* y *miel*."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "JENGIBRE",
+   "lineas": [
+    {
+     "id": "s02a",
+     "txt": "Corta un trocito de *jengibre* en láminas finas."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "HERVIR",
+   "lineas": [
+    {
+     "id": "s03a",
+     "txt": "Hiérvelo en dos tazas de *agua* durante diez *minutos*."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "LIMÓN",
+   "lineas": [
+    {
+     "id": "s04a",
+     "txt": "Apaga el fuego, cuélalo y exprime medio *limón*."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "MIEL",
+   "lineas": [
+    {
+     "id": "s05a",
+     "txt": "Cuando esté tibio, añade una cucharada de *miel*."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "EN TU CUERPO",
+   "lineas": [
+    {
+     "id": "s06a",
+     "txt": "Por tradición, la *miel* con limón se toma para calmar la *garganta*."
+    },
+    {
+     "id": "s06b",
+     "txt": "Y el *jengibre* se toma para el *estómago* revuelto."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "CIERRE",
+   "lineas": [
+    {
+     "id": "s07a",
+     "txt": "Compártelo con quien anda *resfriado*.",
+     "tipo": "cta"
+    },
+    {
+     "id": "s07b",
+     "txt": "¿Lo tomas con *miel* o sin *nada*?",
+     "tipo": "pregunta"
+    }
+   ]
+  }
+ ]
+}
