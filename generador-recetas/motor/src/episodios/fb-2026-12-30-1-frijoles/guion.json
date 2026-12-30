@@ -1,0 +1,95 @@
+{
+ "titulo": "Bowl de frijoles negros con aguacate y tomate",
+ "formato": "B",
+ "tipoLote": "Comida",
+ "redes": {
+  "titulo": "El bowl de frijoles que te deja lleno hasta la cena",
+  "hashtags": "#frijoles #comidasana #almuerzosaludable #recetasfaciles #bowl"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "lineas": [
+    {
+     "id": "s01a",
+     "txt": "¿Sabías que una taza de *frijoles* trae casi la *mitad* de la fibra que necesitas en el día?"
+    },
+    {
+     "id": "s01b",
+     "txt": "Con un *aguacate* y un *tomate* tienes almuerzo."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "FRIJOLES",
+   "lineas": [
+    {
+     "id": "s02a",
+     "txt": "Pon una taza de *frijoles* negros cocidos en el bol."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "TOMATE",
+   "lineas": [
+    {
+     "id": "s03a",
+     "txt": "Pica un *tomate* y media *cebolla* en cuadritos."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "AGUACATE",
+   "lineas": [
+    {
+     "id": "s04a",
+     "txt": "Abre el *aguacate*, quítale la *semilla* y córtalo en láminas."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "ALIÑO",
+   "lineas": [
+    {
+     "id": "s05a",
+     "txt": "Exprime un *limón*, una pizca de *sal* y un chorrito de *aceite*."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "EN TU CUERPO",
+   "lineas": [
+    {
+     "id": "s06a",
+     "txt": "La fibra de los frijoles ayuda a que tu *intestino* funcione con normalidad."
+    },
+    {
+     "id": "s06b",
+     "txt": "Y el *potasio* del aguacate ayuda a mantener la *presión* normal, que cuida a tu *corazón*."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "CIERRE",
+   "lineas": [
+    {
+     "id": "s07a",
+     "txt": "Compártelo con quien siempre almuerza a la *carrera*.",
+     "tipo": "cta"
+    },
+    {
+     "id": "s07b",
+     "txt": "¿Lo comes con *arroz* o con *tortilla*?",
+     "tipo": "pregunta"
+    }
+   ]
+  }
+ ]
+}

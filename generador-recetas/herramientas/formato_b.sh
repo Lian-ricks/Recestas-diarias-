@@ -32,7 +32,7 @@ sed -i "s#episodios/[^/]*/#episodios/$ID/#g" motor/src/ep.ts motor/src/actual.ts
 if [ "$MODO" = fotos ]; then
   D="$R/fotos-$(date +%s)"; mkdir -p "$D"
   ( cd motor && node _formato.mjs fotos "../$D" "$@" )
-  ffmpeg -v error -y -pattern_type glob -i "$D/f*.jpg" -vf "scale=240:-1,tile=$#x1" -frames:v 1 "$D/hoja.jpg"
+  ffmpeg -v error -y -pattern_type glob -i "$D/f*.jpg" -vf "scale=300:-1,tile=6x$(( ($# + 5) / 6 ))" -frames:v 1 "$D/hoja.jpg"
   echo "$D/hoja.jpg"
 elif [ "$MODO" = video ]; then
   ( cd motor && node _formato.mjs video "../$R/bruto.mp4" )
