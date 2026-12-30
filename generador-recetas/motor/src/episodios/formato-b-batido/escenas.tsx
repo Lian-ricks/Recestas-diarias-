@@ -2,7 +2,7 @@
 // luz de color por paso, subtítulos arriba. Todo es función pura de t y cada momento sale de la palabra que se dice (W).
 import React from "react";
 import {
-  Chip, BolVidrio, Cuenco, Licuadora, LIC_FONDO, VasoAlto, Jarra, ChorroF, CaeF, Cucharita, TablaF, TazaF, Listo, F, TOPE, mezcla,
+  Chip, BolVidrio, Cuenco, Licuadora, LIC_FONDO, VasoAlto, Jarra, ChorroF, CaeF, Cucharita, TablaF, TazaF, Colador, Listo, F, TOPE, mezcla,
   C, FONT_SANS, V, esc, k, io, outC, lerp, pop, rnd, clamp, vaiven,
 } from "../../kit";
 import { W, cae, salto, Apoyado, Cam, Destellos, Halo } from "../../formato/base";
@@ -100,10 +100,10 @@ const Burbujas: React.FC<{ t: number; x: number; y: number; ancho: number; alto:
 
 // ---------- momentos ----------
 const G1 = { pla: W("s01a", "plátano"), ave: W("s01a", "avena"), ajo: W("s01a", "ajonjolí"), gota: W("s01a", "gota"), azu: W("s01a", "azúcar"), dulce: W("s01b", "dulce"), pla2: W("s01b", "plátano") };
-const G2 = { s: esc("s02").s, cdas: W("s02a", "cucharadas"), dos: W("s02a", "dos"), ajo: W("s02a", "ajonjolí"), una: W("s02a", "una"), e: esc("s02").e };
+const G2 = { s: esc("s02").s, cdas: W("s02a", "cucharadas"), dos: W("s02a", "dos"), ajo: W("s02a", "ajonjolí"), una: W("s02a", "una"), agua: W("s02a", "agua"), e: esc("s02").e };
 const G3 = { s: esc("s03").s, abl: W("s03a", "ablanda"), lic: W("s03a", "licúa"), mej: W("s03a", "mejor"), e: esc("s03").e };
 const G4 = { s: esc("s04").s, pla: W("s04a", "plátano"), mad: W("s04a", "maduro"), pin: W("s04a", "pintas"), dul: W("s04a", "dulce"), pel: W("s04b", "pélalo"), cor: W("s04b", "córtalo"), rod: W("s04b", "rodajas"), fin: V("s04b").e, e: esc("s04").e };
-const G5 = { s: esc("s05").s, pla: W("s05a", "plátano"), ajo: W("s05a", "ajonjolí"), dos: W("s05a", "dos"), ave: W("s05a", "avena") };
+const G5 = { s: esc("s05").s, pla: W("s05a", "plátano"), ajo: W("s05a", "ajonjolí"), esc: W("s05a", "escurrido"), dos: W("s05a", "dos"), ave: W("s05a", "avena") };
 const G6 = { s: esc("s06").s, vaso: W("s06a", "vaso"), vaca: W("s06a", "vaca"), veg: W("s06a", "vegetal") };
 const G7 = { s: esc("s07").s, lic: W("s07a", "licúa"), min: W("s07a", "minuto"), cre: W("s07a", "cremoso"), e: esc("s07").e };
 const G8 = { s: esc("s08").s, ave: W("s08a", "avena"), fib: W("s08a", "fibra"), lle: W("s08a", "lleno"), pla: W("s08a", "plátano"), pot: W("s08a", "potasio") };
@@ -126,9 +126,9 @@ const S01: React.FC<{ t: number }> = ({ t }) => {
         <Apoyado x={830} m={salto(t, G1.ajo)}><FrascoSesamo x={830} s={0.85} /></Apoyado>
         {az.vis && fuera < 1 && (
           <g transform={`translate(${fuera * 900} ${-fuera * 700}) rotate(${fuera * 70} 540 ${TOPE})`}>
-            <Apoyado x={540} y={TOPE + 70} m={az} s={1.05}><g transform="translate(0 70)"><Azucarera x={540} /></g></Apoyado>
+            <Apoyado x={540} y={TOPE + 20} m={az} s={1.05}><g transform="translate(0 20)"><Azucarera x={540} /></g></Apoyado>
             {sello > 0 && (
-              <g transform={`translate(540 ${TOPE - 30}) scale(${sello}) rotate(-12)`} opacity={clamp(sello)}>
+              <g transform={`translate(540 ${TOPE - 95}) scale(${sello * 0.85}) rotate(-12)`} opacity={clamp(sello)}>
                 <circle r={150} fill="none" stroke={C.rojo} strokeWidth={24} />
                 <line x1={-106} y1={106} x2={106} y2={-106} stroke={C.rojo} strokeWidth={24} strokeLinecap="round" />
               </g>
@@ -151,12 +151,13 @@ const SemillasBol: React.FC<{ t: number; hincha?: number }> = ({ t, hincha = 1 }
     <CaeF t={t} a={G2.ajo + 0.05} x={20} y0={-460} y1={-34} n={55} ancho={300} dur={0.45} color={mezcla(SESAMO, "#F7EFD6", hincha - 1)} tam={26 * hincha} forma="grano" seed={8} />
   </g>
 );
+const NIVEL_BOL = (t: number) => 0.72 * outC(k(t, G2.agua + 0.15, G2.agua + 1.0));
 const BolSemillas: React.FC<{ t: number; hincha?: number; id: string }> = ({ t, hincha = 1, id }) => (
   <g>
     <defs><clipPath id={`sobre-${id}`}><rect x={0} y={-2000} width={1080} height={2000 + TOPE - BOL_H} /></clipPath></defs>
-    <BolVidrio x={540} ancho={BOL_ANCHO} nivel={0.72} id={id}><SemillasBol t={t} hincha={hincha} /></BolVidrio>
+    <BolVidrio x={540} ancho={BOL_ANCHO} nivel={NIVEL_BOL(t)} id={id}><SemillasBol t={t} hincha={hincha} /></BolVidrio>
     <g clipPath={`url(#sobre-${id})`} transform={`translate(540 ${TOPE})`}><SemillasBol t={t} hincha={hincha} /></g>
-    <Burbujas t={t} x={540} y={TOPE - 30} ancho={360} alto={BOL_H * 0.6} />
+    {NIVEL_BOL(t) > 0.5 && <Burbujas t={t} x={540} y={TOPE - 30} ancho={360} alto={BOL_H * 0.6} />}
   </g>
 );
 
@@ -165,6 +166,7 @@ const S02: React.FC<{ t: number }> = ({ t }) => {
   const bol = cae(t, G2.s - 0.2, 1000);
   const reloj = pop(t, G2.una, 0.35);
   const hora = k(t, G2.una, G2.e + 0.4);
+  const jarra = io(k(t, G2.agua - 0.35, G2.agua)) * (1 - io(k(t, G2.agua + 1.0, G2.agua + 1.3)));
   return (
     <g>
       <Cam cx={540} s={1.6 * (1 + 0.04 * io(k(t, G2.s, G2.e)))}>
@@ -172,8 +174,10 @@ const S02: React.FC<{ t: number }> = ({ t }) => {
         {bol.vis && <Apoyado x={540} m={bol}><BolSemillas t={t} id="b2" /></Apoyado>}
         <Cucharita t={t} at={G2.cdas + 0.05} x={600} y={TOPE - 420} color={SESAMO} />
         <Cucharita t={t} at={G2.ajo + 0.05} x={480} y={TOPE - 420} color={SESAMO} desde="izq" />
+        {jarra > 0 && <Jarra x={lerp(1200, 770, jarra)} y={630} giro={105 * jarra} nivel={1 - k(t, G2.agua + 0.15, G2.agua + 1.0)} color={F.agua} ancho={150} alto={200} asa />}
+        {jarra > 0.85 && <ChorroF x1={580} y1={690} x2={540} y2={TOPE - 50} u={k(t, G2.agua + 0.1, G2.agua + 1.05)} color={F.agua} ancho={30} />}
       </Cam>
-      {reloj > 0 && <g transform={`translate(880 360) scale(${reloj})`}><Reloj u={hora} /></g>}
+      {reloj > 0 && <g transform={`translate(200 360) scale(${reloj})`}><Reloj u={hora} /></g>}
       <Chip t={t} at={G2.dos} texto="2 CDAS DE AJONJOLÍ" y={CY} hasta={G2.una - 0.05} />
       <Chip t={t} at={G2.una} texto="1 HORA EN AGUA" y={CY} barra={hora} />
     </g>
@@ -282,7 +286,7 @@ const Contenido: React.FC<{ t: number; mueve?: number }> = ({ t, mueve = 0 }) =>
       if (u <= 0) return null;
       return <Rodaja key={i} x={r.dx * (0.5 + 0.5 * u)} y={lerp(-1150, LIC_FONDO - 30 + r.dy, u) - mueve * 8 * Math.sin(t * 3 + i)} rot={r.rot + (1 - u) * 120} />;
     })}
-    <CaeF t={t} a={G5.ajo + 0.05} x={10} y0={-620} y1={ALTO_PILA + 8} n={60} ancho={150} dur={0.6} color={mezcla(SESAMO, "#F7EFD6", 0.45)} tam={24} forma="grano" seed={12} />
+    <CaeF t={t} a={G5.esc + 0.3} x={10} y0={-600} y1={ALTO_PILA + 8} n={60} ancho={150} dur={0.6} color={mezcla(SESAMO, "#F7EFD6", 0.45)} tam={24} forma="grano" seed={12} />
     <CaeF t={t} a={G5.dos + 0.05} x={-10} y0={-620} y1={ALTO_PILA} n={45} ancho={170} dur={0.35} color={AVENA} tam={30} forma="grano" seed={7} />
     <CaeF t={t} a={G5.ave + 0.05} x={10} y0={-620} y1={ALTO_PILA - 8} n={45} ancho={170} dur={0.35} color="#C9AE7C" tam={30} forma="grano" seed={9} />
   </g>
@@ -298,6 +302,33 @@ const LicuadoraBatido: React.FC<{ t: number; id: string; licua?: number; tapa?: 
   );
 };
 
+/** colador con el ajonjolí remojado: entra a la izquierda, gotea sobre la mesa y en «escurrido» se vuelca en la licuadora */
+const ColadorSesamo: React.FC<{ t: number }> = ({ t }) => {
+  const entra = io(k(t, G5.ajo - 0.4, G5.ajo)), sale = io(k(t, G5.esc + 1.0, G5.esc + 1.35));
+  if (entra <= 0 || sale >= 1) return null;
+  const va = io(k(t, G5.esc - 0.1, G5.esc + 0.25)), vuelca = io(k(t, G5.esc + 0.2, G5.esc + 0.45)) * (1 - io(k(t, G5.esc + 0.8, G5.esc + 1.0)));
+  const x = lerp(lerp(-300, 330, entra), 530, va) - sale * 700, y = TOPE - 585;
+  const lleno = 1 - k(t, G5.esc + 0.3, G5.esc + 0.75), R = rnd(57);
+  const SES = mezcla(SESAMO, "#F7EFD6", 0.45);
+  return (
+    <g>
+      {/* gotas que caen del colador a la mesa mientras escurre */}
+      {va < 0.2 && Array.from({ length: 6 }, (_, i) => {
+        const u = ((t * 1.6 + i / 6) % 1 + 1) % 1;
+        return <ellipse key={i} cx={x - 60 + i * 24} cy={lerp(y + 90, TOPE - 8, u * u)} rx={6} ry={9} fill={F.agua} opacity={0.8 * (1 - u * 0.4)} />;
+      })}
+      {va < 0.3 && <ellipse cx={330} cy={TOPE + 4} rx={70 * k(t, G5.ajo, G5.ajo + 1)} ry={10} fill={F.agua} opacity={0.5} />}
+      <g transform={`translate(${x} ${y}) rotate(${vuelca * 38}) scale(-1 1)`}>
+        <Colador x={0} y={0} ancho={240} />
+        {lleno > 0 && Array.from({ length: 40 }, (_, i) => {
+          const gx = (R() - 0.5) * 190, gy = -4 - R() * 24 * lleno;
+          return <ellipse key={i} cx={gx} cy={gy} rx={8} ry={5} fill={SES} transform={`rotate(${R() * 180} ${gx} ${gy})`} />;
+        })}
+      </g>
+    </g>
+  );
+};
+
 // s05 · la licuadora cae y reciben el plátano, el ajonjolí y la avena
 const S05: React.FC<{ t: number }> = ({ t }) => {
   const lic = cae(t, G5.s - 0.2, 1100);
@@ -306,12 +337,12 @@ const S05: React.FC<{ t: number }> = ({ t }) => {
       <Cam cx={580} s={1.22 * (1 + 0.05 * io(k(t, G5.s, esc("s05").e)))}>
         <Halo x={580} y={TOPE - 330} r={430} id="h5" color="#D8FFD0" />
         {lic.vis && <Apoyado x={580} m={lic}><LicuadoraBatido t={t} id="l5" /></Apoyado>}
-        <Cucharita t={t} at={G5.ajo + 0.05} x={650} y={TOPE - 640} color={mezcla(SESAMO, "#F7EFD6", 0.45)} />
+        <ColadorSesamo t={t} />
         <Cucharita t={t} at={G5.dos + 0.05} x={520} y={TOPE - 640} color={AVENA} desde="izq" />
         <Cucharita t={t} at={G5.ave + 0.05} x={650} y={TOPE - 640} color={AVENA} />
       </Cam>
       <Chip t={t} at={G5.pla} texto="1 PLÁTANO" y={CY} hasta={G5.ajo - 0.05} />
-      <Chip t={t} at={G5.ajo} texto="AJONJOLÍ REMOJADO" y={CY} hasta={G5.dos - 0.05} />
+      <Chip t={t} at={G5.ajo} texto="AJONJOLÍ ESCURRIDO" y={CY} hasta={G5.dos - 0.05} />
       <Chip t={t} at={G5.dos} texto="2 CDAS DE AVENA" y={CY} />
     </g>
   );
@@ -503,9 +534,9 @@ export const SONIDOS: { s: Sfx; t: number; v?: number }[] = [
   { s: "pop", t: G1.pla, v: 0.6 }, { s: "pop", t: G1.ave, v: 0.6 }, { s: "pop", t: G1.ajo, v: 0.6 },
   { s: "plato", t: G1.gota - 0.25 + 0.42, v: 0.5 }, { s: "sello", t: G1.azu, v: 0.6 }, { s: "whoosh", t: G1.azu + 0.55, v: 0.4 }, { s: "dings", t: G1.dulce, v: 0.5 },
   { s: "plato", t: G2.s + 0.22, v: 0.5 }, { s: "pop", t: G2.dos, v: 0.6 }, { s: "rallar", t: G2.cdas + 0.05, v: 0.4 }, { s: "rallar", t: G2.ajo + 0.05, v: 0.4 },
-  { s: "tic", t: G2.una, v: 0.6 }, { s: "tic", t: G2.una + 0.5, v: 0.5 }, { s: "pop", t: G3.abl, v: 0.6 }, { s: "ding", t: G3.mej, v: 0.4 },
+  { s: "chorrito", t: G2.agua + 0.1, v: 0.8 }, { s: "tic", t: G2.una, v: 0.6 }, { s: "tic", t: G2.una + 0.5, v: 0.5 }, { s: "pop", t: G3.abl, v: 0.6 }, { s: "ding", t: G3.mej, v: 0.4 },
   ...Array.from({ length: CORTES }, (_, j) => ({ s: "corte" as Sfx, t: tCorte(j), v: 0.6 })), { s: "pop", t: G4.pla, v: 0.6 }, { s: "dings", t: G4.dul, v: 0.4 }, { s: "whoosh", t: G4.pel, v: 0.5 }, { s: "pop", t: G4.rod, v: 0.5 },
-  { s: "plato", t: G5.s + 0.22, v: 0.5 }, { s: "pop", t: G5.pla, v: 0.6 }, { s: "rallar", t: G5.ajo + 0.05, v: 0.4 }, { s: "rallar", t: G5.dos + 0.05, v: 0.4 }, { s: "rallar", t: G5.ave + 0.05, v: 0.4 },
+  { s: "plato", t: G5.s + 0.22, v: 0.5 }, { s: "pop", t: G5.pla, v: 0.6 }, { s: "chorrito", t: G5.ajo, v: 0.35 }, { s: "rallar", t: G5.esc + 0.3, v: 0.4 }, { s: "rallar", t: G5.dos + 0.05, v: 0.4 }, { s: "rallar", t: G5.ave + 0.05, v: 0.4 },
   { s: "pop", t: G6.vaso, v: 0.6 }, { s: "chorrito", t: G6.vaso + 0.2, v: 0.9 }, { s: "pop", t: G6.vaca, v: 0.5 }, { s: "pop", t: G6.veg, v: 0.5 },
   { s: "click", t: G7.s + 0.15, v: 0.8 }, { s: "molinillo", t: G7.lic, v: 1 }, { s: "ding", t: G7.cre + 0.1, v: 0.5 },
   { s: "pop", t: G8.fib, v: 0.6 }, { s: "logro", t: G8.lle, v: 0.4 }, { s: "pop", t: G8.pot, v: 0.6 },
