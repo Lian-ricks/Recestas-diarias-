@@ -1,0 +1,95 @@
+{
+ "titulo": "Tortilla de espinaca y huevo",
+ "formato": "B",
+ "tipoLote": "Comida",
+ "redes": {
+  "titulo": "La tortilla de 5 minutos que te deja lleno toda la mañana",
+  "hashtags": "#desayunosaludable #huevos #espinaca #recetasfaciles #comidasana"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "lineas": [
+    {
+     "id": "s01a",
+     "txt": "Un *huevo* trae unos seis gramos de *proteína*, y con *espinaca* es desayuno."
+    },
+    {
+     "id": "s01b",
+     "txt": "Y tu *hígado* y tus *huesos* salen ganando."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "HUEVOS",
+   "lineas": [
+    {
+     "id": "s02a",
+     "txt": "Bate dos *huevos* con una pizca de *sal*."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "ESPINACA",
+   "lineas": [
+    {
+     "id": "s03a",
+     "txt": "Pica media *cebolla* y un puñado de *espinaca*."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "SARTÉN",
+   "lineas": [
+    {
+     "id": "s04a",
+     "txt": "Saltéalas en la sartén con una gota de *aceite*."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "CUAJAR",
+   "lineas": [
+    {
+     "id": "s05a",
+     "txt": "Echa el *huevo* encima, tapa dos *minutos* y dale la *vuelta*."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "EN TU CUERPO",
+   "lineas": [
+    {
+     "id": "s06a",
+     "txt": "La *colina* del huevo contribuye al funcionamiento normal de tu *hígado*."
+    },
+    {
+     "id": "s06b",
+     "txt": "Y la *vitamina K* de la espinaca ayuda a mantener tus *huesos* normales."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "CIERRE",
+   "lineas": [
+    {
+     "id": "s07a",
+     "txt": "Guárdala para el desayuno de *mañana*.",
+     "tipo": "cta"
+    },
+    {
+     "id": "s07b",
+     "txt": "¿La comes con *pan* o con *arepa*?",
+     "tipo": "pregunta"
+    }
+   ]
+  }
+ ]
+}

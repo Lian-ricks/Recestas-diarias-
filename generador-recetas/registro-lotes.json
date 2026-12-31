@@ -46,7 +46,12 @@
     "Leche de almendras con semillas de calabaza",
     "Jugo de naranja con zanahoria",
     "Yogur con fresas y ajonjolí tostado",
-    "Té de jengibre, limón y miel"
+    "Té de jengibre, limón y miel",
+    "Tortilla de espinaca y huevo",
+    "Jugo de piña con pepino",
+    "Agua de coco con limón y hierbabuena",
+    "Arroz con leche y canela",
+    "Jugo de zanahoria con mango"
   ],
   "lotes": [
     {
@@ -76,6 +81,10 @@
     {
       "fecha": "2026-12-30",
       "carpeta": "1fbVnp1FeqCyNx5PPwLhoX8oUThE37HWD"
+    },
+    {
+      "fecha": "2026-12-31",
+      "carpeta": "1RV-IycFSKz9dJcDy7d4Wj_Rkc93E-ACa"
     }
   ]
 }

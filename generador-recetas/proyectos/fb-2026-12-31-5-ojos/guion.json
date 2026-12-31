@@ -1,0 +1,95 @@
+{
+ "titulo": "Jugo de zanahoria con mango",
+ "formato": "B",
+ "tipoLote": "Remedio",
+ "redes": {
+  "titulo": "Zanahoria y mango: la vitamina A que tus ojos necesitan",
+  "hashtags": "#ojos #vitaminaA #zanahoria #jugonatural #remedioscaseros"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "lineas": [
+    {
+     "id": "s01a",
+     "txt": "La *zanahoria* y el *mango* tienen algo en común: *vitamina A*."
+    },
+    {
+     "id": "s01b",
+     "txt": "Y tus *ojos* la necesitan."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "ZANAHORIA",
+   "lineas": [
+    {
+     "id": "s02a",
+     "txt": "Pela dos *zanahorias* y córtalas en trozos."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "MANGO",
+   "lineas": [
+    {
+     "id": "s03a",
+     "txt": "Saca la pulpa de un *mango* maduro."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "LICUAR",
+   "lineas": [
+    {
+     "id": "s04a",
+     "txt": "Licúalo con un vaso de *agua* hasta que quede *suave*."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "SERVIR",
+   "lineas": [
+    {
+     "id": "s05a",
+     "txt": "Cuélalo si lo quieres más *ligero* y sírvelo."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "EN TU CUERPO",
+   "lineas": [
+    {
+     "id": "s06a",
+     "txt": "La *vitamina A* contribuye a mantener la *visión* normal de tus *ojos*."
+    },
+    {
+     "id": "s06b",
+     "txt": "Y también ayuda a tus *defensas* a funcionar con normalidad."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "CIERRE",
+   "lineas": [
+    {
+     "id": "s07a",
+     "txt": "Compártelo con quien dice que no le gusta la *zanahoria*.",
+     "tipo": "cta"
+    },
+    {
+     "id": "s07b",
+     "txt": "¿Lo tomas *colado* o *espeso*?",
+     "tipo": "pregunta"
+    }
+   ]
+  }
+ ]
+}

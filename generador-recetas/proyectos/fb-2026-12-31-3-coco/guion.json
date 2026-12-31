@@ -1,0 +1,95 @@
+{
+ "titulo": "Agua de coco con limón y hierbabuena",
+ "formato": "B",
+ "tipoLote": "Bebida",
+ "redes": {
+  "titulo": "Un vaso de agua de coco trae tanto potasio como un plátano",
+  "hashtags": "#aguadecoco #bebidasnaturales #hidratacion #recetasfaciles #refrescante"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "lineas": [
+    {
+     "id": "s01a",
+     "txt": "Un vaso de *agua de coco* trae tanto *potasio* como un *plátano*."
+    },
+    {
+     "id": "s01b",
+     "txt": "Y con *limón* y *hierbabuena* sabe a vacaciones."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "COCO",
+   "lineas": [
+    {
+     "id": "s02a",
+     "txt": "Vierte dos vasos de *agua de coco* en una jarra."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "LIMÓN",
+   "lineas": [
+    {
+     "id": "s03a",
+     "txt": "Exprime un *limón* entero."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "HIERBABUENA",
+   "lineas": [
+    {
+     "id": "s04a",
+     "txt": "Machaca unas hojas de *hierbabuena* y échalas."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "HIELO",
+   "lineas": [
+    {
+     "id": "s05a",
+     "txt": "Añade *hielo*, remueve y sirve."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "EN TU CUERPO",
+   "lineas": [
+    {
+     "id": "s06a",
+     "txt": "Beber suficiente *agua* ayuda a tus *riñones* a eliminar desechos por la orina."
+    },
+    {
+     "id": "s06b",
+     "txt": "Y el *potasio* del coco ayuda a mantener la *presión* normal."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "CIERRE",
+   "lineas": [
+    {
+     "id": "s07a",
+     "txt": "Guárdala para el próximo día de *calor*.",
+     "tipo": "cta"
+    },
+    {
+     "id": "s07b",
+     "txt": "¿La tomas con *hielo* o *natural*?",
+     "tipo": "pregunta"
+    }
+   ]
+  }
+ ]
+}

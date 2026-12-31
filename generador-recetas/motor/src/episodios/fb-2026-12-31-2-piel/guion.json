@@ -1,0 +1,95 @@
+{
+ "titulo": "Jugo de piña con pepino",
+ "formato": "B",
+ "tipoLote": "Remedio",
+ "redes": {
+  "titulo": "Tu piel usa vitamina C para formar colágeno: este jugo te la da",
+  "hashtags": "#piel #jugonatural #pina #pepino #remedioscaseros"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "lineas": [
+    {
+     "id": "s01a",
+     "txt": "Tu *piel* necesita *colágeno*, y para formarlo usa *vitamina C*."
+    },
+    {
+     "id": "s01b",
+     "txt": "Este jugo de *piña* y *pepino* te la da."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "PIÑA",
+   "lineas": [
+    {
+     "id": "s02a",
+     "txt": "Corta dos tazas de *piña* en trozos."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "PEPINO",
+   "lineas": [
+    {
+     "id": "s03a",
+     "txt": "Pela medio *pepino* y córtalo en rodajas."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "LICUAR",
+   "lineas": [
+    {
+     "id": "s04a",
+     "txt": "Licúalo todo con un vaso de *agua* fría."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "SERVIR",
+   "lineas": [
+    {
+     "id": "s05a",
+     "txt": "Exprime medio *limón* y sírvelo con *hielo*."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "EN TU CUERPO",
+   "lineas": [
+    {
+     "id": "s06a",
+     "txt": "La *vitamina C* de la piña ayuda a formar *colágeno* para tu *piel*."
+    },
+    {
+     "id": "s06b",
+     "txt": "Y el *pepino* es casi todo *agua*, que ayuda a mantenerla *hidratada*."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "CIERRE",
+   "lineas": [
+    {
+     "id": "s07a",
+     "txt": "Compártelo con quien siempre se olvida de tomar *agua*.",
+     "tipo": "cta"
+    },
+    {
+     "id": "s07b",
+     "txt": "¿Lo tomas con *hielo* o sin *hielo*?",
+     "tipo": "pregunta"
+    }
+   ]
+  }
+ ]
+}

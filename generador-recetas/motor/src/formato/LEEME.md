@@ -36,3 +36,10 @@ Todos con `{ t, u, at, color, z, o }`: `u` = encendido 0..1 (brillo y salud), `a
 partículas del nutriente, `color` de las partículas, `z` zoom extra y `o` opacidad (para fundir de uno a otro).
 Se dibujan en coordenadas de pantalla dentro de `<g transform={`translate(0 ${-DY})`}>` y dejan libre la franja de los
 subtítulos. Ejemplos: `episodios/fb-2026-12-30-2-pelo` (pelo → uñas → pelo), `-3-naranja` (ojo → piel), `-4-yogur` (hueso → dientes).
+
+## Cierre común (`formato/cierre.tsx`)
+
+Desde el 31-12-2026 el cierre se escribe con `<Cierre t s e cta={{ at, tipo: "guardar" | "compartir" }} preg op1 op2 plato lados />`:
+el pedestal con el `plato` (dibujado con la base en `y = TOPE - 56`), el botón GUÁRDALA o COMPÁRTELO en la palabra del CTA,
+y las dos píldoras de la pregunta con la «o» en medio. `lados` son cosas apoyadas en la encimera que saltan en su palabra.
+Ejemplos: `episodios/fb-2026-12-31-*`. `Pildora` también se exporta.

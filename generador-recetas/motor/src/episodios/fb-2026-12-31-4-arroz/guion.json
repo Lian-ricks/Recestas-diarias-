@@ -1,0 +1,95 @@
+{
+ "titulo": "Arroz con leche y canela",
+ "formato": "B",
+ "tipoLote": "Postre",
+ "redes": {
+  "titulo": "El arroz con leche de la abuela también trae calcio",
+  "hashtags": "#arrozconleche #postresfaciles #postrecasero #canela #recetasdelaabuela"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "lineas": [
+    {
+     "id": "s01a",
+     "txt": "El postre de la *abuela* también trae *calcio*."
+    },
+    {
+     "id": "s01b",
+     "txt": "Arroz con *leche* y *canela*, en una sola olla."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "ARROZ",
+   "lineas": [
+    {
+     "id": "s02a",
+     "txt": "Hierve media taza de *arroz* en una taza de *agua*."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "LECHE",
+   "lineas": [
+    {
+     "id": "s03a",
+     "txt": "Cuando se seque, añade dos tazas de *leche*."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "CANELA",
+   "lineas": [
+    {
+     "id": "s04a",
+     "txt": "Echa una rama de *canela* y cocina a fuego *bajo*, removiendo."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "SERVIR",
+   "lineas": [
+    {
+     "id": "s05a",
+     "txt": "Endulza con una cucharada de *miel* y espolvorea *canela*."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "EN TU CUERPO",
+   "lineas": [
+    {
+     "id": "s06a",
+     "txt": "El *calcio* de la leche es necesario para mantener tus *huesos* normales."
+    },
+    {
+     "id": "s06b",
+     "txt": "Y también para mantener tus *dientes* normales."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "CIERRE",
+   "lineas": [
+    {
+     "id": "s07a",
+     "txt": "Compártelo con quien extraña el arroz de la *abuela*.",
+     "tipo": "cta"
+    },
+    {
+     "id": "s07b",
+     "txt": "¿Lo comes *frío* o *caliente*?",
+     "tipo": "pregunta"
+    }
+   ]
+  }
+ ]
+}
