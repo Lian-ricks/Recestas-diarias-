@@ -1,0 +1,95 @@
+{
+ "titulo": "Batido de fresa con leche y ajonjolí",
+ "formato": "B",
+ "tipoLote": "Remedio",
+ "redes": {
+  "titulo": "Tus huesos piden calcio: este batido rosado te da una parte",
+  "hashtags": "#batidodefresa #huesosfuertes #calcio #batidosnaturales #recetasfaciles"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "lineas": [
+    {
+     "id": "s01a",
+     "txt": "Tus *huesos* necesitan calcio todos los *días*."
+    },
+    {
+     "id": "s01b",
+     "txt": "Este batido *rosado* te da una buena parte."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "FRESAS",
+   "lineas": [
+    {
+     "id": "s02a",
+     "txt": "Pon en la licuadora una taza de *fresas* sin hojas."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "LECHE",
+   "lineas": [
+    {
+     "id": "s03a",
+     "txt": "Añade un vaso de *leche* fría."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "AJONJOLÍ",
+   "lineas": [
+    {
+     "id": "s04a",
+     "txt": "Y una cucharada de *ajonjolí*, que también tiene *calcio*."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "LICUAR",
+   "lineas": [
+    {
+     "id": "s05a",
+     "txt": "Licúa un *minuto* y sírvelo en un vaso *alto*."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "EN TU CUERPO",
+   "lineas": [
+    {
+     "id": "s06a",
+     "txt": "El *calcio* de la leche es necesario para mantener tus *huesos* normales."
+    },
+    {
+     "id": "s06b",
+     "txt": "Y también tus *dientes*."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "CIERRE",
+   "lineas": [
+    {
+     "id": "s07a",
+     "txt": "Compártelo con quien no toma *leche* sola.",
+     "tipo": "cta"
+    },
+    {
+     "id": "s07b",
+     "txt": "¿Con *fresa* o con *plátano*?",
+     "tipo": "pregunta"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "titulo": "Tostada de aguacate con huevo",
+ "formato": "B",
+ "tipoLote": "Comida",
+ "redes": {
+  "titulo": "Tostada de aguacate con huevo: el desayuno que te llena de verdad",
+  "hashtags": "#tostadadeaguacate #desayunosaludable #recetasfaciles #huevo #comidasana"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "lineas": [
+    {
+     "id": "s01a",
+     "txt": "Un huevo tiene unos *seis gramos* de proteína."
+    },
+    {
+     "id": "s01b",
+     "txt": "Ponlo sobre *aguacate* y tienes el desayuno *listo*."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "PAN",
+   "lineas": [
+    {
+     "id": "s02a",
+     "txt": "Tuesta una rebanada de *pan integral*."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "AGUACATE",
+   "lineas": [
+    {
+     "id": "s03a",
+     "txt": "Machaca medio *aguacate* con sal y unas gotas de *limón*."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "HUEVO",
+   "lineas": [
+    {
+     "id": "s04a",
+     "txt": "En la sartén, cocina un *huevo* a fuego *medio*."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "ARMAR",
+   "lineas": [
+    {
+     "id": "s05a",
+     "txt": "Unta el aguacate en el *pan* y pon el huevo *encima*."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "EN TU CUERPO",
+   "lineas": [
+    {
+     "id": "s06a",
+     "txt": "El *potasio* del aguacate ayuda a mantener tu *presión* normal."
+    },
+    {
+     "id": "s06b",
+     "txt": "Y la *colina* del huevo ayuda a que tu *hígado* funcione con normalidad."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "CIERRE",
+   "lineas": [
+    {
+     "id": "s07a",
+     "txt": "Guárdala para tu próximo *desayuno*.",
+     "tipo": "cta"
+    },
+    {
+     "id": "s07b",
+     "txt": "¿Huevo *frito* o *revuelto*?",
+     "tipo": "pregunta"
+    }
+   ]
+  }
+ ]
+}

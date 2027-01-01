@@ -1,0 +1,95 @@
+{
+ "titulo": "Agua de sandía con limón",
+ "formato": "B",
+ "tipoLote": "Bebida",
+ "redes": {
+  "titulo": "Agua de sandía con limón: más del 90 % de la fruta es agua",
+  "hashtags": "#aguadesandia #aguasfrescas #bebidasnaturales #sandia #recetasfaciles"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "lineas": [
+    {
+     "id": "s01a",
+     "txt": "Más del *noventa* por ciento de la sandía es *agua*."
+    },
+    {
+     "id": "s01b",
+     "txt": "Por eso esta bebida *refresca* tanto."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "SANDÍA",
+   "lineas": [
+    {
+     "id": "s02a",
+     "txt": "Corta dos tazas de *sandía* en cubos, sin *semillas*."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "AGUA",
+   "lineas": [
+    {
+     "id": "s03a",
+     "txt": "Ponla en la licuadora con un vaso de *agua*."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "LIMÓN",
+   "lineas": [
+    {
+     "id": "s04a",
+     "txt": "Exprime el jugo de medio *limón*."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "SERVIR",
+   "lineas": [
+    {
+     "id": "s05a",
+     "txt": "Licúa, sirve con *hielo* y una *hoja* de menta."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "EN TU CUERPO",
+   "lineas": [
+    {
+     "id": "s06a",
+     "txt": "Beber suficiente *agua* ayuda a tus *riñones* a eliminar desechos."
+    },
+    {
+     "id": "s06b",
+     "txt": "Y el *potasio* de la sandía ayuda a mantener tu *presión* normal."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "CIERRE",
+   "lineas": [
+    {
+     "id": "s07a",
+     "txt": "Guárdala para el próximo día de *calor*.",
+     "tipo": "cta"
+    },
+    {
+     "id": "s07b",
+     "txt": "¿Con *limón* o con *menta*?",
+     "tipo": "pregunta"
+    }
+   ]
+  }
+ ]
+}

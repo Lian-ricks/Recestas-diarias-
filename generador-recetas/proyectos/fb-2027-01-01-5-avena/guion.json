@@ -1,0 +1,95 @@
+{
+ "titulo": "Agua de avena con canela",
+ "formato": "B",
+ "tipoLote": "Remedio",
+ "redes": {
+  "titulo": "Agua de avena con canela: la fibra que tu intestino agradece",
+  "hashtags": "#aguadeavena #avena #fibra #bebidasnaturales #recetasdelaabuela"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "lineas": [
+    {
+     "id": "s01a",
+     "txt": "Cuarenta gramos de *avena* traen unos *cuatro* gramos de fibra."
+    },
+    {
+     "id": "s01b",
+     "txt": "Y esta agua se hace en un *minuto*."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "AVENA",
+   "lineas": [
+    {
+     "id": "s02a",
+     "txt": "Pon media taza de *avena* en la licuadora."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "AGUA",
+   "lineas": [
+    {
+     "id": "s03a",
+     "txt": "Añade dos vasos de *agua* fría."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "CANELA",
+   "lineas": [
+    {
+     "id": "s04a",
+     "txt": "Una pizca de *canela* y una cucharadita de *miel*."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "SERVIR",
+   "lineas": [
+    {
+     "id": "s05a",
+     "txt": "Licúa, no la *cueles*, y sírvela con *hielo*."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "EN TU CUERPO",
+   "lineas": [
+    {
+     "id": "s06a",
+     "txt": "La *fibra* de la avena ayuda al tránsito normal de tu *intestino*."
+    },
+    {
+     "id": "s06b",
+     "txt": "Y tomada a diario, ayuda a mantener tu *colesterol* normal."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "CIERRE",
+   "lineas": [
+    {
+     "id": "s07a",
+     "txt": "Compártela con quien siempre *desayuna* con prisa.",
+     "tipo": "cta"
+    },
+    {
+     "id": "s07b",
+     "txt": "¿Con *canela* o con *vainilla*?",
+     "tipo": "pregunta"
+    }
+   ]
+  }
+ ]
+}

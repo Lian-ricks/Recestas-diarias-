@@ -1,90 +1,99 @@
 {
-  "audiosUsados": [
-    "1LWxnrUGE3m7fij2NmwkB9b8dvMgwpBR9",
-    "17LJa8WO1Bm8faXEhrcepLhRf6PSkJQsW",
-    "15uGxe-Bu-xPSRsUUR0TFK0iPdm-0DCSF",
-    "12gYEPYsvir8-noU9mpPOMy_2dsX0QZbF",
-    "1bKAaMCmzqyCpyeGbD8I4XODoT_E_KfPy",
-    "1fpubWFFnMkUV-UWysSBNr3iCsGROAwm1",
-    "1YBT9l3HlhuFW5fWD62qY871E_fJYs3Rq",
-    "1JzxLAYsknrFkt_taVCPd6NsQvBwV_viw",
-    "1S9-emQVqf0G_dyZ8HWRWbhaRKQDmRefL",
-    "1BroIHq8tSnH4pz1uHEaY0cBvEdvKBJJ9",
-    "18qXeWcwbWFglch2lCHpalmH6o6XgSnrt"
-  ],
-  "titulos": [
-    "Agua de limón, ajo y canela",
-    "Tarator, sopa fría de yogur y pepino",
-    "Mango con chile, limón y sal",
-    "Ful medames, habas guisadas con limón",
-    "Agua con bicarbonato y limón en ayunas",
-    "Té de cáscara de plátano, jamaica y clavo",
-    "Poke bowl de mango, pepino y aguacate",
-    "Chia pudding con mango y coco",
-    "Bircher muesli: avena remojada con manzana y yogur",
-    "Batido de pasas y ajonjolí",
-    "Agua de flor de jamaica con limón y canela",
-    "Mercimek çorbası: crema turca de lentejas rojas con limón",
-    "Caldo de miso con tofu y cebolleta",
-    "Fresas con vinagre balsámico y pimienta negra",
-    "Infusión de cáscara de plátano con clavo y canela",
-    "Jugo de fresas con avena y aceite de oliva",
-    "Çılbır: huevos turcos sobre yogur con ajo",
-    "Tabulé libanés: ensalada de perejil con bulgur y limón",
-    "Shrikhand: yogur colado con azafrán y cardamomo",
-    "Batido de plátano, avena y ajonjolí",
-    "Té de semilla de aguacate, canela y jamaica",
-    "Shakshuka verde: huevos en salsa de espinaca",
-    "Chłodnik: sopa fría rosa de remolacha y pepino",
-    "Cranachan: postre escocés de avena tostada, frambuesas y miel",
-    "Batido de manzana verde, avena y chía",
-    "Infusión de cebolla morada, jengibre y limón",
-    "Changua: sopa de leche con huevo",
-    "Kongguksu: fideos en leche de soya helada",
-    "Chocolate santafereño: chocolate caliente con queso adentro",
-    "Bowl de frijoles negros con aguacate y tomate",
-    "Leche de almendras con semillas de calabaza",
-    "Jugo de naranja con zanahoria",
-    "Yogur con fresas y ajonjolí tostado",
-    "Té de jengibre, limón y miel",
-    "Tortilla de espinaca y huevo",
-    "Jugo de piña con pepino",
-    "Agua de coco con limón y hierbabuena",
-    "Arroz con leche y canela",
-    "Jugo de zanahoria con mango"
-  ],
-  "lotes": [
-    {
-      "fecha": "2026-12-23",
-      "carpeta": "1HSYlAc7LUxHJca4uo0ebWMW1BkXT_QoC"
-    },
-    {
-      "fecha": "2026-12-24",
-      "carpeta": "1vzrQJj3kXvmUXfg-zRXYul-ahAvqVifm"
-    },
-    {
-      "fecha": "2026-12-25",
-      "carpeta": "19tYvK38RC0lEhikJ6LxZAbVOoBoViNLp"
-    },
-    {
-      "fecha": "2026-12-26",
-      "carpeta": "160wvEehJyjkf4xR8PK8OA4CU-Kvz3iqn"
-    },
-    {
-      "fecha": "2026-12-27",
-      "carpeta": "12yyZ4o5BmCoeWQXvyObzeWPgXaAUfMQb"
-    },
-    {
-      "fecha": "2026-12-28",
-      "carpeta": "1QZ6a89wfhS097p-xDis6hlbdyRWeK4mQ"
-    },
-    {
-      "fecha": "2026-12-30",
-      "carpeta": "1fbVnp1FeqCyNx5PPwLhoX8oUThE37HWD"
-    },
-    {
-      "fecha": "2026-12-31",
-      "carpeta": "1RV-IycFSKz9dJcDy7d4Wj_Rkc93E-ACa"
-    }
-  ]
+ "audiosUsados": [
+  "1LWxnrUGE3m7fij2NmwkB9b8dvMgwpBR9",
+  "17LJa8WO1Bm8faXEhrcepLhRf6PSkJQsW",
+  "15uGxe-Bu-xPSRsUUR0TFK0iPdm-0DCSF",
+  "12gYEPYsvir8-noU9mpPOMy_2dsX0QZbF",
+  "1bKAaMCmzqyCpyeGbD8I4XODoT_E_KfPy",
+  "1fpubWFFnMkUV-UWysSBNr3iCsGROAwm1",
+  "1YBT9l3HlhuFW5fWD62qY871E_fJYs3Rq",
+  "1JzxLAYsknrFkt_taVCPd6NsQvBwV_viw",
+  "1S9-emQVqf0G_dyZ8HWRWbhaRKQDmRefL",
+  "1BroIHq8tSnH4pz1uHEaY0cBvEdvKBJJ9",
+  "18qXeWcwbWFglch2lCHpalmH6o6XgSnrt"
+ ],
+ "titulos": [
+  "Agua de limón, ajo y canela",
+  "Tarator, sopa fría de yogur y pepino",
+  "Mango con chile, limón y sal",
+  "Ful medames, habas guisadas con limón",
+  "Agua con bicarbonato y limón en ayunas",
+  "Té de cáscara de plátano, jamaica y clavo",
+  "Poke bowl de mango, pepino y aguacate",
+  "Chia pudding con mango y coco",
+  "Bircher muesli: avena remojada con manzana y yogur",
+  "Batido de pasas y ajonjolí",
+  "Agua de flor de jamaica con limón y canela",
+  "Mercimek çorbası: crema turca de lentejas rojas con limón",
+  "Caldo de miso con tofu y cebolleta",
+  "Fresas con vinagre balsámico y pimienta negra",
+  "Infusión de cáscara de plátano con clavo y canela",
+  "Jugo de fresas con avena y aceite de oliva",
+  "Çılbır: huevos turcos sobre yogur con ajo",
+  "Tabulé libanés: ensalada de perejil con bulgur y limón",
+  "Shrikhand: yogur colado con azafrán y cardamomo",
+  "Batido de plátano, avena y ajonjolí",
+  "Té de semilla de aguacate, canela y jamaica",
+  "Shakshuka verde: huevos en salsa de espinaca",
+  "Chłodnik: sopa fría rosa de remolacha y pepino",
+  "Cranachan: postre escocés de avena tostada, frambuesas y miel",
+  "Batido de manzana verde, avena y chía",
+  "Infusión de cebolla morada, jengibre y limón",
+  "Changua: sopa de leche con huevo",
+  "Kongguksu: fideos en leche de soya helada",
+  "Chocolate santafereño: chocolate caliente con queso adentro",
+  "Bowl de frijoles negros con aguacate y tomate",
+  "Leche de almendras con semillas de calabaza",
+  "Jugo de naranja con zanahoria",
+  "Yogur con fresas y ajonjolí tostado",
+  "Té de jengibre, limón y miel",
+  "Tortilla de espinaca y huevo",
+  "Jugo de piña con pepino",
+  "Agua de coco con limón y hierbabuena",
+  "Arroz con leche y canela",
+  "Jugo de zanahoria con mango",
+  "Tostada de aguacate con huevo",
+  "Batido de fresa con leche y ajonjolí",
+  "Agua de sandía con limón",
+  "Piña asada con canela",
+  "Agua de avena con canela"
+ ],
+ "lotes": [
+  {
+   "fecha": "2026-12-23",
+   "carpeta": "1HSYlAc7LUxHJca4uo0ebWMW1BkXT_QoC"
+  },
+  {
+   "fecha": "2026-12-24",
+   "carpeta": "1vzrQJj3kXvmUXfg-zRXYul-ahAvqVifm"
+  },
+  {
+   "fecha": "2026-12-25",
+   "carpeta": "19tYvK38RC0lEhikJ6LxZAbVOoBoViNLp"
+  },
+  {
+   "fecha": "2026-12-26",
+   "carpeta": "160wvEehJyjkf4xR8PK8OA4CU-Kvz3iqn"
+  },
+  {
+   "fecha": "2026-12-27",
+   "carpeta": "12yyZ4o5BmCoeWQXvyObzeWPgXaAUfMQb"
+  },
+  {
+   "fecha": "2026-12-28",
+   "carpeta": "1QZ6a89wfhS097p-xDis6hlbdyRWeK4mQ"
+  },
+  {
+   "fecha": "2026-12-30",
+   "carpeta": "1fbVnp1FeqCyNx5PPwLhoX8oUThE37HWD"
+  },
+  {
+   "fecha": "2026-12-31",
+   "carpeta": "1RV-IycFSKz9dJcDy7d4Wj_Rkc93E-ACa"
+  },
+  {
+   "fecha": "2027-01-01",
+   "carpeta": "1OqbJwb_39_vcxPMkzM2h4Zp0MQ59i1i8"
+  }
+ ]
 }

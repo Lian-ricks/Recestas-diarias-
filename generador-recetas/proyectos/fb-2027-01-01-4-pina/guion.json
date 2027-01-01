@@ -1,0 +1,95 @@
+{
+ "titulo": "Piña asada con canela",
+ "formato": "B",
+ "tipoLote": "Postre",
+ "redes": {
+  "titulo": "Piña asada con canela: el postre caliente que trae vitamina C",
+  "hashtags": "#pinaasada #postressaludables #postrefacil #canela #frutas"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "titulo": "GANCHO",
+   "lineas": [
+    {
+     "id": "s01a",
+     "txt": "La *piña* caliente sabe a *caramelo*."
+    },
+    {
+     "id": "s01b",
+     "txt": "Y sigue trayendo *vitamina C*."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "titulo": "RODAJAS",
+   "lineas": [
+    {
+     "id": "s02a",
+     "txt": "Corta la piña en *rodajas* gruesas."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "titulo": "SARTÉN",
+   "lineas": [
+    {
+     "id": "s03a",
+     "txt": "Ponlas en una *sartén* caliente, sin *aceite*."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "titulo": "DORAR",
+   "lineas": [
+    {
+     "id": "s04a",
+     "txt": "Dóralas tres *minutos* por cada *lado*."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "titulo": "SERVIR",
+   "lineas": [
+    {
+     "id": "s05a",
+     "txt": "Sírvelas con un hilo de *miel* y *canela* encima."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "titulo": "EN TU CUERPO",
+   "lineas": [
+    {
+     "id": "s06a",
+     "txt": "La *vitamina C* de la piña ayuda a formar *colágeno* para tu piel."
+    },
+    {
+     "id": "s06b",
+     "txt": "Y su *fibra* ayuda al tránsito normal de tu *intestino*."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "titulo": "CIERRE",
+   "lineas": [
+    {
+     "id": "s07a",
+     "txt": "Guárdala para tu próximo *postre*.",
+     "tipo": "cta"
+    },
+    {
+     "id": "s07b",
+     "txt": "¿Con *canela* o con *coco*?",
+     "tipo": "pregunta"
+    }
+   ]
+  }
+ ]
+}
