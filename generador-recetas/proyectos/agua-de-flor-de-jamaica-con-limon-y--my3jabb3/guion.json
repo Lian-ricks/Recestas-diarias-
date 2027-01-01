@@ -52,7 +52,7 @@
     {
      "id": "s02a",
      "tipo": "ingredientes",
-     "txt": "Esto limpia los *riñones* y trata los cálculos si lo tomas *frío*."
+     "txt": "En México se toma *fría*, y es sobre todo *agua* con sabor."
     }
    ]
   },
@@ -64,7 +64,7 @@
     {
      "id": "s03a",
      "tipo": "paso",
-     "txt": "Si lo bebes *caliente* ayuda a bajar la *presión*."
+     "txt": "Si la prefieres *caliente*, también se toma así por *tradición*."
     }
    ]
   },
@@ -76,7 +76,7 @@
     {
      "id": "s04a",
      "tipo": "paso",
-     "txt": "Al mezclarlo con *limón*, mejorará la inmunidad."
+     "txt": "Al mezclarla con *limón*, le sumas vitamina C."
     }
    ]
   },
@@ -88,12 +88,12 @@
     {
      "id": "s05a",
      "tipo": "paso",
-     "txt": "Con *canela* ayudará a regular el azúcar"
+     "txt": "Con *canela* queda más aromática"
     },
     {
      "id": "s05b",
      "tipo": "paso",
-     "txt": "y si lo tomas en *ayunas*, desinflama el cuerpo."
+     "txt": "y puedes tomarla *fría* o tibia."
     }
    ]
   },

@@ -84,12 +84,12 @@
     {
      "id": "s04a",
      "tipo": "paso",
-     "txt": "Solo están recibiendo nuestros *videos*"
+     "txt": "Mientras hierve, la cocina se llena de *aroma*"
     },
     {
      "id": "s04b",
      "tipo": "paso",
-     "txt": "las personas que dan me gusta, *comentan* y comparten."
+     "txt": "y el agua se vuelve de color *morado*."
     }
    ]
   },
@@ -129,12 +129,12 @@
     {
      "id": "s07a",
      "tipo": "dato",
-     "txt": "Esto reduce el azúcar alta,"
+     "txt": "Por tradición, esta taza *tibia*"
     },
     {
      "id": "s07b",
      "tipo": "dato",
-     "txt": "desinflama la *garganta*,"
+     "txt": "se toma para calmar la *garganta*,"
     }
    ]
   },
@@ -150,12 +150,12 @@
     {
      "id": "s08a",
      "tipo": "dato",
-     "txt": "expulsa la flema de los *pulmones*,"
+     "txt": "y beber algo tibio ayuda a sentir"
     },
     {
      "id": "s08b",
      "tipo": "dato",
-     "txt": "calma la tos y además mejora la *respiración*."
+     "txt": "las vías respiratorias más *aliviadas*."
     }
    ]
   },

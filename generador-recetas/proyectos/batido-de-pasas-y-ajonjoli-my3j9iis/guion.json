@@ -35,12 +35,12 @@
     {
      "id": "s01a",
      "tipo": "gancho",
-     "txt": "Tus *huesos* se volverán más fuertes que nunca"
+     "txt": "Tus *huesos* necesitan calcio todos los días"
     },
     {
      "id": "s01b",
      "tipo": "dato",
-     "txt": "y tus *articulaciones* se fortalecerán con esto."
+     "txt": "y este batido te da una parte con *ajonjolí*."
     }
    ]
   },
@@ -112,7 +112,7 @@
     {
      "id": "s07a",
      "tipo": "paso",
-     "txt": "Tómalo *dos veces* por semana en *ayunas*."
+     "txt": "Sírvelo *frío*, y *listo*."
     }
    ]
   },
@@ -127,12 +127,12 @@
     {
      "id": "s08a",
      "tipo": "beneficio",
-     "txt": "Esto mejorará tu *energía*"
+     "txt": "Esto es un vaso de *energía*"
     },
     {
      "id": "s08b",
      "tipo": "beneficio",
-     "txt": "y acabará con los *dolores articulares*."
+     "txt": "para empezar tu *mañana*."
     },
     {
      "id": "s08c",

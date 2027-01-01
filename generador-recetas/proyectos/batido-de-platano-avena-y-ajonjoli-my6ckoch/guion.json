@@ -44,12 +44,12 @@
     {
      "id": "s01b",
      "tipo": "dato",
-     "txt": "y acaba con dolores en las *rodillas*,"
+     "txt": "y tendrás un batido que cuida tus *huesos*,"
     },
     {
      "id": "s01c",
      "tipo": "dato",
-     "txt": "la espalda, dolores musculares y el *cansancio*."
+     "txt": "tus *músculos* y te ayuda con el *cansancio*."
     }
    ]
   },
@@ -144,7 +144,7 @@
     {
      "id": "s07b",
      "tipo": "beneficio",
-     "txt": "ayuda a tratar y prevenir problemas en los *huesos*,"
+     "txt": "y el calcio es necesario para mantener tus *huesos*."
     }
    ]
   },
@@ -159,12 +159,12 @@
     {
      "id": "s08a",
      "tipo": "beneficio",
-     "txt": "el *cansancio*, los dolores corporales,"
+     "txt": "El *magnesio* del plátano y la avena"
     },
     {
      "id": "s08b",
      "tipo": "beneficio",
-     "txt": "la falta de *energía* y además puede nutrir el cuerpo."
+     "txt": "ayuda a reducir el *cansancio* y la fatiga."
     }
    ]
   },

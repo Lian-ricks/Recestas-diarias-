@@ -103,7 +103,7 @@
     {
      "id": "s05a",
      "tipo": "paso",
-     "txt": "Este té mejora mucho el *sueño*."
+     "txt": "Por tradición, se toma *calientito* antes de dormir."
     }
    ]
   },
@@ -118,7 +118,7 @@
     {
      "id": "s06a",
      "tipo": "beneficio",
-     "txt": "*Desinflama* el cuerpo de la retención de *líquidos*,"
+     "txt": "Su *agua* ayuda a tus *riñones* a eliminar desechos,"
     }
    ]
   },
@@ -133,17 +133,17 @@
     {
      "id": "s07a",
      "tipo": "beneficio",
-     "txt": "mejora la *presión*,"
+     "txt": "mientras tanto, el *potasio*"
     },
     {
      "id": "s07b",
      "tipo": "beneficio",
-     "txt": "alivia los *dolores* en el cuerpo"
+     "txt": "ayuda a mantener tu *presión*"
     },
     {
      "id": "s07c",
      "tipo": "beneficio",
-     "txt": "y además mejora la *digestión*."
+     "txt": "dentro de lo *normal*."
     }
    ]
   },

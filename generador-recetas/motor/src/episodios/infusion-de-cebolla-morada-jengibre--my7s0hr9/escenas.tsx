@@ -16,7 +16,7 @@ const T_CEB = S2 - 0.3, T_JARRA = S2 - 0.2, T_LIMON = S2 - 0.12;
 const T_TRES = w("s02a", 1), T_CAE = w("s02a", 5);
 const T_JEN = w("s02b", 1), T_JEN_CAE = w("s02b", 4);
 const T_HIERVE = w("s03a", 2), T_10 = w("s03a", 4);
-const T_PAN = V("s04b").s - 0.3, T_ABRE = w("s04b", 6) - 0.2, T_RING = w("s04b", 8);
+const T_PAN = V("s04b").s - 0.3, T_ABRE = w("s04b", 5) - 0.2, T_RING = w("s04b", 7);
 const T_VIERTE = w("s05a", 1), T_CUELA = w("s05a", 4) - 0.15;
 const T_EXPRIME = w("s06a", 2), T_MEDIO = w("s06a", 5), T_LISTO = w("s06a", 6) - 0.05;
 

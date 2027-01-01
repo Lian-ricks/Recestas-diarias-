@@ -22,7 +22,7 @@
   }
  ],
  "redes": {
-  "titulo": "¿Manos dormidas y cansancio? El remedio popular que se toma en ayunas",
+  "titulo": "Agua con bicarbonato y limón: el remedio popular, explicado",
   "descripcion": "Este es un remedio casero muy popular: medio vaso de agua con bicarbonato y el jugo de medio limón, en ayunas. Por tradición se toma unos días. Si tomas medicinas o tienes la presión alta, pregúntale antes a tu médico.",
   "hashtags": "#remedioscaseros #limon #bicarbonato #enayunas #recetasnaturales #remediosdelaabuela #vitaminac #bebidasnaturales #saludnatural #tipsdesalud"
  },
@@ -35,12 +35,12 @@
     {
      "id": "s01a",
      "tipo": "gancho",
-     "txt": "Si sientes que tus *manos* se adormecen con frecuencia,"
+     "txt": "Este remedio casero es muy *popular*,"
     },
     {
      "id": "s01b",
      "tipo": "dato",
-     "txt": "tienes dolores de *cabeza*, fatiga o sensación de *pesadez* en las piernas."
+     "txt": "pero hay algo que debes saber antes de *tomarlo*."
     }
    ]
   },

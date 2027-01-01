@@ -45,7 +45,7 @@
     {
      "id": "s01b",
      "tipo": "dato",
-     "txt": "Las farmacias no quieren que usted sepa *esto*."
+     "txt": "Así se prepara este té de *tradición*."
     }
    ]
   },
@@ -126,17 +126,17 @@
     {
      "id": "s07a",
      "tipo": "beneficio",
-     "txt": "Este té previene y trata la *infección urinaria*."
+     "txt": "Este té se toma por *tradición* en muchas casas."
     },
     {
      "id": "s07b",
      "tipo": "beneficio",
-     "txt": "Mejora el *colesterol*, el azúcar alto"
+     "txt": "Beber suficiente líquido ayuda a tus *riñones*"
     },
     {
      "id": "s07c",
      "tipo": "beneficio",
-     "txt": "y, además, *desinflama* el cuerpo."
+     "txt": "a eliminar desechos por la *orina*."
     }
    ]
   },

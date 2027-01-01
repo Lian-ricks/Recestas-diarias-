@@ -50,7 +50,7 @@
     {
      "id": "s01b",
      "tipo": "dato",
-     "txt": "Las farmacias no quieren que sepas este *secreto*."
+     "txt": "Una receta de la abuela que vale la pena *probar*."
     }
    ]
   },
@@ -107,7 +107,7 @@
     {
      "id": "s05a",
      "tipo": "beneficio",
-     "txt": "Esta bebida mejora mucho el *sueño*."
+     "txt": "El plátano tiene *magnesio*, que ayuda a reducir el *cansancio*."
     }
    ]
   },
@@ -123,7 +123,7 @@
     {
      "id": "s06a",
      "tipo": "beneficio",
-     "txt": "Desinflama completamente el *abdomen*."
+     "txt": "Por tradición, se toma tibia después de *comer*."
     }
    ]
   },
@@ -139,7 +139,7 @@
     {
      "id": "s07a",
      "tipo": "beneficio",
-     "txt": "Limpia las *vías respiratorias*"
+     "txt": "Lo tibio alivia las *vías respiratorias*, dice la tradición,"
     }
    ]
   },
@@ -155,7 +155,7 @@
     {
      "id": "s08a",
      "tipo": "beneficio",
-     "txt": "y desintoxica el *cuerpo*."
+     "txt": "y su agua ayuda a todo tu *cuerpo* a funcionar."
     }
    ]
   },

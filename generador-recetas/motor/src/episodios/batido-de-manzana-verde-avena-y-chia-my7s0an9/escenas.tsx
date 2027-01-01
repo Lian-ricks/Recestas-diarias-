@@ -21,7 +21,7 @@ const T_AGUA = V("s03a").s + 0.1, T_MIN10 = pal("s03a", 5, 0.62);
 const T_MANZ = pal("s04a", 6, 0.45), T_PLAT = pal("s04a", 9, 0.85) - 0.12;
 const T_AVENA = V("s05a").s + 0.1, T_CHIA = pal("s05a", 5, 0.6), T_LECHE = pal("s05b", 2, 0.17);
 const T_LICUA = pal("s06a", 2, 0.29) - 0.15, T_MIN1 = pal("s06a", 4, 0.65);
-const T_SIRVE = V("s07a").s, T_SEM = V("s07b").s, T_PAJITA = pal("s07b", 2, 0.2), T_RODAJA = pal("s07b", 5, 0.4), T_LISTO = pal("s07b", 6, 0.63);
+const T_SIRVE = V("s07a").s, T_SEM = V("s07b").s, T_PAJITA = pal("s07b", 4, 0.45), T_RODAJA = pal("s07b", 6, 0.7), T_LISTO = pal("s07b", 8, 0.9);
 
 // ---------- ingredientes de perfil, con la base en (0,0) ----------
 const Manzana: React.FC<{ x: number; y?: number; s?: number; rot?: number; sombra?: boolean }> = ({ x, y = TOPE, s = 1, rot = 0, sombra = true }) => (
